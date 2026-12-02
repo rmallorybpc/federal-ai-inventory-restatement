@@ -361,7 +361,7 @@ Disclosed links:
 - 8 tagged entries have no row in the OMB 2024 file. DOI says they existed in 2024. The published file left them out.
 - Definition spec rule: a 2025 name that cites a prior inventory number counts as a disclosed link, even when the OMB file lacks the number.
 
-Labels, 180 entries from 2024: 87 continue, 18 renamed, 26 merged, 11 retired. The rest have no counterpart and are counted in the aggregate rate only.
+Labels, 180 entries from 2024: 87 continue, 18 renamed, 26 merged, 11 retired, 3 counted as cots under spec 1.7. The rest have no counterpart and are counted in the aggregate rate only.
 
 Findings:
 
@@ -385,7 +385,7 @@ Completed 2026-11-23. Third agency of the full build.
 Completed 2026-11-23. Fourth agency of the full build.
 
 - 2024: 79 entries, 1 marked retired. 2025: 340, of which 15 are retired.
-- Labels: 56 continue, 3 renamed, 10 retired, 1 moved to the commercial file. The rest have no counterpart and are counted in the aggregate rate only.
+- Labels: 56 continue, 3 renamed, 10 retired, 2 counted as cots. One is named in the commercial file. One is counted under spec 1.7. The rest have no counterpart and are counted in the aggregate rate only.
 - Retirement was disclosed in both years. 10 entries from 2024 are marked retired in 2025, one of them in both files. 5 retired entries in 2025 have no 2024 link.
 - Active growth, with each year's retired entries excluded, is 317 percent, 78 to 325. 266 active entries in 2025 have no 2024 link.
 - 66 of the 266 meet the research field rule. Most new entries are filed under administrative, IT, and other topics. Research scope explains little of this agency's growth.
@@ -416,6 +416,19 @@ Completed 2026-11-23. Sixth agency of the full build.
 - A retired stage in 2025 can hide a move to the commercial file. Retired entries at other agencies need the same check before the retired share is final.
 - 96 active entries in 2025 have no 2024 link. None meet the research field rule.
 - The matcher paired a climate assessment tool with an unrelated data assistant at a score above 0.6. Review caught it.
+
+## HHS results
+
+Completed 2026-11-25. Seventh agency of the full build. This full review replaces the pilot's sample estimate.
+
+- 2024: 271 entries, 16 marked retired. 2025: 447, of which 49 are retired.
+- Labels: 110 continue, 19 renamed, 15 merged, 39 retired, 15 counted as cots. The rest have no counterpart and are counted in the aggregate rate only.
+- The full count of entries with no counterpart fell inside the pilot's sample range. The sample method held up against a full review.
+- Eight renames were disclosed in the 2025 name field as "Renamed" and "Previously". The full build reads that text.
+- One center listed its general chatbot five times in 2024, once per task, plus two data variants. 2025 lists one chatbot and one data assistant. This consolidation alone lowered the 2025 count by seven.
+- All 15 commercial product entries from 2024 are labeled cots. Ten have a matching row in the 2025 commercial file. Five fall outside its fixed categories and are counted under spec 1.7.
+- Active growth, with each year's retired entries excluded, is 56.1 percent, 255 to 398. Published growth is 64.9 percent.
+- 25 active entries in 2025 with no 2024 link meet the research field rule. The reviewed count matches the exact-name pool.
 
 ## Composition across all agencies
 
@@ -459,7 +472,8 @@ Research and development scope:
 - An earlier version of this section said published growth understated the change at both pilot agencies. That holds for merges, commercial moves, and scope. It did not net out retired entries, which push the other way.
 - The COTS rule acted differently by agency. Two agencies kept commercial tools in the individual list. One moved them all to the grid.
 - Identifier discipline ranged from persistent ids in a new format, to ids with some renumbering, to no 2025 ids at all.
-- Attrition and disclosure are separate. Agencies lost comparable shares of their 2024 use cases but differed sharply in how much they reported as retired. Combined across three agencies, about 92 of 738 use cases from 2024 have no 2025 counterpart and no retirement record. That figure is a ceiling, because text review can miss renames. With the fourth agency added, the combined figure is about 130 of 918, or 14 percent.
+- Attrition and disclosure are separate. Agencies lost comparable shares of their 2024 use cases but differed sharply in how much they reported as retired. Combined across three agencies, about 92 of 738 use cases from 2024 have no 2025 counterpart and no retirement record. That figure is a ceiling, because text review can miss renames. Across all eight reviewed agencies, the combined figure is about 142 of 1,287 use cases from 2024, or 11 percent. The HHS figure now comes from a full review, not a sample.
+- A 2024 entry for a commercial product used as sold can leave the 2025 individual list with no matching row in the commercial file, because the 2025 file has fixed categories. Spec 1.7 counts these as cots. Five HHS entries and four at two other agencies fall under this rule.
 - The disappearance cell clears the n-count gate for an aggregate rate. No per agency disappearance figure is published.
 
 ## Complexity
@@ -547,6 +561,7 @@ One analyst runs this study. Every label is one person's judgment. The pilots us
 - Added composition across all agencies and the research and development scope evidence, with the 2024 and 2025 rule text.
 - Scope sample result. Scope component moved to a field rule. Spec version 1.5.
 - DHS results added. Commercial file check moved four DHS entries to cots, three of them marked retired in 2025.
+- HHS full build added. Spec 1.7 commercial product rule applied at three agencies. Combined gone ceiling updated to eight agencies.
 - USDA results added.
 - NASA: one linked entry is retired in the 2025 file. Label corrected.
 - Scope component recounted from reviewed matches. Range set from the judgment labels.
