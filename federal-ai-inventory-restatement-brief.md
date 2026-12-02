@@ -105,6 +105,8 @@ Narrow. The 2024 to 2025 transition only.
 
 Reason: this is the single transition where the governing guidance changed, which makes it the cleanest natural experiment. The full 2022 to 2025 panel offers more data, but the early years are messier and less consolidated.
 
+Rescoped 2026-12-02. The study publishes on eight agencies: DOJ, HHS, VA, DOI, NASA, DOE, USDA, and DHS. They hold 1,287 of 2,133 use cases from 2024, or 60 percent, and 2,540 of 3,611 from 2025, or 70 percent. The agencies were not drawn at random. They were selected for size and for the reporting patterns under study: identifiers, commercial product moves, retired entries, and research scope. Results describe these eight agencies, not the whole government. The remaining agencies are an optional second phase. The 2025 ruler is dropped. The headline uses the 2024 ruler only.
+
 ## Measurement approach
 
 Decompose the year over year change into mutually exclusive categories:
@@ -229,6 +231,7 @@ Commercial product reporting:
 - DOJ is not in the 2025 COTS grid. Neither are several other agencies with individual use cases. The grid is a partial roster, which makes it a composition issue.
 - DOJ flagged 18 uses as commercial in 2024. 14 continue in the 2025 individual file. DOJ kept reporting commercial tools one by one, so the COTS rule barely affected its growth.
 - DOJ left its 2024 commercial flag blank on 223 of 241 rows. A blank does not mean non-commercial.
+- Full build, 2026-12-02: 9 DOJ entries from 2024 for commercial products used as sold have no 2025 individual entry. They are labeled cots under spec 1.7.
 
 Matcher calibration, for agencies without identifiers:
 
@@ -344,6 +347,8 @@ Commercial product reporting:
 
 - VA flagged 63 of 227 use cases as listed commercial products in 2024. Some flags look loose.
 - 59 of the 63 still appear in the 2025 individual list, even though VA filed a grid with 9 categories.
+- Full build, 2026-12-02: 2 VA entries are labeled cots.
+- 19 entries flagged as commercial in 2024 are marked retired in 2025. The commercial file does not name the same products, so they stay retired.
 
 ## DOI results
 
@@ -457,12 +462,33 @@ Research and development scope:
 - On the 2024 ruler, removing the scope entries lowers growth from 69.3% to 40.5% under the rule. The range is 32.9% to 45.1%. This is one component on one ruler, not a restated figure.
 - The pool is an upper bound. An exact name match misses renamed entries, so some entries counted as new existed in 2024. Matching at each agency will shrink the pool.
 - 13 entries use the topic "Other - Applied Mathematical Sciences". The rule as written excludes them. They are reported as a sensitivity note.
-- Scope recount from reviewed matches, 2026-11-23. Four of the five agencies now have reviewed links. The fifth still uses exact names and stays an upper bound.
+- Scope recount from reviewed matches, 2026-11-23. All five agencies now have reviewed links.
 - 548 entries meet the field rule. Removing them lowers growth on the 2024 ruler from 69.3 percent to 43.6 percent, a scope component of about 26 points.
 - Judgment labels for the two agencies with a labeled sample, scaled to their reviewed pools, give a range of 446 to 721 entries. Growth after removal ranges from 35.5 to 48.4 percent. The component ranges from 21 to 34 points.
 - Treating entries that cite a prior inventory number as prior records changes the count by 7 and growth by 0.3 points.
 - Matching shrank the pool most where the agency had reworded names. At one agency the rule count fell from 141 to 58. At the two largest scope agencies it barely moved.
-- This is one component on one ruler. It is not a restated growth figure. The other components and the 2025 ruler come later in the build.
+- This is one component on one ruler. The full restatement is in the section Restatement across eight agencies.
+
+## Restatement across eight agencies
+
+Completed 2026-12-02. 2024 ruler. Labels come from the full review at each agency.
+
+| Step | 2025 | 2024 | Growth | Change |
+|---|---|---|---|---|
+| Published | 2,540 | 1,287 | 97.4% | |
+| Retired entries removed, both years | 2,315 | 1,214 | 90.7% | -6.7 |
+| Commercial products added back | 2,350 | 1,214 | 93.6% | +2.9 |
+| Merged entries split back out | 2,379 | 1,214 | 96.0% | +2.4 |
+| Research entries removed, field rule | 1,828 | 1,214 | 50.6% | -45.4 |
+
+- Restated growth on the 2024 ruler is 50.6 percent, against 97.4 percent as published.
+- Research scope is the largest component. Under the judgment bounds, restated growth ranges from 36.3 to 59.0 percent.
+- One agency drives most of the research component. It reported 18 use cases in 2024 and 420 active entries in 2025. 364 of its 2025 entries meet the field rule.
+- Retired entries remove 6.7 points. Commercial products and consolidation add 2.9 and 2.4 points.
+- The commercial product count is a floor. The 2025 commercial file has fixed categories, so some moves cannot be traced.
+- The published count includes two DOJ entries listed twice. They are not removed here. The effect is under 0.1 point.
+- 131 of 1,287 use cases from 2024 have no 2025 counterpart and no retirement record, or 10.2 percent. This is reported as an aggregate only.
+- Per agency figures stay in results/ and out of the public repo.
 
 ## Conclusions across three agencies
 
@@ -472,8 +498,8 @@ Research and development scope:
 - An earlier version of this section said published growth understated the change at both pilot agencies. That holds for merges, commercial moves, and scope. It did not net out retired entries, which push the other way.
 - The COTS rule acted differently by agency. Two agencies kept commercial tools in the individual list. One moved them all to the grid.
 - Identifier discipline ranged from persistent ids in a new format, to ids with some renumbering, to no 2025 ids at all.
-- Attrition and disclosure are separate. Agencies lost comparable shares of their 2024 use cases but differed sharply in how much they reported as retired. Combined across three agencies, about 92 of 738 use cases from 2024 have no 2025 counterpart and no retirement record. That figure is a ceiling, because text review can miss renames. Across all eight reviewed agencies, the combined figure is about 142 of 1,287 use cases from 2024, or 11 percent. The HHS figure now comes from a full review, not a sample.
-- A 2024 entry for a commercial product used as sold can leave the 2025 individual list with no matching row in the commercial file, because the 2025 file has fixed categories. Spec 1.7 counts these as cots. Five HHS entries and four at two other agencies fall under this rule.
+- Attrition and disclosure are separate. Agencies lost comparable shares of their 2024 use cases but differed sharply in how much they reported as retired. Combined across three agencies, about 92 of 738 use cases from 2024 have no 2025 counterpart and no retirement record. That figure is a ceiling, because text review can miss renames. Across all eight reviewed agencies, the combined figure is 131 of 1,287 use cases from 2024, or 10.2 percent, after the spec 1.7 labels. The HHS figure comes from a full review, not a sample.
+- A 2024 entry for a commercial product used as sold can leave the 2025 individual list with no matching row in the commercial file, because the 2025 file has fixed categories. Spec 1.7 counts these as cots. Five HHS entries and four at two other agencies fall under this rule. The DOJ and VA full builds add 11 cots labels, 9 and 2.
 - The disappearance cell clears the n-count gate for an aggregate rate. No per agency disappearance figure is published.
 
 ## Complexity
@@ -562,6 +588,7 @@ One analyst runs this study. Every label is one person's judgment. The pilots us
 - Scope sample result. Scope component moved to a field rule. Spec version 1.5.
 - DHS results added. Commercial file check moved four DHS entries to cots, three of them marked retired in 2025.
 - HHS full build added. Spec 1.7 commercial product rule applied at three agencies. Combined gone ceiling updated to eight agencies.
+- Rescoped to eight agencies with a selection caveat. 2025 ruler dropped. Eight-agency restatement added on the 2024 ruler. DOJ and VA labels converted to the full build format. Combined gone figure updated to 131 of 1,287.
 - USDA results added.
 - NASA: one linked entry is retired in the 2025 file. Label corrected.
 - Scope component recounted from reviewed matches. Range set from the judgment labels.
