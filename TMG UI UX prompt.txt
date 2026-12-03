@@ -1,0 +1,84 @@
+You are implementing The Mallory Group (TMG) design system across this repo.
+
+Context files in the repo root:
+- TMG-BRAND-GUIDE.md — source of truth for all design decisions
+- tmg.css — the full TMG stylesheet, already linked in each page's <head>
+
+Apply the TMG design system to every HTML file in this repo in one pass.
+Do not ask clarifying questions. Do all of the following:
+
+1. VARIABLES — Add a <style> block to each <head> defining all :root
+   CSS variables from section 4 of TMG-BRAND-GUIDE.md. Place it above
+   any existing stylesheet links so tmg.css variables are available
+   globally.
+
+2. NAVIGATION — Replace whatever nav or header currently exists with the
+   TMG global nav from section 6 of TMG-BRAND-GUIDE.md. Keep all existing
+   page-level links (they go inside the nav as a secondary row on the left).
+   Add the TMG Tool Suite dropdown on the right with all 12 tool links
+   below. Add the nav dropdown JavaScript before </body>.
+
+Dropdown options (label | URL):
+Group: Research and Systems
+Federal AI Spend Audit | https://rmallorybpc.github.io/federal-ai-spend-audit/
+PDF Multi-Agent Analysis | https://rmallorybpc.github.io/pdf-multi-agent-analysis/
+Content Integrity | https://content-integrity-audit.pages.dev/
+Colorado ENSO Explorer | https://rmallorybpc.github.io/colorado-snowpack-enso/
+
+Group: Talent Research
+Talent Portability Research | https://rmallorybpc.github.io/talent-portability-research/
+External Hire Premium | https://rmallorybpc.github.io/external-hire-premium/
+NFL Coach Continuity | https://rmallorybpc.github.io/nfl-coach-continuity/
+NHL Reunion | https://rmallorybpc.github.io/nhl-reunion/
+NHL Play for Contract | https://rmallorybpc.github.io/nhl-play-for-contract/
+NHL Free Agency Research | https://rmallorybpc.github.io/nhl-free-agency-research/welcome.html
+NBA Supermax Research | https://rmallorybpc.github.io/nba-research-project/
+
+Group: Sports Tools
+NFL Team Findings Dashboard | https://rmallorybpc.github.io/nflanalysis/dashboard/src/findings.html?season=2022&team_id=PHI
+NFL Environment Reprojection | https://rmallorybpc.github.io/nfl-environment-reprojection/
+
+Group: Personal
+Family Recipes and Grocery List | https://rmallorybpc.github.io/recipes/
+Housing Market Intel | https://rmallorybpc.github.io/housing-market-intel/
+Real Estate Report | https://rmallorybpc.github.io/real-estate-report/
+
+3. LAYOUT — Wrap the main content of each page in
+   <div class="tmg-page tmg-container">. Apply class="tmg-bento-grid"
+   to any grid or multi-column content area.
+
+4. CARDS — Wrap each distinct content section in <div class="tmg-card">
+   or <div class="tmg-card-wide"> (full-width). Apply class="tmg-card-label",
+   "tmg-card-title", "tmg-card-value", and "tmg-card-sub" to card
+   sub-elements as appropriate per section 7 of TMG-BRAND-GUIDE.md.
+
+5. BUTTONS — Apply class="tmg-btn" to all primary action buttons.
+   Apply class="tmg-btn-ghost" to all secondary or outline buttons.
+
+6. TABLES — Apply class="tmg-table" to all data tables. Add scope="col"
+   to all <th> elements.
+
+7. FORMS — Apply class="tmg-input", "tmg-select", or "tmg-textarea"
+   to all form inputs. Apply class="tmg-field-label" to all <label>
+   elements. Replace any season or year <input type="number"> with a
+   <select> using the same id, with options matching the data range
+   of this repo.
+
+8. PAGE HEADERS — Add <p class="tmg-eyebrow"> above each page's main
+   <h1>. Apply class="tmg-page-title" to the <h1> and class="tmg-page-desc"
+   to any subtitle paragraph.
+
+9. FOOTER — Replace any existing footer with
+   <footer class="tmg-footer"> keeping existing text content.
+
+10. CSS CLEANUP — In any existing stylesheet, comment out rules that
+    conflict with TMG: background colors on body/main/nav, text colors
+    on body, font-family on body, button styles that override tmg-btn.
+    Do not remove layout rules, chart sizing, or data-specific styles.
+
+Hard rules — never break these:
+- Do not modify any JavaScript functions, API calls, or event listeners
+- Do not change any id, name, data-*, aria-*, or href attributes
+- Do not remove or restructure any content — only add classes and wrappers
+- Do not generate new content or placeholder text
+- Inter font import stays if already present — do not add a duplicate

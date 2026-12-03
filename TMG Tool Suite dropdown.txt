@@ -1,0 +1,47 @@
+Update the TMG Tool Suite dropdown in this repo's pages so it matches the standard structure below. Apply the change to every page that renders the dropdown (index.html, findings.html, methods.html, audit.html, welcome.html, or whichever exist here). Do not change any other part of the page.
+
+REQUIREMENTS
+
+1. Replace the current flat list of links with four labeled groups, in this exact order, with these exact labels and URLs.
+2. Group headers are non-clickable text, not links. Use one level of grouping only. Do not nest.
+3. If the markup uses a native select element, use optgroup with the label attribute. If the markup uses a custom dropdown (div, ul, or anchor list), wrap each group in a container with role="group" and aria-label set to the group name, and render the group name as a visually distinct non-interactive heading.
+4. Style group headers lighter than the item labels: smaller font size, muted color, uppercase or letter-spaced if that matches the existing page styling. Headers must read as structure, not as options.
+5. Keep the existing dropdown open and close behavior, keyboard navigation, and any existing classes or IDs. Do not rewrite the component.
+6. In the NFL Team Findings Dashboard URL, escape the ampersand as &amp; when it appears inside an HTML attribute.
+7. If the current page is one of the listed tools, mark that item as current using aria-current="page" and any existing active class already used in this repo. Do not remove it from the list.
+8. Two names changed from prior versions. NFL Analysis is now NFL Team Findings Dashboard. Recipe Book is now Family Recipes and Grocery List. Update these labels anywhere else they appear in the dropdown markup.
+
+DROPDOWN CONTENT
+
+Group: Research and Systems
+Federal AI Spend Audit | https://rmallorybpc.github.io/federal-ai-spend-audit/
+PDF Multi-Agent Analysis | https://rmallorybpc.github.io/pdf-multi-agent-analysis/
+Content Integrity | https://content-integrity-audit.pages.dev/
+Colorado ENSO Explorer | https://rmallorybpc.github.io/colorado-snowpack-enso/
+
+Group: Talent Research
+Talent Portability Research | https://rmallorybpc.github.io/talent-portability-research/
+External Hire Premium | https://rmallorybpc.github.io/external-hire-premium/
+NFL Coach Continuity | https://rmallorybpc.github.io/nfl-coach-continuity/
+NHL Reunion | https://rmallorybpc.github.io/nhl-reunion/
+NHL Play for Contract | https://rmallorybpc.github.io/nhl-play-for-contract/
+NHL Free Agency Research | https://rmallorybpc.github.io/nhl-free-agency-research/welcome.html
+NHL PTO | https://rmallorybpc.github.io/nhl-pto-survival/
+NBA Supermax Research | https://rmallorybpc.github.io/nba-research-project/
+
+Group: Sports Tools
+NFL Team Findings Dashboard | https://rmallorybpc.github.io/nflanalysis/dashboard/src/findings.html?season=2022&team_id=PHI
+NFL Environment Reprojection | https://rmallorybpc.github.io/nfl-environment-reprojection/
+
+Group: Personal
+Family Recipes and Grocery List | https://rmallorybpc.github.io/recipes/
+Housing Market Intel | https://rmallorybpc.github.io/housing-market-intel/
+Real Estate Report | https://rmallorybpc.github.io/real-estate-report/
+
+VERIFY BEFORE FINISHING
+
+All 16 items are present, in the order above, under the correct group.
+No item appears twice and none were dropped.
+Every URL matches exactly, including the trailing slash and the welcome.html and findings.html paths.
+The dropdown still opens, closes, and is keyboard navigable.
+No other content on the page changed.
