@@ -68,6 +68,15 @@ A residual absorbs all classification error in the exercise. That error does not
 
 Mitigation: draw a random sample of 50 entries classified as genuine new under the loose ruleset. Confirm each against the agency record, including historical inventory versions and public descriptions. Report the verified rate alongside the range. This converts the residual from an assumption into a measured quantity.
 
+Result, 2026-12-03:
+
+- The residual at the eight agencies is 926 entries before the software list step and 895 after it.
+- A random 50 were drawn, seed 20261111. Each was checked by keyword search of the agency's full 2024 list.
+- 40 verified as new. 6 are research the field rule missed. 4 are software list entries, now removed by their own step. None continue a 2024 entry that matching missed.
+- Of the 46 sampled entries still in the residual, 40 are new, or 87 percent. The 95 percent range is about 77 to 96 percent.
+- The research misses suggest about 117 research entries remain in the residual. Removing them would put restated growth near 38 percent, inside the judgment range.
+- Commercial products listed individually in 2025 count as new use, because 2024 rules counted them individually too.
+
 ## Differentiation scan result
 
 Two passes. First pass on 2026-09-03. Second pass on 2026-09-16, targeted at GAO, inspector general, and CRS products, plus the think tanks that analyze the inventories.
@@ -455,7 +464,7 @@ Research and development scope:
 - Scope sample, 2026-11-23: 20 entries per agency, labeled by two raters. Agreement 13 of 40, kappa 0.09. Both raters labeled most of one agency's sample as research (13 and 15 of 20). They split on the other (5 and 18 of 20).
 - Because the judgment did not reproduce, the scope component uses a field rule: topic area Science and stage not Deployed. On the sample, the rule agreed with the first rater on 30 of 38 rows and the second on 21 of 39.
 - The rule is a proxy. It misses research filed under other topics and counts science group tools that are operational. Judgment labels are reported beside it as a check.
-- 31 entries at one agency say the AI was automatically integrated into a commercial product without an identified benefit. They are counted with the commercial product adjustments, not as new use.
+- 31 entries at one agency say the AI was automatically integrated into a commercial product without an identified benefit. They are removed from the 2025 count as software list entries, not use cases.
 - Field rule applied, 2026-11-23. 671 of 3,611 entries in 2025 meet the rule. Five agencies hold 663 of them. Every other agency has 3 or fewer.
 - Among entries with no 2023 or 2024 name match at those five agencies, 615 meet the rule.
 - Judgment labels exist for two of the five agencies only. Scaled to their pools, they give 311 to 571 entries in place of the rule's 410 for those two. The other three use the rule alone.
@@ -479,12 +488,14 @@ Completed 2026-12-02. 2024 ruler. Labels come from the full review at each agenc
 | Retired entries removed, both years | 2,315 | 1,214 | 90.7% | -6.7 |
 | Commercial products added back | 2,350 | 1,214 | 93.6% | +2.9 |
 | Merged entries split back out | 2,379 | 1,214 | 96.0% | +2.4 |
-| Research entries removed, field rule | 1,828 | 1,214 | 50.6% | -45.4 |
+| Software list entries removed | 2,348 | 1,214 | 93.4% | -2.6 |
+| Research entries removed, field rule | 1,797 | 1,214 | 48.0% | -45.4 |
 
-- Restated growth on the 2024 ruler is 50.6 percent, against 97.4 percent as published.
-- Research scope is the largest component. Under the judgment bounds, restated growth ranges from 36.3 to 59.0 percent.
+- Restated growth on the 2024 ruler is 48.0 percent, against 97.4 percent as published.
+- Research scope is the largest component. Under the judgment bounds, restated growth ranges from 33.8 to 56.4 percent.
 - One agency drives most of the research component. It reported 18 use cases in 2024 and 420 active entries in 2025. 364 of its 2025 entries meet the field rule.
-- Retired entries remove 6.7 points. Commercial products and consolidation add 2.9 and 2.4 points.
+- Retired entries remove 6.7 points. Commercial products and consolidation add 2.9 and 2.4 points. Software list entries remove 2.6 points.
+- Software list entries are 31 entries at one agency that say AI was automatically integrated into the product without an identified benefit. They are removed as not use cases.
 - The commercial product count is a floor. The 2025 commercial file has fixed categories, so some moves cannot be traced.
 - The published count includes two DOJ entries listed twice. They are not removed here. The effect is under 0.1 point.
 - 131 of 1,287 use cases from 2024 have no 2025 counterpart and no retirement record, or 10.2 percent. This is reported as an aggregate only.
@@ -589,6 +600,7 @@ One analyst runs this study. Every label is one person's judgment. The pilots us
 - DHS results added. Commercial file check moved four DHS entries to cots, three of them marked retired in 2025.
 - HHS full build added. Spec 1.7 commercial product rule applied at three agencies. Combined gone ceiling updated to eight agencies.
 - Rescoped to eight agencies with a selection caveat. 2025 ruler dropped. Eight-agency restatement added on the 2024 ruler. DOJ and VA labels converted to the full build format. Combined gone figure updated to 131 of 1,287.
+- Software list step added. Restated growth 48.0 percent. Residual check: 40 of 46 remaining sampled entries verified as new.
 - USDA results added.
 - NASA: one linked entry is retired in the 2025 file. Label corrected.
 - Scope component recounted from reviewed matches. Range set from the judgment labels.
