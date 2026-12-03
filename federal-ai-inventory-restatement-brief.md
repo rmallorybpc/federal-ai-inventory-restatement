@@ -525,6 +525,14 @@ One falls out naturally. A year over year crosswalk of the inventories, with the
 
 The crosswalk is published as a dataset with the study.
 
+Published 2026-12-03 as data/crosswalk/crosswalk-2024-2025.csv, with a methods note in data/crosswalk/README.md.
+
+- 1,156 rows, one for each 2024 entry at the eight agencies with a reviewed link: 741 continue, 247 retired, 74 renamed, 59 merged, 35 cots.
+- 1,065 rows point to a 2025 entry.
+- The 131 entries with no 2025 counterpart are not listed. They are reported only as a total across the eight agencies.
+- Subtracting an agency's rows from its 2024 count gives a ceiling, not a finding, because text review can miss renamed entries. The methods note says so.
+- The scripts that rebuild the restatement, the residual sample, and the crosswalk are in the repo root: restate-eight.py, residual-sample.py, crosswalk.py.
+
 This is the first study in the queue where the artifact check returns yes without forcing.
 
 ## Framing constraint
@@ -601,6 +609,7 @@ One analyst runs this study. Every label is one person's judgment. The pilots us
 - HHS full build added. Spec 1.7 commercial product rule applied at three agencies. Combined gone ceiling updated to eight agencies.
 - Rescoped to eight agencies with a selection caveat. 2025 ruler dropped. Eight-agency restatement added on the 2024 ruler. DOJ and VA labels converted to the full build format. Combined gone figure updated to 131 of 1,287.
 - Software list step added. Restated growth 48.0 percent. Residual check: 40 of 46 remaining sampled entries verified as new.
+- Crosswalk published for eight agencies with a methods note. Unmatched entries reported as a total only.
 - USDA results added.
 - NASA: one linked entry is retired in the 2025 file. Label corrected.
 - Scope component recounted from reviewed matches. Range set from the judgment labels.
