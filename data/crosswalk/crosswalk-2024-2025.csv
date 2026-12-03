@@ -1,0 +1,1171 @@
+﻿agency,key_2024,name_2024,bureau_2024,link,key_2025,id_2025,name_2025,bureau_2025,stage_2025
+DOJ,DOJ-0001,Adobe Suite Applications,ATF,continues,DOJ-0001,DOJ-0001,Adobe Suite Applications,Department of Justice / ATF,Deployed
+DOJ,DOJ-0002,Airlines Reporting Corporation Travel Intelligence Program,ATF,continues,DOJ-0002,DOJ-0002,Airlines Travel Intelligence Program,Department of Justice / ATF,Deployed
+DOJ,DOJ-0003,Airship,ATF,continues,DOJ-0003,DOJ-0003,Unmanned Aerial Systems (UAS),Department of Justice / ATF,Deployed
+DOJ,DOJ-0004,Alation Data Catalog,ATF,continues,DOJ-0004,DOJ-0004,Alation Data Catalog,Department of Justice / ATF,Deployed
+DOJ,DOJ-0005,Axon FUSUS (via HIDTA partners),ATF,continues,DOJ-0005,DOJ-0005,Axon FUSUS (via HIDTA partners),Department of Justice / ATF,Deployed
+DOJ,DOJ-0006,Azure Data Factory,ATF,continues,DOJ-0006,DOJ-0006,Azure Data Factory,Department of Justice / ATF,Deployed
+DOJ,DOJ-0007,Azure Zen 2 Storage,ATF,continues,DOJ-0007,DOJ-0007,Azure Zen 2 Storage,Department of Justice / ATF,Deployed
+DOJ,DOJ-0008,Bloomberg Government - AKA BGOV,ATF,continues,DOJ-0008,DOJ-0008,Bloomberg Government,Department of Justice / ATF,Deployed
+DOJ,DOJ-0009,CargoNet,ATF,continues,DOJ-0009,DOJ-0009,CargoNet,Department of Justice / ATF,Deployed
+DOJ,DOJ-0010,CellHawk (via HIDTA partners),ATF,continues,DOJ-0010,DOJ-0010,Cell Hawk (via HIDTA partners),Department of Justice / ATF,Deployed
+DOJ,DOJ-0011,Coinbase,ATF,retired,DOJ-0011,DOJ-0011,Coinbase,Department of Justice / ATF,Retired
+DOJ,DOJ-0012,Digital.ai,ATF,continues,DOJ-0012,DOJ-0012,Digital.ai,Department of Justice / ATF,Pre-deployment
+DOJ,DOJ-0013,DocketScope,ATF,cots,,,,,
+DOJ,DOJ-0014,Dun & Bradstreet Business Establishments Data,ATF,continues,DOJ-0014,DOJ-0014,Dun & Bradstreet Business Establishments Data,Department of Justice / ATF,Deployed
+DOJ,DOJ-0015,Evidence.com - Axon,ATF,continues,DOJ-0015,DOJ-0015,Axon Evidence.com,Department of Justice / ATF,Deployed
+DOJ,DOJ-0016,Federal Docket Management System,ATF,continues,DOJ-0016,DOJ-0016,Federal Docket Management System,Department of Justice / ATF,Deployed
+DOJ,DOJ-0017,FINDER,ATF,continues,DOJ-0017,DOJ-0017,FINDER,Department of Justice / ATF,Deployed
+DOJ,DOJ-0018,First Two,ATF,continues,DOJ-0018,DOJ-0018,First Two,Department of Justice / ATF,Deployed
+DOJ,DOJ-0019,LexisNexis Accurint,ATF,continues,DOJ-0019,DOJ-0019,LexisNexis Accurint,Department of Justice / ATF,Deployed
+DOJ,DOJ-0020,LexisNexis Babel Street,ATF,retired,DOJ-0020,DOJ-0020,LexisNexis Babel Street,Department of Justice / ATF,Retired
+DOJ,DOJ-0021,Mark43 Public Safety Records,ATF,continues,DOJ-0021,DOJ-0021,Mark43 Public Safety Records,Department of Justice / ATF,Deployed
+DOJ,DOJ-0022,National Insurance Crime Bureau ISO ClaimSearch,ATF,continues,DOJ-0022,DOJ-0022,National Insurance Crime Bureau ISO ClaimSearch,Department of Justice / ATF,Deployed
+DOJ,DOJ-0024,Operational Planning Analytics Risk Management Solution (OPARMS),ATF,continues,DOJ-0024,DOJ-0024,Operational Planning Analytics Risk Management Solution (OPARMS),Department of Justice / ATF,Pre-deployment
+DOJ,DOJ-0025,Palantir (via access to external state LE system),ATF,continues,DOJ-0025,DOJ-0025,Palantir (via access to external state LE system),Department of Justice / ATF,Deployed
+DOJ,DOJ-0026,PowerBI Premium,ATF,cots,,,,,
+DOJ,DOJ-0027,ServiceNow,ATF,merged,DOJ-0107,DOJ-0107,ServiceNow,Department of Justice / Department Wide,Deployed
+DOJ,DOJ-0028,ShotSpotter (via access to external state/local systems),ATF,continues,DOJ-0028,DOJ-0028,ShotSpotter (via access to external state/local systems),Department of Justice / ATF,Deployed
+DOJ,DOJ-0029,Southwest Border Transaction Record Analysis Center (SWBTRAC),ATF,continues,DOJ-0029,DOJ-0029,Southwest Border Transaction Record Analysis Center (SWBTRAC),Department of Justice / ATF,Deployed
+DOJ,DOJ-0030,Spokeo,ATF,continues,DOJ-0030,DOJ-0030,Spokeo,Department of Justice / ATF,Deployed
+DOJ,DOJ-0031,Thomson Reuters CLEAR,ATF,continues,DOJ-0031,DOJ-0031,Thomson Reuters CLEAR,Department of Justice / ATF,Deployed
+DOJ,DOJ-0032,TransUnion TLOxp Online Investigative Services,ATF,continues,DOJ-0032,DOJ-0032,TransUnion TLOxp Online Investigative Services,Department of Justice / ATF,Deployed
+DOJ,DOJ-0033,Veritone Redact,ATF,continues,DOJ-0033,DOJ-0033,Veritone Redact,Department of Justice / ATF,Deployed
+DOJ,DOJ-0034,Whooster,ATF,continues,DOJ-0034,DOJ-0034,Whooster,Department of Justice / ATF,Deployed
+DOJ,DOJ-0035,Flock LPR (via HIDTA partners),ATF,continues,DOJ-0035,DOJ-0035,Commercial LPR (via HIDTA partners),Department of Justice / ATF,Deployed
+DOJ,DOJ-0036,ELSAG - Leonardo (via HIDTA partners),ATF,continues,DOJ-0036,DOJ-0036,ELSAG/Leonardo (via HIDTA partners),Department of Justice / ATF,Deployed
+DOJ,DOJ-0037,Motorola Solutions - Vigilant-LEARN,ATF,merged,DOJ-0038,DOJ-0038,Thomson Reuters Vigilant Vehicle Manager,Department of Justice / ATF,Deployed
+DOJ,DOJ-0038,Thomson Reuters - Vigilant Vehicle Manager,ATF,continues,DOJ-0038,DOJ-0038,Thomson Reuters Vigilant Vehicle Manager,Department of Justice / ATF,Deployed
+DOJ,DOJ-0039,"Veritone Illuminate - Video/Audio-to-Text Translation
+Machine Language Translation",ATR,continues,DOJ-0039,DOJ-0039,Veritone Illuminate,Department of Justice / ATR,Deployed
+DOJ,DOJ-0040,"SAS (Forecasting, predictive analytics, data/statistical analysis)",ATR,continues,DOJ-0040,DOJ-0040,"SAS (Forecasting, predictive analytics, data/statistical analysis)",Department of Justice / ATR,Pre-deployment
+DOJ,DOJ-0041,"R (Forecasting, predictive analytics, data/statistical analysis)",ATR,continues,DOJ-0041,DOJ-0041,"R (Forecasting, predictive analytics, data/statistical analysis)",Department of Justice / ATR,Pre-deployment
+DOJ,DOJ-0042,"Stata (Forecasting, predictive analytics, data/statistical analysis)",ATR,continues,DOJ-0042,DOJ-0042,"Stata (Forecasting, predictive analytics, data/statistical analysis)",Department of Justice / ATR,Pre-deployment
+DOJ,DOJ-0043,"Matlab (Forecasting, predictive analytics, data/statistical analysis)",ATR,continues,DOJ-0043,DOJ-0043,"Matlab (Forecasting, predictive analytics, data/statistical analysis)",Department of Justice / ATR,Pre-deployment
+DOJ,DOJ-0044,"Databricks (Forecasting, predictive analytics, data/statistical analysis)",ATR,continues,DOJ-0044,DOJ-0044,"Databricks (Forecasting, predictive analytics, data/statistical analysis)",Department of Justice / ATR,Pilot
+DOJ,DOJ-0045,Salesforce,CIV,continues,DOJ-0045,DOJ-0045,Salesforce,Department of Justice / CIV,Pilot
+DOJ,DOJ-0046,ChatBot,COPS,continues,DOJ-0046,DOJ-0046,ChatBot,Department of Justice / COPS,Deployed
+DOJ,DOJ-0047,BMC Helix ITSM,CRM,continues,DOJ-0047,DOJ-0047,BMC Helix ITSM,Department of Justice / CRM,Deployed
+DOJ,DOJ-0048,Thomson Reuters CLEAR - License Plate Recognition,CRM,continues,DOJ-0048,DOJ-0048,Thomson Reuters CLEAR - License Plate Recognition,Department of Justice / CRM,Deployed
+DOJ,DOJ-0049,Clearview AI,CRM,retired,,,,,
+DOJ,DOJ-0050,Veritone,CRM,continues,DOJ-0050,DOJ-0050,Veritone,Department of Justice / CRM,Deployed
+DOJ,DOJ-0052,ArcGIS,CRT,merged,DOJ-0293,DOJ-0293,Geospatial Tools,Department of Justice / Department wide,Deployed
+DOJ,DOJ-0053,AWS/cloud.gov -  Network Routing,CRT,continues,DOJ-0053,DOJ-0053,AWS/cloud.gov -  Network Routing,Department of Justice / CRT,Deployed
+DOJ,DOJ-0054,Azure Platform/Tools - Network Routing,CRT,continues,DOJ-0054,DOJ-0054,Azure Platform/Tools - Network Routing,Department of Justice / CRT,Deployed
+DOJ,DOJ-0055,Camtasia - Auto Captioning,CRT,continues,DOJ-0055,DOJ-0055,Camtasia,Department of Justice / CRT,Pre-deployment
+DOJ,DOJ-0056,Cloudflare Turnstile,CRT,continues,DOJ-0056,DOJ-0056,Cloudflare Turnstile,Department of Justice / CRT,Deployed
+DOJ,DOJ-0057,Dragon,CRT,continues,DOJ-0057,DOJ-0057,Dragon,Department of Justice / CRT,Deployed
+DOJ,DOJ-0058,Evidence.com - Axon,CRT,continues,DOJ-0058,DOJ-0058,Evidence.com,Department of Justice / CRT,Pre-deployment
+DOJ,DOJ-0059,Zoom - Auto Captioning,CRT,cots,,,,,
+DOJ,DOJ-0060,DEA Drug Signature Program Models,DEA,continues,DOJ-0060,DOJ-0060,DEA Drug Signature Program Models,Department of Justice / DEA,Deployed
+DOJ,DOJ-0061,LPR 1,DEA,continues,DOJ-0061,DOJ-0061,LPR: DEA DEASIL Program,Department of Justice / DEA,Deployed
+DOJ,DOJ-0062,LPR 2,DEA,continues,DOJ-0062,DOJ-0062,LPR: State Partner,Department of Justice / DEA,Deployed
+DOJ,DOJ-0063,LPR 3,DEA,continues,DOJ-0063,DOJ-0063,LPR: Federal Partner,Department of Justice / DEA,Deployed
+DOJ,DOJ-0064,LPR 4,DEA,continues,DOJ-0064,DOJ-0064,LPR: Commercial Solution,Department of Justice / DEA,Deployed
+DOJ,DOJ-0065,Friction Ridge Print Comparisons,DEA,continues,DOJ-0065,DOJ-0065,Friction Ridge Print Comparisons,Department of Justice / DEA,Pilot
+DOJ,DOJ-0066,Automated Count of Items in Photos,DEA,continues,DOJ-0066,DOJ-0066,Automated Count of Items in Photos,Department of Justice / DEA,Pre-deployment
+DOJ,DOJ-0067,Body Worn Camera (BWC) Audio-Video Software AI Tools,DEA,retired,DOJ-0067,DOJ-0067,Body Worn Camera (BWC) Audio-Video Software AI Tools,Department of Justice / DEA,Retired
+DOJ,DOJ-0068,Supply Chain Analytics,DEA,continues,DOJ-0068,DOJ-0068,Supply Chain Analytics,Department of Justice / DEA,Deployed
+DOJ,DOJ-0069,Data & Analytics Tools: Publicly-Available 1,DEA,continues,DOJ-0069,DOJ-0069,Data & Analytics: Database Tools,Department of Justice / DEA,Deployed
+DOJ,DOJ-0070,Data & Analytics Tools: Publicly-Available 2,DEA,merged,DOJ-0069,DOJ-0069,Data & Analytics: Database Tools,Department of Justice / DEA,Deployed
+DOJ,DOJ-0071,Data & Analytics Tools: Publicly-Available 3,DEA,continues,DOJ-0071,DOJ-0071,Data & Analytics: Healthcare Fraud Detection,Department of Justice / DEA,Deployed
+DOJ,DOJ-0072,Data & Analytics Tools: Publicly-Available 4,DEA,continues,DOJ-0072,DOJ-0072,Data & Analytics: Threat and Security Incident Monitoring,Department of Justice / DEA,Pilot
+DOJ,DOJ-0073,Data & Analytics Tools: Publicly-Available 5,DEA,continues,DOJ-0073,DOJ-0073,Data & Analytics: Transportation OCR,Department of Justice / DEA,Pre-deployment
+DOJ,DOJ-0074,Data & Analytics Tools: Publicly-Available 6,DEA,merged,DOJ-0069,DOJ-0069,Data & Analytics: Database Tools,Department of Justice / DEA,Deployed
+DOJ,DOJ-0075,Data & Analytics Tools: Publicly-Available 7,DEA,merged,DOJ-0069,DOJ-0069,Data & Analytics: Database Tools,Department of Justice / DEA,Deployed
+DOJ,DOJ-0076,Data & Analytics Tools: Publicly-Available 8,DEA,merged,DOJ-0069,DOJ-0069,Data & Analytics: Database Tools,Department of Justice / DEA,Deployed
+DOJ,DOJ-0077,Data & Analytics Tools: Publicly-Available 9,DEA,merged,DOJ-0069,DOJ-0069,Data & Analytics: Database Tools,Department of Justice / DEA,Deployed
+DOJ,DOJ-0078,Data & Analytics Tools: Publicly-Available 10,DEA,merged,DOJ-0069,DOJ-0069,Data & Analytics: Database Tools,Department of Justice / DEA,Deployed
+DOJ,DOJ-0079,Data & Analytics Tools: Publicly-Available 11,DEA,merged,DOJ-0069,DOJ-0069,Data & Analytics: Database Tools,Department of Justice / DEA,Deployed
+DOJ,DOJ-0080,Data & Analytics Tools: Publicly-Available 12,DEA,merged,DOJ-0069,DOJ-0069,Data & Analytics: Database Tools,Department of Justice / DEA,Deployed
+DOJ,DOJ-0081,Data & Analytics: Chemistry Instrument Library,DEA,continues,DOJ-0081,DOJ-0081,Data & Analytics: Chemistry Instrument Library,Department of Justice / DEA,Deployed
+DOJ,DOJ-0082,Data & Analytics: Gunshot Detection System,DEA,continues,DOJ-0082,DOJ-0082,Data & Analytics: Gunshot Detection System,Department of Justice / DEA,Deployed
+DOJ,DOJ-0083,Data & Analytics: Financial and Cryptocurrency Transactions 1,DEA,continues,DOJ-0083,DOJ-0083,Financial and Cryptocurrency Analysis: Federal Partner,Department of Justice / DEA,Deployed
+DOJ,DOJ-0084,Data & Analytics: Financial and Cryptocurrency Transactions 2,DEA,continues,DOJ-0084,DOJ-0084,Financial and Cryptocurrency Analysis: Commercial Solution,Department of Justice / DEA,Deployed
+DOJ,DOJ-0085,Data & Analytics: Financial and Cryptocurrency Transactions 3,DEA,renamed,DOJ-0362,DOJ-0362,Analyzing Prescription Monitoring Program Data,Department of Justice / DEA,Pre-deployment
+DOJ,DOJ-0086,Controlled Substances Act (CSA): Automation of Reports and Consolidated Orders System (ARCOS) Data Summarization,DEA,continues,DOJ-0086,DOJ-0086,Controlled Substances Act (CSA): Automation of Reports and Consolidated Orders System (ARCOS) Data Summarization,Department of Justice / DEA,Deployed
+DOJ,DOJ-0087,Controlled Substances Act (CSA): Transaction Data Ranking,DEA,continues,DOJ-0087,DOJ-0087,Controlled Substances Act (CSA): Transaction Data Ranking,Department of Justice / DEA,Deployed
+DOJ,DOJ-0088,PenLink PLX,DEA,continues,DOJ-0088,DOJ-0088,Intelligence Data Platform,Department of Justice / DEA,Deployed
+DOJ,DOJ-0089,Generative AI / Large Language Model: Call Center Management and Service Delivery Support (Salesforce),DEA,continues,DOJ-0089,DOJ-0089,Call Center Management and Service Delivery Support,Department of Justice / DEA,Pre-deployment
+DOJ,DOJ-0090,Generative AI R&D Sandbox,DEA,continues,DOJ-0090,DOJ-0090,Generative AI R&D Sandbox,Department of Justice / DEA,Pilot
+DOJ,DOJ-0091,Instructional System Design Online Courses,DEA,continues,DOJ-0091,DOJ-0091,Instructional System Design Online Courses,Department of Justice / DEA,Pre-deployment
+DOJ,DOJ-0092,Drone Technology,DEA,continues,DOJ-0092,DOJ-0092,Autonomous Drone Detection and Monitoring,Department of Justice / DEA,Deployed
+DOJ,DOJ-0093,Nuclear Magnetic Resonance (NMR) Spectra Prediction,DEA,continues,DOJ-0093,DOJ-0093,Nuclear Magnetic Resonance (NMR) Spectra Prediction,Department of Justice / DEA,Pre-deployment
+DOJ,DOJ-0094,Automated Services and Application Monitoring,DEA,retired,DOJ-0094,DOJ-0094,Automated IT Services and Application Monitoring,Department of Justice / DEA,Retired
+DOJ,DOJ-0095,Controlled Substance Act (CSA): Retired Data Use Case (Hawk.ai),DEA,retired,,,,,
+DOJ,DOJ-0096,Generative AI / Large Language Model: Public Comment Summarization and Categorization (Docketscope),DEA,merged,DOJ-0294,DOJ-0294,"Generating Recommendations, Outlines, and Summaries",Department of Justice / DEA,Pre-deployment
+DOJ,DOJ-0097,FedRAMP Authorized Cloud Environment (AWS),DEA,renamed,DOJ-0348,DOJ-0348,AI Cloud Environments,Department of Justice / Department wide,Pre-deployment
+DOJ,DOJ-0099,Bloomberg (AI Assisted Legal Research),Department-wide,renamed,DOJ-0322,DOJ-0322,Bloomberg (AI Assisted Legal Research),Department of Justice / ATR,Pre-deployment
+DOJ,DOJ-0100,BriefCatch,Department-wide,continues,DOJ-0100,DOJ-0100,BriefCatch,Department of Justice / Department Wide,Deployed
+DOJ,DOJ-0101,Cybersecurity Defense Tools,Department-wide,continues,DOJ-0101,DOJ-0101,Cybersecurity Defense Tools,Department of Justice / Department Wide,Deployed
+DOJ,DOJ-0102,eLitigation Tools,Department-wide,continues,DOJ-0102,DOJ-0102,eLitigation Tools,Department of Justice / Department Wide,Deployed
+DOJ,DOJ-0103,Digital Forensics,Department-wide,continues,DOJ-0103,DOJ-0103,Digital Forensics,Department of Justice / Department Wide,Deployed
+DOJ,DOJ-0104,General Web Search,Department-wide,renamed,DOJ-0333,DOJ-0333,AI-powered Legal Research,Department of Justice / CIV,Pre-deployment
+DOJ,DOJ-0105,LexisNexis (AI assisted legal research),Department-wide,continues,DOJ-0105,DOJ-0105,LexisNexis (AI assisted legal research),Department of Justice / Department Wide,Deployed
+DOJ,DOJ-0106,Percipio Skillsoft CAISY,Department-wide,continues,DOJ-0106,DOJ-0106,Percipio Skillsoft,Department of Justice / Department Wide,Pre-deployment
+DOJ,DOJ-0107,ServiceNow,Department-wide,continues,DOJ-0107,DOJ-0107,ServiceNow,Department of Justice / Department Wide,Deployed
+DOJ,DOJ-0108,ThomsonReuters CLEAR (AI assisted legal research),Department-wide,cots,,,,,
+DOJ,DOJ-0109,Westlaw (AI assisted legal research),Department-wide,continues,DOJ-0109,DOJ-0109,Westlaw (AI assisted legal research),Department of Justice / Department Wide,Deployed
+DOJ,DOJ-0110,ArcGIS,ENRD,renamed,DOJ-0293,DOJ-0293,Geospatial Tools,Department of Justice / Department wide,Deployed
+DOJ,DOJ-0111,Parallel Search from CaseText,ENRD,retired,DOJ-0111,DOJ-0111,Parallel Search from CaseText,Department of Justice / ENRD,Retired
+DOJ,DOJ-0112,Qualtrics,ENRD,continues,DOJ-0112,DOJ-0112,Qualtrics,Department of Justice / ENRD,Pre-deployment
+DOJ,DOJ-0113,SimplyFile,ENRD,continues,DOJ-0113,DOJ-0113,SimplyFile,Department of Justice / ENRD,Deployed
+DOJ,DOJ-0114,Veritone,ENRD,continues,DOJ-0114,DOJ-0114,Veritone,Department of Justice / ENRD,Pre-deployment
+DOJ,DOJ-0115,Zoom,ENRD,cots,,,,,
+DOJ,DOJ-0116,Critical Mention,EOUSA,continues,DOJ-0116,DOJ-0116,Critical Mention,Department of Justice / EOUSA,Deployed
+DOJ,DOJ-0117,Evidence.com - Axon,EOUSA,continues,DOJ-0117,DOJ-0117,Evidence.com,Department of Justice / EOUSA,Deployed
+DOJ,DOJ-0118,Flashpoint Ignite,EOUSA,retired,DOJ-0118,DOJ-0118,Flashpoint Ignite,Department of Justice / EOUSA,Retired
+DOJ,DOJ-0119,Veriato - Insider Threat Management and User Activity Monitoring,EOUSA,continues,DOJ-0119,DOJ-0119,Insider Threat Management and User Activity Monitoring,Department of Justice / EOUSA,Deployed
+DOJ,DOJ-0120,Object Classification Tool - Field Office Security Camera,FBI,continues,DOJ-0120,DOJ-0120,Object Classification Tool - Field Office Security Camera,Department of Justice / FBI,Deployed
+DOJ,DOJ-0121,"Data and Analytics: Data Synthesis, Filtering, and Linking (Procurement ID: 15F06722C0000258 )",FBI,continues,DOJ-0121,DOJ-0121,"Data Synthesis, Sentiment, Filtering, and Location Linking",Department of Justice / FBI,Deployed
+DOJ,DOJ-0122,Facial Recognition Technology (Procurement ID: 15F06723P0001356 ),FBI,continues,DOJ-0122,DOJ-0122,Facial Recognition Technology,Department of Justice / FBI,Deployed
+DOJ,DOJ-0123,Document Text Extraction and Language Translation Tool,FBI,continues,DOJ-0123,DOJ-0123,OCR and Translation,Department of Justice / FBI,Deployed
+DOJ,DOJ-0124,License Plate Reader 1,FBI,continues,DOJ-0124,DOJ-0124,License Plate Reader 1,Department of Justice / FBI,Deployed
+DOJ,DOJ-0125,Enterprise Telecommunications Information System,FBI,continues,DOJ-0125,DOJ-0125,Enterprise Telecommunications Information System,Department of Justice / FBI,Deployed
+DOJ,DOJ-0126,Facial Recognition Technology and Data Mapping Tools - 1 (Procurement ID: 15F06720P0001515),FBI,continues,DOJ-0126,DOJ-0126,Facial Recognition Technology and Data Mapping Tools,Department of Justice / FBI,Deployed
+DOJ,DOJ-0127,Human Language Extraction and Translation Technology,FBI,continues,DOJ-0127,DOJ-0127,Human Language Extraction and Translation Technology,Department of Justice / FBI,Deployed
+DOJ,DOJ-0128,Attrition and Background Models Capability,FBI,retired,DOJ-0128,DOJ-0128,Attrition and Background Models Capability,Department of Justice / FBI,Retired
+DOJ,DOJ-0129,Audio and Video Recording Management Tool (Procurement ID: 15F06724F0002009),FBI,continues,DOJ-0129,DOJ-0129,Audio and Video Recording Management Tool,Department of Justice / FBI,Deployed
+DOJ,DOJ-0130,License Plate Reader 2 (Procurement ID: 15F06720P0001767D),FBI,continues,DOJ-0130,DOJ-0130,License Plate Reader 2,Department of Justice / FBI,Deployed
+DOJ,DOJ-0131,"License Plate Reader 3 
+(APP-00325)",FBI,continues,DOJ-0131,DOJ-0131,License Plate Reader 3,Department of Justice / FBI,Deployed
+DOJ,DOJ-0132,National Crime Information Center,FBI,continues,DOJ-0132,DOJ-0132,National Crime Information Center,Department of Justice / FBI,Pre-deployment
+DOJ,DOJ-0133,National Data Exchange,FBI,continues,DOJ-0133,DOJ-0133,National Data Exchange,Department of Justice / FBI,Deployed
+DOJ,DOJ-0134,National Instant Criminal Background Check System,FBI,continues,DOJ-0134,DOJ-0134,National Instant Criminal Background Check System,Department of Justice / FBI,Pre-deployment
+DOJ,DOJ-0135,Next Generation Identification (NGI),FBI,continues,DOJ-0135,DOJ-0135,Next Generation Identification,Department of Justice / FBI,Deployed
+DOJ,DOJ-0136,TIPS,FBI,continues,DOJ-0136,DOJ-0136,TIPS,Department of Justice / FBI,Deployed
+DOJ,DOJ-0137,Facial Recognition Technology and Data Mapping Tools - 2 (Procurement ID: 15F06720P0001275),FBI,continues,DOJ-0137,DOJ-0137,Facial Recognition Technology and Data Mapping Tools - 2,Department of Justice / FBI,Deployed
+DOJ,DOJ-0138,Autonomous Detection and Monitoring (Procurement ID: 15F06721P0002431),FBI,continues,DOJ-0138,DOJ-0138,"Language Translation,  Optical Character Recognition (OCR), Object Detection, Language Detection, Alert Noise Reduction",Department of Justice / FBI,Deployed
+DOJ,DOJ-0139,Adobe Acrobat,FBOP,renamed,DOJ-0295,DOJ-0295,FOIA Production Tools,Department of Justice / Department wide,Deployed
+DOJ,DOJ-0140,ahrefs,FBOP,retired,,,,,
+DOJ,DOJ-0141,aifreebox.com,FBOP,retired,,,,,
+DOJ,DOJ-0142,ASCVD (Atherosclerotic Cardiovascular Disease) Risk Estimator,FBOP,continues,DOJ-0142,DOJ-0142,ASCVD (Atherosclerotic Cardiovascular Disease) Risk Estimator,Department of Justice / FBOP,Deployed
+DOJ,DOJ-0143,Automated Medication Dispensing Cabinet (Pyxis),FBOP,continues,DOJ-0143,DOJ-0143,Automated Medication Dispensing Cabinet,Department of Justice / FBOP,Deployed
+DOJ,DOJ-0144,Automated Staffing Tool,FBOP,continues,DOJ-0144,DOJ-0144,Automated Staffing Tool,Department of Justice / FBOP,Deployed
+DOJ,DOJ-0145,Aztec Learning Software,FBOP,continues,DOJ-0145,DOJ-0145,Aztec Learning Software,Department of Justice / FBOP,Pre-deployment
+DOJ,DOJ-0146,BRAVO Classification,FBOP,continues,DOJ-0146,DOJ-0146,BRAVO Classification,Department of Justice / FBOP,Deployed
+DOJ,DOJ-0147,Building Automation Systems,FBOP,continues,DOJ-0147,DOJ-0147,Building Automation Systems,Department of Justice / FBOP,Deployed
+DOJ,DOJ-0148,ChatGPT,FBOP,retired,,,,,
+DOJ,DOJ-0149,Community Treatment Pipeline Screening,FBOP,continues,DOJ-0149,DOJ-0149,Community Treatment Pipeline Screening,Department of Justice / FBOP,Deployed
+DOJ,DOJ-0150,Descript,FBOP,continues,DOJ-0150,DOJ-0150,Descript,Department of Justice / FBOP,Deployed
+DOJ,DOJ-0151,Federal Bureau of Prisons Inmate Population Projections,FBOP,retired,,,,,
+DOJ,DOJ-0152,Gemini,FBOP,retired,,,,,
+DOJ,DOJ-0153,Google Translate,FBOP,continues,DOJ-0153,DOJ-0153,Google Translate,Department of Justice / FBOP,Deployed
+DOJ,DOJ-0154,Grammarly,FBOP,retired,,,,,
+DOJ,DOJ-0155,InterQual,FBOP,retired,DOJ-0155,DOJ-0155,InterQual,Department of Justice / FBOP,Retired
+DOJ,DOJ-0156,Medical Claims Adjudication,FBOP,continues,DOJ-0156,DOJ-0156,Medical Claims Adjudication,Department of Justice / FBOP,Deployed
+DOJ,DOJ-0157,Medical Designations Calculator,FBOP,continues,DOJ-0157,DOJ-0157,Medical Designations Calculator,Department of Justice / FBOP,Deployed
+DOJ,DOJ-0158,NLETs Arrest Classification,FBOP,continues,DOJ-0158,DOJ-0158,NLETs Arrest Classification,Department of Justice / FBOP,Deployed
+DOJ,DOJ-0159,Pathfinder,FBOP,continues,DOJ-0159,DOJ-0159,Pathfinder,Department of Justice / FBOP,Deployed
+DOJ,DOJ-0160,Prisoner Assessment Tool Targeting Estimated Risk and Needs (PATTERN),FBOP,continues,DOJ-0160,DOJ-0160,Prisoner Assessment Tool Targeting Estimated Risk and Needs (PATTERN),Department of Justice / FBOP,Deployed
+DOJ,DOJ-0161,Psychological Test Interpretation - Pearson Assessments,FBOP,continues,DOJ-0161,DOJ-0161,Psychological Test Interpretation - Pearson Assessments,Department of Justice / FBOP,Deployed
+DOJ,DOJ-0162,reCAPTCHA,FBOP,continues,DOJ-0162,DOJ-0162,reCAPTCHA,Department of Justice / FBOP,Deployed
+DOJ,DOJ-0163,Static-99 Sex Offender Data System (SODS),FBOP,continues,DOJ-0163,DOJ-0163,Static-99 Sex Offender Data System (SODS),Department of Justice / FBOP,Deployed
+DOJ,DOJ-0164,The R Project for Statistical Computing,FBOP,retired,DOJ-0164,DOJ-0164,The R Project for Statistical Computing,Department of Justice / FBOP,Retired
+DOJ,DOJ-0165,Thomson Reuters Drafting Assistant Tool for MS Word,FBOP,retired,DOJ-0165,DOJ-0165,Thomson Reuters Drafting Assistant Tool for MS Word,Department of Justice / FBOP,Retired
+DOJ,DOJ-0166,"TruNarc, Smiths Detection",FBOP,continues,DOJ-0166,DOJ-0166,"TruNarc, Smith Detection",Department of Justice / FBOP,Deployed
+DOJ,DOJ-0167,Trunet Systems,FBOP,continues,DOJ-0167,DOJ-0167,Trunet Systems,Department of Justice / FBOP,Deployed
+DOJ,DOJ-0168,Truview,FBOP,continues,DOJ-0168,DOJ-0168,Truview,Department of Justice / FBOP,Deployed
+DOJ,DOJ-0169,UAS Threat Detector,FBOP,continues,DOJ-0169,DOJ-0169,UAS Threat Detector,Department of Justice / FBOP,Deployed
+DOJ,DOJ-0170,UpToDate,FBOP,continues,DOJ-0170,DOJ-0170,UpToDate,Department of Justice / FBOP,Deployed
+DOJ,DOJ-0171,Veritone,FBOP,retired,DOJ-0171,DOJ-0171,Veritone,Department of Justice / FBOP,Retired
+DOJ,DOJ-0172,Wellsaid,FBOP,continues,DOJ-0172,DOJ-0172,Wellsaid,Department of Justice / FBOP,Deployed
+DOJ,DOJ-0173,Perimeter Detection Fence,FBOP,retired,DOJ-0173,DOJ-0173,Perimeter Detection Fence (FLIR),Department of Justice / FBOP,Retired
+DOJ,DOJ-0174,Exiger Supply Chain Risk Management - DDIQ Research Engine,JMD,continues,DOJ-0174,DOJ-0174,Exiger Supply Chain Risk Management - DDIQ Research Engine,Department of Justice / JMD,Deployed
+DOJ,DOJ-0175,Exiger Supply Chain Risk Management - DDIQ Due Diligence Analytics,JMD,continues,DOJ-0175,DOJ-0175,Exiger Supply Chain Risk Management - DDIQ Due Diligence Analytics,Department of Justice / JMD,Deployed
+DOJ,DOJ-0177,CoPilot,JMD,continues,DOJ-0177,DOJ-0177,CoPilot,Department of Justice / Department wide,Pre-deployment
+DOJ,DOJ-0179,Savan Group Intelligent Records Consolidation Tool,JMD,retired,DOJ-0179,DOJ-0179,Savan Group Intelligent Records Consolidation Tool,Department of Justice / JMD,Retired
+DOJ,DOJ-0180,Veritone,NSD,renamed,DOJ-0244,DOJ-0244,Veritone,Department of Justice / Department wide,Deployed
+DOJ,DOJ-0181,Salesforce,NSD,continues,DOJ-0181,DOJ-0181,Salesforce,Department of Justice / JMD / NSD,Pre-deployment
+DOJ,DOJ-0184,Enhanced Proactive Financial Analysis Techniques for Fusion Desktop,OCDETF,continues,DOJ-0184,DOJ-0184,Enhanced Proactive Financial Analysis Techniques for Fusion Desktop,Department of Justice / JMD / OCDETF,Pre-deployment
+DOJ,DOJ-0185,FinCEN SAR Summarization,OCDETF,continues,DOJ-0185,DOJ-0185,FinCEN Data Summarization,Department of Justice / JMD / OCDETF,Pre-deployment
+DOJ,DOJ-0186,Generation of Graphs and Charts for OCDETF applications,OCDETF,continues,DOJ-0186,DOJ-0186,Generation of Graphs and Charts,Department of Justice / JMD / OCDETF,Pre-deployment
+DOJ,DOJ-0187,Generation of Large Test Data Sets for OCDETF applications,OCDETF,continues,DOJ-0187,DOJ-0187,Generation of Large Test Data Sets,Department of Justice / JMD / OCDETF,Pre-deployment
+DOJ,DOJ-0188,Machine Learning for Decision Support for Fusion Desktop,OCDETF,continues,DOJ-0188,DOJ-0188,Machine Learning for Decision Support for Fusion Desktop,Department of Justice / JMD / OCDETF,Pre-deployment
+DOJ,DOJ-0189,Machine Learning for Decision Support for OCDETF MIS,OCDETF,continues,DOJ-0189,DOJ-0189,Machine Learning for Decision Support for DOJ MIS,Department of Justice / JMD / OCDETF,Pre-deployment
+DOJ,DOJ-0190,Narrative Analysis for OCDETF Fusion Desktop,OCDETF,continues,DOJ-0190,DOJ-0190,Narrative Analysis for Fusion Desktop,Department of Justice / JMD / OCDETF,Pre-deployment
+DOJ,DOJ-0191,Narrative Analysis for OCDETF MIS,OCDETF,continues,DOJ-0191,DOJ-0191,Narrative Analysis for DOJ MIS,Department of Justice / JMD / OCDETF,Pre-deployment
+DOJ,DOJ-0192,Train ML on Intelligence Analyst Best Practices,OCDETF,continues,DOJ-0192,DOJ-0192,Train ML on Intelligence Analyst Best Practices,Department of Justice / JMD / OCDETF,Pre-deployment
+DOJ,DOJ-0193,Azure AI Speech to Text Managed Service - Voice Transcription to Text,OIG,continues,DOJ-0193,DOJ-0193,Speech to Text Managed Service - Voice Transcription to Text,Department of Justice / OIG,Deployed
+DOJ,DOJ-0194,Azure OpenAI Services - Analysis of audit reports,OIG,continues,DOJ-0194,DOJ-0194,Inspection Productivity Tool,Department of Justice / OIG,Pre-deployment
+DOJ,DOJ-0195,Azure OpenAI Services - Component-specific chatbot service,OIG,continues,DOJ-0195,DOJ-0195,Internal Component-specific chatbot service,Department of Justice / OIG,Pilot
+DOJ,DOJ-0196,Dragon,OIG,continues,DOJ-0196,DOJ-0196,Dragon,Department of Justice / OIG,Deployed
+DOJ,DOJ-0197,Informatica - CLAIRE,OIG,continues,DOJ-0197,DOJ-0197,Informatica - CLAIRE,Department of Justice / OIG,Deployed
+DOJ,DOJ-0198,Nlets Nationwide License Plate Reader Pointer Index,OIG,continues,DOJ-0198,DOJ-0198,Nlets Nationwide License Plate Reader Pointer Index,Department of Justice / OIG,Deployed
+DOJ,DOJ-0199,Axon,OIG,continues,DOJ-0199,DOJ-0199,Axon,Department of Justice / OIG,Deployed
+DOJ,DOJ-0200,SAS Enterprise Miner - Grant risk assessment model,OIG,retired,DOJ-0200,DOJ-0200,SAS Enterprise Miner - Grant risk assessment model,Department of Justice / OIG,Retired
+DOJ,DOJ-0201,MACO Project: Law Enforcement CAD Data Autocoder,OJP,continues,DOJ-0201,DOJ-0201,MACO Project: Law Enforcement CAD Data Autocoder,Department of Justice / OJP,Pre-deployment
+DOJ,DOJ-0202,"MS Streams Transcription ML Service - Meeting the Basic Needs of Crime Victims in Underserved Communities:
+Piloting New Approaches to Support Victim Services",OJP,cots,,,,,
+DOJ,DOJ-0203,Offense Text Auto-Coder (OTAC) - Automated offense coder from offense charge text strings used for the BJS National Pretrial Reporting Program,OJP,continues,DOJ-0203,DOJ-0203,Offense Text Auto-Coder (OTAC) - Automated offense coder from offense charge text strings used for the BJS National Pretrial Reporting Program,Department of Justice / OJP,Deployed
+DOJ,DOJ-0204,Prisoner Assessment Tool Targeting Estimated Risk and Needs (PATTERN),OJP,merged,DOJ-0160,DOJ-0160,Prisoner Assessment Tool Targeting Estimated Risk and Needs (PATTERN),Department of Justice / FBOP,Deployed
+DOJ,DOJ-0205,Rapid Offense Text Autocoder (ROTA) - Automated offense coder from offense charge text strings used for the BJS Criminal Cases in State Courts,OJP,continues,DOJ-0205,DOJ-0205,Rapid Offense Text Autocoder (ROTA) - Automated offense coder from offense charge text strings used for the BJS Criminal Cases in State Courts,Department of Justice / OJP,Deployed
+DOJ,DOJ-0206,Research Abstract Screening for CrimeSolutions,OJP,retired,DOJ-0206,DOJ-0206,Research Abstract Screening for CrimeSolutions,Department of Justice / OJP,Retired
+DOJ,DOJ-0207,Veritone Illuminate,OPR,merged,DOJ-0039,DOJ-0039,Veritone Illuminate,Department of Justice / ATR,Deployed
+DOJ,DOJ-0208,Adobe,PAO,continues,DOJ-0208,DOJ-0208,Adobe,Department of Justice / PAO,Pre-deployment
+DOJ,DOJ-0209,EEG - Live Captioning,PAO,cots,,,,,
+DOJ,DOJ-0210,Hootsuite,PAO,continues,DOJ-0210,DOJ-0210,Hootsuite,Department of Justice / PAO,Deployed
+DOJ,DOJ-0211,Social Media Products,PAO,cots,,,,,
+DOJ,DOJ-0212,Veritone Digital Media Hub,PAO,continues,DOJ-0212,DOJ-0212,Veritone Digital Media Hub,Department of Justice / PAO,Deployed
+DOJ,DOJ-0213,Lexis Nexis (People Search),PARDON,continues,DOJ-0213,DOJ-0213,Lexis Nexis (People Search),Department of Justice / PARDON,Deployed
+DOJ,DOJ-0214,LexisNexis (AI assisted legal research),PARDON,merged,DOJ-0105,DOJ-0105,LexisNexis (AI assisted legal research),Department of Justice / Department Wide,Deployed
+DOJ,DOJ-0215,Pacer Search,PARDON,continues,DOJ-0215,DOJ-0215,Pacer Search,Department of Justice / PARDON,Deployed
+DOJ,DOJ-0216,Westlaw (AI assisted legal research),PARDON,merged,DOJ-0109,DOJ-0109,Westlaw (AI assisted legal research),Department of Justice / Department Wide,Deployed
+DOJ,DOJ-0217,Westlaw (People Search),PARDON,continues,DOJ-0217,DOJ-0217,Westlaw (People Search),Department of Justice / PARDON,Deployed
+DOJ,DOJ-0219,ProLaw,PRAO,renamed,DOJ-0266,DOJ-0266,ProLaw,Department of Justice / PRAO,Deployed
+DOJ,DOJ-0220,AWS Transcribe,TAX,continues,DOJ-0220,DOJ-0220,AWS Transcribe,Department of Justice / TAX,Deployed
+DOJ,DOJ-0221,AWS Translate,TAX,continues,DOJ-0221,DOJ-0221,AWS Translate,Department of Justice / TAX,Deployed
+DOJ,DOJ-0222,JAWS,TAX,continues,DOJ-0222,DOJ-0222,JAWS (Text-to-Speech Assistant for Accessibility),Department of Justice / TAX,Deployed
+DOJ,DOJ-0223,OnCue,TAX,continues,DOJ-0223,DOJ-0223,Trial Presentation Software,Department of Justice / TAX,Deployed
+DOJ,DOJ-0224,TextMap,TAX,continues,DOJ-0224,DOJ-0224,Deposition Transcript Management,Department of Justice / TAX,Deployed
+DOJ,DOJ-0225,Axon Video Retention Solution (VRS) - object recognition and redaction,USMS,continues,DOJ-0225,DOJ-0225,Axon Video Retention Solution (VRS) - object recognition and redaction,Department of Justice / USMS,Deployed
+DOJ,DOJ-0226,Clearview AI,USMS,continues,DOJ-0226,DOJ-0226,Facial Recognition Technology,Department of Justice / USMS,Deployed
+DOJ,DOJ-0227,JARS - JMIS,USMS,continues,DOJ-0227,DOJ-0227,JMIS: JARS,Department of Justice / USMS,Deployed
+DOJ,DOJ-0228,Route Optimizer - JMIS,USMS,continues,DOJ-0228,DOJ-0228,JMIS: Route Optimizer,Department of Justice / USMS,Deployed
+DOJ,DOJ-0229,UiPath OCR activity,USMS,continues,DOJ-0229,DOJ-0229,UiPath OCR activity,Department of Justice / USMS,Pre-deployment
+DOJ,DOJ-0230,Unmanned Aerial Systems (UAS),USMS,continues,DOJ-0230,DOJ-0230,Unmanned Aerial Systems (UAS),Department of Justice / USMS,Deployed
+DOJ,DOJ-0231,Video Transcription Tool,USMS,continues,DOJ-0231,DOJ-0231,Video Transcription Tool,Department of Justice / USMS,Deployed
+DOJ,DOJ-0232,Axon Video Retention Solution (VRS) - Transcription,USMS,continues,DOJ-0232,DOJ-0232,Axon Video Retention Solution (VRS) - Transcription,Department of Justice / USMS,Deployed
+DOJ,DOJ-0233,Open Source Investigative Tool (Procurement ID: NNG15SC19B),USMS,continues,DOJ-0233,DOJ-0233,Open Source Investigative Tool,Department of Justice / USMS,Deployed
+DOJ,DOJ-0234,Prisoner Movement Management (JPMM) - JPATS,USMS,continues,DOJ-0234,DOJ-0234,JPATS Mobile App (Biometrics),Department of Justice / USMS,Deployed
+DOJ,DOJ-0235,Aware,USNCB,continues,DOJ-0235,DOJ-0235,Aware,Department of Justice / USNCB,Deployed
+DOJ,DOJ-0236,Language Weaver,USNCB,retired,DOJ-0236,DOJ-0236,Language Weaver,Department of Justice / USNCB,Retired
+DOJ,DOJ-0237,LexisNexis,USNCB,merged,DOJ-0019,DOJ-0019,LexisNexis Accurint,Department of Justice / ATF,Deployed
+DOJ,DOJ-0238,Westlaw,USNCB,merged,DOJ-0217,DOJ-0217,Westlaw (People Search),Department of Justice / PARDON,Deployed
+DOJ,DOJ-0239,Thomson Reuters CLEAR,USNCB,continues,DOJ-0239,DOJ-0239,Thomson Reuters CLEAR,Department of Justice / USNCB,Deployed
+DOJ,DOJ-0240,Azure OpenAI Services - AI Assistant,USTP,continues,DOJ-0240,DOJ-0240,USTP AI Assistant,Department of Justice / USTP,Pre-deployment
+DOJ,DOJ-0241,Vendor AI Assistant,USTP,cots,,,,,
+HHS,H24-001,Design Your Facility,ACF,retired,H25-001,,Design Your Facility,HHS/ACF,Retired
+HHS,H24-002,Discover Financial Business Intelligence System (FBIS) Report Analysis (Sub-CAN Line Items),ACF,continues,H25-002,,Discover Financial Business Intelligence System (FBIS) Report Analysis (Sub-CAN Line Items),HHS/ACF,Pilot
+HHS,H24-003,Grant Spend Health Analysis,ACF,retired,H25-003,,Grant Spend Health Analysis,HHS/ACF,Retired
+HHS,H24-004,Structuring and Validating Completeness of Case Data Information,ACF,continues,H25-004,,Structuring and Validating Completeness of Case Data Information,HHS/ACF,Deployed
+HHS,H24-005,Triaging Notice of Concern Submissions,ACF,renamed,H25-005,,Structuring Notice of Concern Data,HHS/ACF,Deployed
+HHS,H24-006,Unaccompanied Children Program Policy & Procedure Research Tool,ACF,continues,H25-006,,Unaccompanied Children Program Policy & Procedure Research Tool,HHS/ACF,Pilot
+HHS,H24-007,Unaccompanied Children Process Model Digital Twins,ACF,retired,H25-007,,Unaccompanied Children Process Model Digital Twins,HHS/ACF,Retired
+HHS,H24-008,Analyzing Public Comments on Proposed Rule,ACF,retired,H25-008,,Analyzing Public Comments on Proposed Rule,HHS/ACF,Retired
+HHS,H24-009,Outreach List Segmentation,ACF,retired,H25-009,,Outreach List Segmentation,HHS/ACF,Retired
+HHS,H24-010,Ask HR Policy,ACF,continues,H25-010,,Ask HR Policy,HHS/ACF,Deployed
+HHS,H24-011,Child Welfare Information Gateway OneReach Application,ACF,renamed,H25-011,,"Child Welfare Information Automated Inquiry System
+
+(Note: previously named ""Child Welfare Information Gateway OneReach Application"")",HHS/ACF,Deployed
+HHS,H24-012,Collective Bargaining Compass,ACF,continues,H25-012,,Collective Bargaining Compass,HHS/ACF,Deployed
+HHS,H24-013,Discover User Assistant,ACF,continues,H25-013,,Discover User Assistant,HHS/ACF,Deployed
+HHS,H24-014,Policy Knowledge Base Data Migration,ACF,retired,H25-014,,Policy Knowledge Base Data Migration,HHS/ACF,Retired
+HHS,H24-015,Qualitative analysis,ACF,continues,H25-015,,Qualitative Analysis,HHS/ACF,Deployed
+HHS,H24-016,AHRQ Search,AHRQ,continues,H25-030,,AHRQ Search,HHS/AHRQ/CQuIPS,Deployed
+HHS,H24-017,Chatbot,AHRQ,retired,H25-031,,Chatbot,HHS/AHRQ/CQuIPS,Retired
+HHS,H24-018,Chatbot,AHRQ,retired,H25-032,,Chatbot,HHS/AHRQ/CQuIPS,Retired
+HHS,H24-019,Enhancing Diversity in Peer Review - Pilot,AHRQ,retired,H25-035,,Enhancing Diversity in Peer Review - Pilot,HHS/AHRQ/OEREP,Retired
+HHS,H24-020,NLQuery- As Data or Pulse,AHRQ,retired,H25-033,,NLQuery- As Data or Pulse,HHS/AHRQ/CQuIPS,Retired
+HHS,H24-021,Quality and Safety Review System AI-enabled automated abstraction,AHRQ,retired,H25-034,,Quality and Safety Review System AI-enabled automated abstraction,HHS/AHRQ/CQuIPS,Retired
+HHS,H24-024,emPOWER AI,ASPR,continues,H25-046,,emPOWER AI,HHS/ASPR/ODAIA,Deployed
+HHS,H24-034,Adverse Childhood Experiences (ACEs) Literature Review Dashboard,CDC,retired,H25-050,,Adverse Childhood Experiences (ACEs) Literature Review Dashboard,HHS/CDC,Retired
+HHS,H24-035,Automated Analysis of Injury Control Research Center (ICRC) Annual Progress Reports (APRs) using Large Language Models,CDC,continues,H25-051,,Automated Analysis of Injury Control Research Center (ICRC) Annual Progress Reports (APRs) using Large Language Models,HHS/CDC,Pilot
+HHS,H24-036,Detecting Stimulant and Opioid Misuse and Illicit Use,CDC,continues,H25-052,,Detecting Stimulant and Opioid Misuse and Illicit Use,HHS/CDC,Pilot
+HHS,H24-037,DHP Virtual Assistant,CDC,continues,H25-053,,DHP Virtual Assistant,HHS/CDC,Pilot
+HHS,H24-038,Fuzzy matching tool,CDC,continues,H25-054,,Fuzzy matching tool,HHS/CDC,Pilot
+HHS,H24-039,Global (GIB) Initiative for Influenza Vaccine Equity (GIIVE): Ensuring Universal Access,CDC,renamed,H25-055,,Reviewing Global Influenza Vaccine Literature,HHS/CDC,Pilot
+HHS,H24-040,HIV Data Virtual Assistant,CDC,continues,H25-056,,HIV Data Virtual Assistant,HHS/CDC,Pre-deployment
+HHS,H24-041,Identify infrastructure supports for physical activity (e.g. sidewalks) in satellite and roadway images,CDC,continues,H25-057,,Identify infrastructure supports for physical activity (e.g. sidewalks) in satellite and roadway images,HHS/CDC,Deployed
+HHS,H24-042,Immunization Information Systems Guidance Documentation Navigation and Management (IDAB EDAV Azure OpenAI Technology Use),CDC,continues,H25-058,,Immunization Information Systems Guidance Documentation Navigation and Management (IDAB EDAV Azure OpenAI Technology Use),HHS/CDC,Pre-deployment
+HHS,H24-043,LaserAI,CDC,continues,H25-059,,LaserAI,HHS/CDC,Pilot
+HHS,H24-044,NewsScape,CDC,continues,H25-060,,NewsScape,HHS/CDC,Pilot
+HHS,H24-045,RAPID Analysis of Policy and Program Documents (RAPID),CDC,continues,H25-062,,RAPID Analysis of Policy and Program Documents (RAPID),HHS/CDC,Pilot
+HHS,H24-046,SewerScout: Automated on-site sewage facility detection from aerial imagery to identify failed systems,CDC,continues,H25-063,,SewerScout: Automated on-site sewage facility detection from aerial imagery to identify failed systems,HHS/CDC,Pre-deployment
+HHS,H24-047,Sidekick Comms bot Offering User-friendly Tips (SCOUT),CDC,continues,H25-064,,Sidekick Comms bot Offering User-friendly Tips (SCOUT),HHS/CDC,Deployed
+HHS,H24-048,Transcribing Cognitive Interviews with Whisper,CDC,continues,H25-065,,Transcribing Cognitive Interviews with Whisper,HHS/CDC,Deployed
+HHS,H24-049,Use of Natural Language Processing for Topic Modeling to Automate Review of Public Comments to Notice of Proposed Rulemaking,CDC,continues,H25-066,,Use of Natural Language Processing for Topic Modeling to Automate Review of Public Comments to Notice of Proposed Rulemaking,HHS/CDC,Pilot
+HHS,H24-050,Center for Forecasting and Outbreak Analytics Disease Modeling,CDC,renamed,H25-151,,Center for Forecast and Analytics (CFA) Model Studio,HHS/CDC,Pilot
+HHS,H24-051,ChatCDC- CDC Enterprise GenAI Chatbot: Bring your own Enterprise Data (Data Analysis),CDC,merged,H25-068,,CDC Chatbot - Enterprise Data Assistant,HHS/CDC,Deployed
+HHS,H24-052,ChatCDC- CDC Enterprise GenAI Chatbot: Bring your own Enterprise Data (Summarization),CDC,merged,H25-068,,CDC Chatbot - Enterprise Data Assistant,HHS/CDC,Deployed
+HHS,H24-053,Leveraging AI for Metadata Tagging for Enterprise Data Catalog of CDC,CDC,continues,H25-069,,Leveraging AI for Metadata Tagging for Enterprise Data Catalog of CDC,HHS/CDC,Deployed
+HHS,H24-054,Malaria parasites DNA barcode geography classification,CDC,continues,H25-070,,Malaria parasites DNA barcode geography classification,HHS/CDC,Deployed
+HHS,H24-055,The School Closure Awareness System,CDC,continues,H25-071,,The School Closure Awareness System,HHS/CDC,Deployed
+HHS,H24-056,Using Generative AI for Stance Analysis of Public Comments on CDC’s Proposed Rules,CDC,continues,H25-072,,Using Generative AI for Stance Analysis of Public Comments on CDC’s Proposed Rules,HHS/CDC,Deployed
+HHS,H24-057,A reusable NLP pipeline for clinical narratives preprocessing and characterization,CDC,retired,H25-073,,A reusable NLP pipeline for clinical narratives preprocessing and characterization,HHS/CDC,Retired
+HHS,H24-058,Autocoding to Support Adverse Drug Event Surveillance,CDC,continues,H25-074,,Autocoding to Support Adverse Drug Event Surveillance,HHS/CDC,Pilot
+HHS,H24-059,Automating LIMS Bioinformatics Workflow Configuration and Enhancing Lab Quality Management with AI,CDC,continues,H25-075,,Automating LIMS Bioinformatics Workflow Configuration and Enhancing Lab Quality Management with AI,HHS/CDC,Pilot
+HHS,H24-060,DGMH AI Chatbot,CDC,continues,H25-076,,DGMH AI Chatbot,HHS/CDC,Pilot
+HHS,H24-061,Distiller SR: AI to screen research articles for Community Guide reviews,CDC,continues,H25-077,,Distiller SR: AI to screen research articles for Community Guide reviews,HHS/CDC,Pilot
+HHS,H24-062,Evaluating Generative AI for polio containment.,CDC,retired,H25-078,,Evaluating Generative AI for polio containment.,HHS/CDC,Retired
+HHS,H24-063,Respiratory Virus Response (RVR) Data Analysis Concept,CDC,continues,H25-079,,Respiratory Virus Response (RVR) Data Analysis Concept,HHS/CDC,Pilot
+HHS,H24-064,School LLM initial abstract review process ,CDC,continues,H25-080,,School LLM initial abstract review process,HHS/CDC,Pilot
+HHS,H24-065,ChatCDC - CDC Enterprise Generative AI Chatbot (Content Editing),CDC,merged,H25-081,,CDC Chatbot,HHS/CDC,Deployed
+HHS,H24-066,ChatCDC - CDC Enterprise Generative AI Chatbot (Data Extraction),CDC,merged,H25-081,,CDC Chatbot,HHS/CDC,Deployed
+HHS,H24-067,ChatCDC - CDC Enterprise Generative AI Chatbot (Ideation),CDC,merged,H25-081,,CDC Chatbot,HHS/CDC,Deployed
+HHS,H24-068,ChatCDC - CDC Enterprise Generative AI Chatbot (Software Development),CDC,merged,H25-081,,CDC Chatbot,HHS/CDC,Deployed
+HHS,H24-069,ChatCDC - CDC Enterprise Generative AI Chatbot (Summarization),CDC,merged,H25-081,,CDC Chatbot,HHS/CDC,Deployed
+HHS,H24-070,DCIPHER (SEDRIC) AIP for Advanced Foodborne Outbreak Investigation (AI Summarization),CDC,merged,H25-084,,1CDP (SEDRIC) AIP for Advanced Foodborne Outbreak Investigation (AI Summarization and Receipt Reading),HHS/CDC,Deployed
+HHS,H24-071,DCIPHER (SEDRIC) AIP for Advanced Foodborne Outbreak Investigation (Receipt Reading),CDC,merged,H25-084,,1CDP (SEDRIC) AIP for Advanced Foodborne Outbreak Investigation (AI Summarization and Receipt Reading),HHS/CDC,Deployed
+HHS,H24-073,Genetic distance computation method for comparing complex multi-locus parasite (Cyclospora) genotypes,CDC,continues,H25-085,,Genetic distance computation method for comparing complex multi-locus parasite (Cyclospora) genotypes,HHS/CDC,Deployed
+HHS,H24-074,MedCoder - Coding literal text cause of death information reported on death certificates to ICD-10,CDC,continues,H25-086,,MedCoder - Coding literal text cause of death information reported on death certificates to ICD-10,HHS/CDC,Deployed
+HHS,H24-075,NCIRD SmartFind ChatBots - Public and Internal ,CDC,continues,H25-087,,NCIRD SmartFind ChatBots - Public and Internal,HHS/CDC,Deployed
+HHS,H24-076,NIOSH Industry and Occupation Computerized Coding System (NIOCCS),CDC,continues,H25-088,,NIOSH Industry and Occupation Computerized Coding System (NIOCCS),HHS/CDC,Deployed
+HHS,H24-077,Nowcasting Injury Trends ,CDC,continues,H25-089,,Nowcasting Injury Trends,HHS/CDC,Deployed
+HHS,H24-078,Risk Assessment Module (RAM) for the National Diabetes Prevention Program (National DPP) Operations Center.,CDC,continues,H25-090,,Risk Assessment Module (RAM) for the National Diabetes Prevention Program (National DPP) Operations Center.,HHS/CDC,Deployed
+HHS,H24-079,Semi-Automated Nonresponse Detection for Surveys (SANDS),CDC,continues,H25-091,,Semi-Automated Nonresponse Detection for Surveys (SANDS),HHS/CDC,Deployed
+HHS,H24-080,Sequential Coverage Algorithm (SCA) and partial Expectation-Maximization (EM) estimation in Record Linkage,CDC,continues,H25-092,,Sequential Coverage Algorithm (SCA) and partial Expectation-Maximization (EM) estimation in Record Linkage,HHS/CDC,Deployed
+HHS,H24-081,TowerScout: Automated cooling tower detection from aerial imagery for Legionnaires' Disease outbreak investigation,CDC,continues,H25-093,,TowerScout: Automated cooling tower detection from aerial imagery for Legionnaires' Disease outbreak investigation,HHS/CDC,Deployed
+HHS,H24-082,Creation of synthetic Survey-like Insurance Names for use coding NHIS private insurance responses,CDC,retired,,,,,
+HHS,H24-083,Development of in-silico genomic and patient datasets using generative ML algorithms,CDC,retired,H25-095,,Development of in-silico genomic and patient datasets using generative ML algorithms,HHS/CDC,Retired
+HHS,H24-084,Mastering Metadata: AI-Powered Governance for Data Insights,CDC,retired,,,,,
+HHS,H24-085,PII detection using Private AI ,CDC,retired,,,,,
+HHS,H24-086,Reddit Post Analysis for Sexual Health Using Large Language Models,CDC,retired,,,,,
+HHS,H24-087,Retrieval Augmented Generation (RAG) with Q-Bank,CDC,retired,H25-098,,Retrieval Augmented Generation (RAG) with Q-Bank,HHS/CDC,Retired
+HHS,H24-088,Using generative AI to gain insight of older adult falls,CDC,retired,H25-099,,Using generative AI to gain insight of older adult falls,HHS/CDC,Retired
+HHS,H24-089,AI-assisted comment triaging tool,CMS,continues,H25-179,,AI-assisted comment triaging tool,HHS/CMS/CM,Deployed
+HHS,H24-093,Enhanced Direct Enrollment Outlier Detection,CMS,continues,H25-152,,Enhanced Direct Enrollment Outlier Detection,HHS/CMS/CCIIO,Pre-deployment
+HHS,H24-095,Feedback Analysis Solution (FAS),CMS,continues,H25-172,,Feedback Analysis Solution (FAS),HHS/CMS/CCSQ,Deployed
+HHS,H24-096,IT System Utilization Optimization,CMS,continues,H25-153,,IT System Utilization Optimization,HHS/CMS/CCIIO,Pre-deployment
+HHS,H24-097,Knowledge Management Platform,CMS,renamed,H25-197,,Knowledge Management Solution,HHS/CMS/OFM,Pre-deployment
+HHS,H24-098,Risk Adjustment Outlier Analysis,CMS,continues,H25-154,,Risk Adjustment Outlier Analysis,HHS/CMS/CCIIO,Pre-deployment
+HHS,H24-099,Agent/Broker Fraud Analysis,CMS,continues,H25-155,,Agent/Broker Fraud Analysis (ABCQI),HHS/CMS/CCIIO,Pre-deployment
+HHS,H24-100,CCSQ ServiceNow AI Search,CMS,continues,H25-173,,CCSQ ServiceNow AI Search,HHS/CMS/CCSQ,Deployed
+HHS,H24-102,"Relationships, Events, Contacts, and Outreach Network (RECON)",CMS,retired,,,,,
+HHS,H24-103,Complaint Analysis POC,CMS,renamed,H25-223,,Complaint Analysis,HHS/CMS/OPOLE,Pilot
+HHS,H24-106,Help Desk Responses,CMS,continues,H25-156,,Help Desk Responses,HHS/CMS/CCIIO,Pre-deployment
+HHS,H24-107,508 Accessibility Automation for Documents,CMS,renamed,H25-214,,508 Compliance Review MCP Server,HHS/CMS/OIT,Pre-deployment
+HHS,H24-109,Chat Client - Resource Library,CMS,renamed,H25-174,,Resource Library Assistant,HHS/CMS/CCSQ,Pre-deployment
+HHS,H24-110,Chatbot within Hub,CMS,continues,H25-157,,Chatbot within Hub,HHS/CMS/CCIIO,Pre-deployment
+HHS,H24-113,Medicare Part C/D Marketing Material Review,CMS,continues,H25-224,,Medicare Part C/D Marketing Material Review,HHS/CMS/OPOLE,Pre-deployment
+HHS,H24-116,QPP Admin Bot,CMS,continues,H25-175,,QPP Admin Bot,HHS/CMS/CCSQ,Pre-deployment
+HHS,H24-120,OAGM Rate Card,CMS,renamed,H25-185,,CMS Labor Analysis Wizard (CLAW),HHS/CMS/OAGM,Deployed
+HHS,H24-121,CCSQ Now Assist for CSM ,CMS,continues,H25-176,,CCSQ Now Assist for CSM,HHS/CMS/CCSQ,Deployed
+HHS,H24-122,AI Workspace,CMS,continues,H25-204,,AI Workspace,HHS/CMS/OIT,Deployed
+HHS,H24-123,Citation Analysis and Survey Assistant (CASA - Nursing Home Survey CMS 2567),CMS,continues,H25-177,,Citation Analysis and Survey Assistant (CASA - Nursing Home Survey CMS 2567),HHS/CMS/CCSQ,Deployed
+HHS,H24-124,Hazards & Threats Awareness Data Processing Automation,CMS,retired,H25-184,,EPRO HTA Reporting,HHS/CMS/EPRO,Retired
+HHS,H24-125,Independent Dispute Resolution (IDR) Eligibility Rules Engine,CMS,continues,H25-158,,Independent Dispute Resolution (IDR) Eligibility Rules Engine,HHS/CMS/CCIIO,Deployed
+HHS,H24-127,Review Regulatory Comments,CMS,continues,H25-159,,Review Regulatory Comments,HHS/CMS/CCIIO,Pre-deployment
+HHS,H24-128,Improved Data Quality Checks,CMS,continues,H25-160,,Improved Data Quality Checks,HHS/CMS/CCIIO,Pre-deployment
+HHS,H24-129,Plan Certification Recommendation Model,CMS,renamed,H25-162,,Plan Justification Tool,HHS/CMS/CCIIO,Pre-deployment
+HHS,H24-130,AI-Assisted Data Entry,HHS,cots,,,,,
+HHS,H24-131,Transcription in Zoom and Teams,HHS,cots,,,,,
+HHS,H24-132,Email Prioritization in Outlook,HHS,cots,,,,,
+HHS,H24-133,AI-assisted Pattern Detection,HHS,cots,,,,,
+HHS,H24-134,Report Summarization by commercial GenAI platform,HHS,cots,,,,,
+HHS,H24-135,Information Search from Google,HHS,cots,,,,,
+HHS,H24-136,Document Digitization by AdobePro,HHS,cots,,,,,
+HHS,H24-137,Autocorrect in MS Word,HHS,cots,,,,,
+HHS,H24-138,AI-Assisted Real-time Collaboration,HHS,cots,,,,,
+HHS,H24-139,Presentation Design by MS PowerPoint,HHS,cots,,,,,
+HHS,H24-140,Data modeling and visualization by MS Excel,HHS,cots,,,,,
+HHS,H24-141,News from commercial publisher such as Google News,HHS,cots,,,,,
+HHS,H24-142,Travel Route Optimization by Google Maps and Apple Maps,HHS,cots,,,,,
+HHS,H24-143,AI-Powered Travel Booking,HHS,cots,,,,,
+HHS,H24-144,Facial Recognition Unlock,HHS,cots,,,,,
+HHS,H24-145,AI to Improve Public Access to the Administrative Appeals Process,DAB,continues,H25-225,,AI to Improve Public Access to the Administrative Appeals Process,HHS/DAB/OS,Pre-deployment
+HHS,H24-146,AI Use Policy Tool,DAB,continues,H25-226,,AI Use Policy Tool,HHS/DAB/OS,Pre-deployment
+HHS,H24-147,Resources to Assist the Advisory Board In Identifying AI Tools for Use In An Adjudication Environment,DAB,continues,H25-227,,Resources to Assist the Advisory Board In Identifying AI Tools for Use In An Adjudication Environment,HHS/DAB/OS,Pre-deployment
+HHS,H24-148,356H ML Facility Supply Chain Role Classification,FDA,renamed,H25-232,,"Renamed: 356H Machine Learning (ML) Facility Supply Chain Role Classification
+Previously: 356H ML Facility Supply Chain Role Classification",HHS/FDA/CDER,Deployed
+HHS,H24-149,AI Tool for Risk-based FAR Review & Decision Support,FDA,renamed,H25-233,,"Renamed: Risk-based FAR Review & Decision Support
+Previously: Field Alert Reports (FAR) Prioritization Model",HHS/FDA/CDER,Deployed
+HHS,H24-150,Analytics-Driven Supplement Evaluation (ASE),FDA,continues,H25-234,,Analytics-Driven Supplement Evaluation (ASE),HHS/FDA/CDER,Deployed
+HHS,H24-154,FAR-based Facility Signal Detection Tool ,FDA,renamed,H25-235,,"Renamed: FAR-based Facility Signal Detection Tool
+Previously: Post-market Surveillance Reports Signal Detection and Cluster Analysis.",HHS/FDA/CDER,Deployed
+HHS,H24-155,MedWatch Dashboard ,FDA,continues,H25-236,,MedWatch Dashboard,HHS/FDA/CDER,Deployed
+HHS,H24-156,Quality Surveillance Dashboard (QSD),FDA,continues,H25-237,,Quality Surveillance Dashboard (QSD),HHS/FDA/CDER,Deployed
+HHS,H24-158,Annual Report CMC,FDA,continues,H25-238,,Annual Report CMC,HHS/FDA/CDER,Deployed
+HHS,H24-159,Application-DMF Reference,FDA,renamed,H25-239,,"Renamed: Application References
+Previously: Application-DMF Reference",HHS/FDA/CDER,Deployed
+HHS,H24-160,Artificial Intelligence-based Deduplication Algorithm for Classification of Duplicate Reports in the FDA Adverse Event Reports (FAERS) ,FDA,merged,H25-241,,"Renamed: Information Visualization Platform (InfoViP) to Support Analysis of FAERS safety reports
+Previously: Information Visualization Platform (InfoViP) to Support Analysis of adverse event reports",HHS/FDA/CDER,Deployed
+HHS,H24-162,DMF (Drug Master File) Facilites,FDA,renamed,H25-240,,"Renamed: Extracting DMF Facilities from unstructured documents
+Previously: DMF (Drug Master File) Facilities",HHS/FDA/CDER,Deployed
+HHS,H24-164,Information Visualization Platform (InfoViP) to Support Analysis of adverse event reports,FDA,merged,H25-241,,"Renamed: Information Visualization Platform (InfoViP) to Support Analysis of FAERS safety reports
+Previously: Information Visualization Platform (InfoViP) to Support Analysis of adverse event reports",HHS/FDA/CDER,Deployed
+HHS,H24-165,LLM-Assisted VAERS Analyses,FDA,continues,H25-228,,LLM-Assisted VAERS Analyses,HHS/FDA/CBER,Pre-deployment
+HHS,H24-167,Module 3 Facilties,FDA,renamed,H25-242,,"Renamed: Module 3 Facilities Extraction
+Previously: Module 3 Faculties",HHS/FDA/CDER,Deployed
+HHS,H24-169,Packaging Materials and Suppliers,FDA,continues,H25-243,,Packaging Materials and Suppliers,HHS/FDA/CDER,Deployed
+HHS,H24-170,Process Large Amount of Submitted Docket Comments,FDA,continues,H25-229,,Process Large Amount of Submitted Docket Comments,HHS/FDA/CBER,Pilot
+HHS,H24-171,Real World Data/Evidence ,FDA,continues,H25-244,,Real World Data/Evidence,HHS/FDA/CDER,Deployed
+HHS,H24-172,Regulatory Starting Material ,FDA,continues,H25-245,,Regulatory Starting Material,HHS/FDA/CDER,Deployed
+HHS,H24-173,Resource Capacity Planning,FDA,continues,H25-246,,Resource Capacity Planning,HHS/FDA/CDER,Deployed
+HHS,H24-174,Supply Chain Resilience Program,FDA,renamed,H25-272,,"Supply Chain Resilience Program, Office of Supply Chain Resilience (OSCR) - Foresight",HHS/FDA/CDRH,Deployed
+HHS,H24-175,AI Audit Resolution Assistant,HRSA,continues,H25-295,,AI Audit Resolution Assistant (AIARA),HHS/HRSA,Pilot
+HHS,H24-176,Knowledge Navigator,HRSA,continues,H25-296,,Knowledge Navigator,HHS/HRSA,Pilot
+HHS,H24-177,Policy Assistant,HRSA,renamed,H25-298,,NOFO Compliance Assistant,HHS/HRSA,Pre-deployment
+HHS,H24-178,Scholar Match,HRSA,continues,H25-300,,Scholar Match,HHS/HRSA,Pre-deployment
+HHS,H24-179,Scholarship Insight,HRSA,continues,H25-301,,Scholarship Insight,HHS/HRSA,Pre-deployment
+HHS,H24-180,Site Application Analysis,HRSA,continues,H25-302,,Site Application Analysis,HHS/HRSA,Pre-deployment
+HHS,H24-181,A Cluster-Based Machine Learning Approach for Evaluating Factors Associated with Plasma Neurodegenerative Biomarkers,NIH,retired,,,,,
+HHS,H24-187,Applying for Grants Chat Bot,NIH,continues,H25-314,,Applying for Grants Chat Bot,HHS/NIH,Pre-deployment
+HHS,H24-189,Assisted Referral Tool,NIH,continues,H25-315,,Assisted Referral Tool (ART),HHS/NIH,Deployed
+HHS,H24-190,Autism Spectrum Disorder (ASD) Classification Model for Children using Deep Neural Network,NIH,retired,H25-316,,Autism Spectrum Disorder (ASD) Classification Model for Children using Deep Neural Network,HHS/NIH,Retired
+HHS,H24-192,Automated approaches for table extraction,NIH,retired,H25-317,,Automated approaches for table extraction,HHS/NIH,Retired
+HHS,H24-193,Automated Basic-Applied Categorization of extramural grants,NIH,continues,H25-318,,Automated Basic-Applied Categorization of extramural grants,HHS/NIH,Pre-deployment
+HHS,H24-195,Automation of Receipt & Referral Process of NIDDK grant applications,NIH,merged,H25-331,,Internal Referral Module (IRM),HHS/NIH,Deployed
+HHS,H24-197,Biomedical Citation Selector (BmCS),NIH,continues,H25-319,,Biomedical Citation Selector (BmCS),HHS/NIH,Deployed
+HHS,H24-199,Clinical Trial Predictor,NIH,continues,H25-320,,Clinical Trial Predictor,HHS/NIH,Deployed
+HHS,H24-200,ClinicalTrials.gov Protocol Registration and Results System Review Assistant,NIH,continues,H25-321,,ClinicalTrials.gov Protocol Registration and Results System Review Assistant,HHS/NIH,Deployed
+HHS,H24-201,Collections Summarization Chatbot,NIH,continues,H25-322,,Collections Summarization Chatbot,HHS/NIH,Pre-deployment
+HHS,H24-204,CSR Public Chatbot (CPC),NIH,continues,H25-323,,CSR Public Chatbot (CPC),HHS/NIH,Deployed
+HHS,H24-205,DAIT AIDS-Related Research Solution,NIH,continues,H25-324,,DAIT AIDS-Related Research Solution,HHS/NIH,Deployed
+HHS,H24-206,Detecting Overlapping Science (DOS),NIH,continues,H25-325,,Detecting Overlapping Science (DOS),HHS/NIH,Deployed
+HHS,H24-207,Detection of Implementation Science focus within incoming grant applications,NIH,continues,H25-326,,Detection of Implementation Science focus within incoming grant applications,HHS/NIH,Deployed
+HHS,H24-213,Expansion of Generative AI (GenAI) Caption Generation for all Collections Videos,NIH,continues,H25-327,,Expansion of Generative AI (GenAI) Caption Generation for all Collections Videos,HHS/NIH,Pilot
+HHS,H24-214,Federal IT Acquisition Reform Act (FITARA) Tool,NIH,continues,H25-328,,Federal IT Acquisition Reform Act (FITARA) Tool,HHS/NIH,Deployed
+HHS,H24-215,Generative AI (GenAI) Still Image Tagging,NIH,continues,H25-329,,Generative AI (GenAI) Still Image Tagging,HHS/NIH,Pre-deployment
+HHS,H24-220,Internal Referral Module ,NIH,merged,H25-331,,Internal Referral Module (IRM),HHS/NIH,Deployed
+HHS,H24-222,JIT Automated Calculator (JAC),NIH,continues,H25-332,,JIT Automated Calculator (JAC),HHS/NIH,Deployed
+HHS,H24-225,LLM Support for Admin Services,NIH,retired,H25-333,,LLM Support for Admin Services,HHS/NIH,Retired
+HHS,H24-226,Mapping Sequence Data to Research Outcomes,NIH,continues,H25-334,,Mapping Sequence Data to Research Outcomes,HHS/NIH,Pre-deployment
+HHS,H24-227,Medical Text Indexer-NeXt Generation (MTIX) MEDLINE Indexing,NIH,merged,H25-335,,Medical Text Indexer-NeXt Generation (MTIX) MEDLINE Indexing,HHS/NIH,Deployed
+HHS,H24-229,MicroStrategy Evaluation,NIH,retired,H25-336,,MicroStrategy Evaluation,HHS/NIH,Retired
+HHS,H24-230,MTIX,NIH,merged,H25-335,,Medical Text Indexer-NeXt Generation (MTIX) MEDLINE Indexing,HHS/NIH,Deployed
+HHS,H24-231,NanCI: Connecting Scientists,NIH,continues,H25-337,,NanCI: Connecting Scientists,HHS/NIH,Pilot
+HHS,H24-232,NBS Virtual Assistant,NIH,continues,H25-338,,NBS Virtual Assistant,HHS/NIH,Deployed
+HHS,H24-233,"NCI-DOE Collaboration, MOSSAIC project (Modeling Outcomes using Surveillance Data and Scalable AI for Cancer)",NIH,continues,H25-339,,"NCI-DOE Collaboration, MOSSAIC project (Modeling Outcomes using Surveillance Data and Scalable AI for Cancer)",HHS/NIH,Deployed
+HHS,H24-234,NHLBI Chat,NIH,continues,H25-340,,NHLBI Chat,HHS/NIH,Deployed
+HHS,H24-236,NIAMS AI Chatbot Pilot,NIH,continues,H25-341,,NIAMS AI Chatbot Pilot,HHS/NIH,Pilot
+HHS,H24-237,NICHD RPAB AI/ML Application Referral System,NIH,continues,H25-342,,NICHD RPAB AI/ML Application Referral System,HHS/NIH,Deployed
+HHS,H24-240,NLP Automated Referral,NIH,continues,H25-343,,NLP Automated Referral,HHS/NIH,Deployed
+HHS,H24-241,OCIO GenAI Advisor,NIH,retired,H25-344,,OCIO GenAI Advisor,HHS/NIH,Retired
+HHS,H24-242,OIT Help Desk Chatbot,NIH,continues,H25-345,,OIT Help Desk Chatbot,HHS/NIH,Pre-deployment
+HHS,H24-243,Person-level disambiguation for PubMed authors and NIH grant applicants,NIH,continues,H25-346,,Person-level disambiguation for PubMed authors and NIH grant applicants,HHS/NIH,Pilot
+HHS,H24-244,Portfolio Analysis Summarization Tool (PAST),NIH,continues,H25-347,,Portfolio Analysis Summarization Tool (PAST),HHS/NIH,Pre-deployment
+HHS,H24-245,Program Classification Coding,NIH,continues,H25-348,,Program Classification Coding,HHS/NIH,Pre-deployment
+HHS,H24-246,RCDC AI Validation Tool,NIH,retired,H25-349,,RCDC AI Validation Tool,HHS/NIH,Retired
+HHS,H24-248,Research Performance Progress Report (RPPR) Report Comparison,NIH,continues,H25-350,,Research Performance Progress Report (RPPR) Report Comparison,HHS/NIH,Pre-deployment
+HHS,H24-249,Scientific summaries tool,NIH,continues,H25-351,,Scientific summaries tool,HHS/NIH,Pre-deployment
+HHS,H24-251,Similarity-based Application and Investigator Matching (SAIM),NIH,retired,H25-352,,Similarity-based Application and Investigator Matching (SAIM),HHS/NIH,Retired
+HHS,H24-253,SRDMS NLP COI,NIH,continues,H25-353,,SRDMS NLP COI,HHS/NIH,Deployed
+HHS,H24-254,Stem Cell Auto Coder,NIH,retired,H25-354,,Stem Cell Auto Coder,HHS/NIH,Retired
+HHS,H24-255,Study Section Clustering Tool (SSCT),NIH,continues,H25-355,,Study Section Clustering Tool (SSCT),HHS/NIH,Deployed
+HHS,H24-256,Synonymy prediction in the UMLS Metathesaurus,NIH,retired,H25-356,,Synonymy prediction in the UMLS Metathesaurus,HHS/NIH,Retired
+HHS,H24-257,TB Case Browser Image Text Detection,NIH,continues,H25-357,,TB Case Browser Image Text Detection,HHS/NIH,Deployed
+HHS,H24-259,Tool for PO Lookup Assignment (TPAL),NIH,continues,H25-358,,Tool for PO Lookup Assignment (TPAL),HHS/NIH,Deployed
+HHS,H24-260,Transformative Research Award Anonymization Check (TRAAC),NIH,retired,H25-359,,Transformative Research Award Anonymization Check (TRAAC),HHS/NIH,Retired
+HHS,H24-261,Machine learning pipeline for mining citations from full-text scientific articles,NIH,retired,H25-360,,Machine learning pipeline for mining citations from full-text scientific articles,HHS/NIH,Retired
+HHS,H24-262,Machine learning system to predict translational progress in biomedical research,NIH,retired,H25-361,,Machine learning system to predict translational progress in biomedical research,HHS/NIH,Retired
+HHS,H24-268,DECIDE,SAMHSA,retired,H25-444,,DECIDE,HHS/SAMHSA,Retired
+HHS,H24-269,Document drafting and editing,SAMHSA,retired,H25-445,,Document drafting and editing,HHS/SAMHSA,Retired
+HHS,H24-270,Document summarization,SAMHSA,retired,H25-446,,Document summarization,HHS/SAMHSA,Retired
+HHS,H24-271,Smart Search,SAMHSA,renamed,H25-447,,AWS Kendra Search tool,HHS/SAMHSA,Deployed
+VA,VA-36,Evolv WDS - OSSO,VHA: Veterans Health Administration,continues,VA-24-36,VA-24-36,Evolv WDS - OSLE,"OSP: Office of Operations, Security, and Preparedness",Deployed
+VA,VA-52,VA Chat Copilot Meta Pilot,OIT: Office of Information & Technology,retired,VA-24-52,VA-24-52,VA Chat Copilot Meta Pilot,OIT: Office of Information & Technology,Retired
+VA,VA-77,Avigilon Camera/Search Function - OSSO,VHA: Veterans Health Administration,retired,VA-24-77,VA-24-77,Avigilon Camera/Search Function - OSSO,"OSP: Office of Operations, Security, and Preparedness",Deployed
+VA,VA-93,CareCentra Next Level Personalized AI Health Coach,VHA: Veterans Health Administration,retired,VA-24-93,VA-24-93,CareCentra Next Level Personalized AI Health Coach,VHA: Veterans Health Administration,Retired
+VA,VA-118,SafePointe WDS - OSSO,VHA: Veterans Health Administration,retired,VA-24-118,VA-24-118,SafePointe WDS - OSSO,"OSP: Office of Operations, Security, and Preparedness",Retired
+VA,VA-1397,GE Xeleris,VHA: Veterans Health Administration,continues,VA-24-1397,VA-24-1397,Xeleris V,VHA: Veterans Health Administration,Deployed
+VA,VA-130,Genesys Cloud Contact Center,OIT: Office of Information & Technology,cots,,,,,
+VA,VA-159,Verkada Camera - OSSO,VHA: Veterans Health Administration,continues,VA-24-159,VA-24-159,Verkada Camera - OSLE,"OSP: Office of Operations, Security, and Preparedness",Pre-deployment
+VA,VA-163,MRI - GE Signa Artist,VHA: Veterans Health Administration,continues,VA-24-163,VA-24-163,GE Signa Artist,VHA: Veterans Health Administration,Deployed
+VA,VA-171,Google Cloud Platform - CCAI / Dialogflow,OIT: Office of Information & Technology,retired,VA-24-171,VA-24-171,Google Cloud Platform - CCAI / Dialogflow,OIT: Office of Information & Technology,Retired
+VA,VA-200,Axon Body Camera and DMS - OSSO,VHA: Veterans Health Administration,continues,VA-24-200,VA-24-200,Axon Body Camera and DMS - OSSO,VHA: Veterans Health Administration,Deployed
+VA,VA-204,Ultrasound - GE Logic E10,VHA: Veterans Health Administration,continues,VA-24-204,VA-24-204,GE Logiq E10,VHA: Veterans Health Administration,Deployed
+VA,VA-216,Smart AI Bot Assistant,VHA: Veterans Health Administration,retired,VA-24-216,VA-24-216,Smart AI Bot Assistant,VHA: Veterans Health Administration,Retired
+VA,VA-245,Radiology - Siemens YSIO Max,VHA: Veterans Health Administration,continues,VA-24-245,VA-24-245,Siemens YSIO Max,VHA: Veterans Health Administration,Deployed
+VA,VA-257,Enterprise Precision Scanning and Indexing (EPSI) Next: Enhancing Healthcare Services for Veterans,VHA: Veterans Health Administration,continues,VA-24-257,VA-24-257,Enterprise Precision Scanning and Indexing (EPSI) NEXT,OIT: Office of Information & Technology,Pre-deployment
+VA,VA-294,Nursing Proficiency Coach & Nurse Proficiency Evaluator...and beyond!,VHA: Veterans Health Administration,continues,VA-24-294,VA-24-294,Nurse Proficiency Writer (NPW),VHA: Veterans Health Administration,Pilot
+VA,VA-372,Parable 3D Wound Care Management System,VHA: Veterans Health Administration,continues,VA-24-372,VA-24-372,Parable 3D Wound Care Management System,VHA: Veterans Health Administration,Pre-deployment
+VA,VA-380,VEO Virtual Analyst Proof of Concept,OIT: Office of Information & Technology,retired,VA-24-380,VA-24-380,VEO Virtual Analyst Proof of Concept,OIT: Office of Information & Technology,Retired
+VA,VA-413,GE Portable Critical Care Suite 2.x,VHA: Veterans Health Administration,continues,VA-24-413,VA-24-413,GE Portable Critical Care Suite 2.x,VHA: Veterans Health Administration,Deployed
+VA,VA-421,Patient Care Systems Integration Program (PCSIP),VHA: Veterans Health Administration,continues,VA-24-421,VA-24-421,Patient Care Services Integration Platform (PCSIP),VHA: Veterans Health Administration,Pilot
+VA,VA-462,Billing Claims Prediction,VHA: Veterans Health Administration,continues,VA-24-462,VA-24-462,Billing Claims Prediction,VHA: Veterans Health Administration,Pre-deployment
+VA,VA-503,ScienceLogic Artificial Intelligence Operations (AIOPS) Software Subscriptions with Maintenance and Professional Support Services.,OIT: Office of Information & Technology,retired,VA-24-503,VA-24-503,ScienceLogic Artificial Intelligence Operations (AIOPS) Software Subscriptions with Maintenance and Professional Support Services.,OIT: Office of Information & Technology,Retired
+VA,VA-540,ECG/EKG Machines- Interpretation of Results,VHA: Veterans Health Administration,retired,VA-24-540,VA-24-540,ECG/EKG Machines- Interpretation of Results,VHA: Veterans Health Administration,Retired
+VA,VA-544,Appointment Comments Categorization,OIT: Office of Information & Technology,retired,VA-24-544,VA-24-544,Appointment Comments Categorization,OIT: Office of Information & Technology,Retired
+VA,VA-659,TeraRecon,VHA: Veterans Health Administration,retired,VA-24-659,VA-24-659,TeraRecon,VHA: Veterans Health Administration,Retired
+VA,VA-708,Ambient AI scribe,VHA: Veterans Health Administration,continues,VA-24-708,VA-24-708,Abridge Ambient Scribe,OIT: Office of Information & Technology,Pilot
+VA,VA-790,Pension Optimization Initiative (POI),VBA: Veterans Benefits Administration,continues,VA-24-790,VA-24-790,Pension Optimization Initiative (POI),VBA: Veterans Benefits Administration,Deployed
+VA,VA-913,Limited Use of Azure Speech Services in PETALS Platform,VHA: Veterans Health Administration,continues,VA-24-913,VA-24-913,Limited Use of Azure Speech Services in PETALS Platform,VHA: Veterans Health Administration,Deployed
+VA,VA-954,Medallia SaaS - VSignals and ESignals,VEO: Veterans Experience Office,continues,VA-24-954,VA-24-954,Medallia Software as a Service (SaaS) - VSignals and ESignals,VEO: Veterans Experience Office,Deployed
+VA,VA-1069,AGFA Dose Monitor system,VHA: Veterans Health Administration,continues,VA-24-1069,VA-24-1069,AGFA DR 800 with MUSICA Dynamic,VHA: Veterans Health Administration,Deployed
+VA,VA-1114,Volpara Imaging Patient Hub,VHA: Veterans Health Administration,continues,VA-24-1114,VA-24-1114,Volpara Imaging Software,VHA: Veterans Health Administration,Deployed
+VA,VA-1159,Identity Governance and Administration (IGA),OIT: Office of Information & Technology,retired,VA-24-1159,VA-24-1159,Identity Governance and Administration (IGA),OIT: Office of Information & Technology,Retired
+VA,VA-1237,Beckam Coulter DxH 800,VHA: Veterans Health Administration,continues,VA-24-1237,VA-24-1237,Beckman Coulter DxH 800,VHA: Veterans Health Administration,Deployed
+VA,VA-1323,UIPath Document Understanding,VHA: Veterans Health Administration,continues,VA-24-1323,VA-24-1323,UiPath Document Understanding,VHA: Veterans Health Administration,Deployed
+VA,VA-1360,Potential Fraud or Waste,OM: Office of Management,continues,VA-24-1360,VA-24-1360,Potential Fraud or Waste,OM: Office of Management,Pre-deployment
+VA,VA-1442,Roche Digital Pathology,VHA: Veterans Health Administration,continues,VA-24-1442,VA-24-1442,Roche Digital Pathology,VHA: Veterans Health Administration,Pre-deployment
+VA,VA-1475,Activity recognition using wearable sensors for use in closed loop deep brain stimulation systems,VHA: Veterans Health Administration,retired,VA-24-1475,VA-24-1475,Activity recognition using wearable sensors for use in closed loop deep brain stimulation systems,VHA: Veterans Health Administration,Retired
+VA,VA-1561,VCA & PPMS Chatbot,VHA: Veterans Health Administration,retired,VA-24-1561,VA-24-1561,VCA & PPMS Chatbot,VHA: Veterans Health Administration,Retired
+VA,VA-1565,AgileMD eCART Clinical Deterioration Model,VHA: Veterans Health Administration,retired,VA-24-1565,VA-24-1565,AgileMD eCART Clinical Deterioration Model,VHA: Veterans Health Administration,Retired
+VA,VA-1647,PINGOO.AI,VHA: Veterans Health Administration,continues,VA-24-1647,VA-24-1647,PINGOO.AI,VHA: Veterans Health Administration,Pre-deployment
+VA,VA-4648,Persyst 14 EEG Review And Analysis Software,VHA: Veterans Health Administration,continues,VA-24-4648,VA-24-4648,Persyst 14 EEG Review and Analysis Software,VHA: Veterans Health Administration,Deployed
+VA,VA-1684,Computer Aided Detection (CADe) of Neoplasia during Colonoscopy - “GI Genius”,VHA: Veterans Health Administration,continues,VA-24-1684,VA-24-1684,Computer Aided Detection (CADe) of Neoplasia during Colonoscopy - “GI Genius”,VHA: Veterans Health Administration,Deployed
+VA,VA-1729,Digizens,VHA: Veterans Health Administration,continues,VA-24-1729,VA-24-1729,Digizens,VHA: Veterans Health Administration,Pre-deployment
+VA,VA-1766,TrueFidelity CT Deep Learning Image Reconstruction,VHA: Veterans Health Administration,continues,VA-24-1766,VA-24-1766,TrueFidelity CT Deep Learning Image Reconstruction,VHA: Veterans Health Administration,Deployed
+VA,VA-1770,Pangaea,VHA: Veterans Health Administration,continues,VA-24-1770,VA-24-1770,Pangaea,VHA: Veterans Health Administration,Pre-deployment
+VA,VA-1803,AIDOC,VHA: Veterans Health Administration,continues,VA-24-1803,VA-24-1803,AIDOC BriefCase,VHA: Veterans Health Administration,Deployed
+VA,VA-1811,Cogitativo,VHA: Veterans Health Administration,continues,VA-24-1811,VA-24-1811,Cogitativo,VHA: Veterans Health Administration,Pre-deployment
+VA,VA-1815,"Analytics, Data, and Decision Support Unified Platform (ADDSUP)","OALC: Office of Acquisitions Logistics, and Construction",continues,VA-24-1815,VA-24-1815,"Analytics, Data, and Decision Support Unified Platform (ADDSUP)","OALC: Office of Acquisitions Logistics, and Construction",Deployed
+VA,VA-1848,iCAD ProFound AI,VHA: Veterans Health Administration,continues,VA-24-1848,VA-24-1848,iCAD ProFound AI,VHA: Veterans Health Administration,Deployed
+VA,VA-1897,VA Section 508 Office URL Ownership Prediction Model,OIT: Office of Information & Technology,continues,VA-24-1897,VA-24-1897,VA Section 508 Office URL Ownership Prediction Model,OIT: Office of Information & Technology,Deployed
+VA,VA-1934,Circle CVI42,VHA: Veterans Health Administration,continues,VA-24-1934,VA-24-1934,Circle CVI42,VHA: Veterans Health Administration,Deployed
+VA,VA-1938,National Cemetery Administration (NCA) Automated Claims Processing,NCA: National Cemetery Administration,continues,VA-24-1938,VA-24-1938,Automated Claims Processing,NCA: National Cemetery Administration,Deployed
+VA,VA-2008,VA CART Adenoma Detection NLP,VHA: Veterans Health Administration,continues,VA-24-2008,VA-24-2008,VA CART Adenoma Detection,VHA: Veterans Health Administration,Deployed
+VA,VA-2143,Call Center Knowledge Navigator,VBA: Veterans Benefits Administration,continues,VA-24-2143,VA-24-2143,Call Center Knowledge Navigator,VBA: Veterans Benefits Administration,Pilot
+VA,VA-2184,National Training Team | Schools — FAQ Dashboard,VBA: Veterans Benefits Administration,retired,VA-24-2184,VA-24-2184,National Training Team | Schools — FAQ Gen AI Dashboard,VBA: Veterans Benefits Administration,Deployed
+VA,VA-2266,National Training Team | Schools — FAQ Dashboard,VBA: Veterans Benefits Administration,retired,VA-24-2266,VA-24-2266,National Training Team | Schools NLP FAQ Dashboard,VBA: Veterans Benefits Administration,Retired
+VA,VA-2307,Audit of Service Connection Designations Associated with Prescriptions,VHA: Veterans Health Administration,continues,VA-24-2307,VA-24-2307,Audit Service Connection Designations Associated with Prescriptions,VHA: Veterans Health Administration,Pilot
+VA,VA-2336,PsychCorpCenter,VHA: Veterans Health Administration,retired,VA-24-2336,VA-24-2336,PsychCorpCenter,VHA: Veterans Health Administration,Retired
+VA,VA-2348,ReflexAI,VHA: Veterans Health Administration,continues,VA-24-2348,VA-24-2348,ReflexAI,VHA: Veterans Health Administration,Deployed
+VA,VA-2377,"Prostate Cancer, Genetic Risk, and Equitable Screening Study (ProGRESS) - Prostate Cancer Risk Prediction Model",VHA: Veterans Health Administration,retired,VA-24-2377,VA-24-2377,"Prostate Cancer, Genetic Risk, and Equitable Screening Study (ProGRESS) - Prostate Cancer Risk Prediction Model",VHA: Veterans Health Administration,Retired
+VA,VA-2422,"Using AI to enhance/augment classification of reported patient safety events, and to proactively identify patient safety vulnerabilities and potential areas of improvement",VHA: Veterans Health Administration,retired,VA-24-2422,VA-24-2422,AI for Classifying Safety Events,VHA: Veterans Health Administration,Retired
+VA,VA-2426,App feedback model for NLP tasks,VHA: Veterans Health Administration,continues,VA-24-2426,VA-24-2426,App feedback model for NLP tasks,VHA: Veterans Health Administration,Deployed
+VA,VA-2430,TERA Memorandum Automation,OIT: Office of Information & Technology,continues,VA-24-2430,VA-24-2430,TERA Memorandum Automation,OIT: Office of Information & Technology,Deployed
+VA,VA-2459,XtractOne,VHA: Veterans Health Administration,retired,VA-24-2459,VA-24-2459,XtractOne,OIT: Office of Information & Technology,Retired
+VA,VA-2463,Using AI to weekly monitoring of any harms resulting from the use of newly implemented electronic health record system – FEHR across VA,VHA: Veterans Health Administration,retired,VA-24-2463,VA-24-2463,AI Monitoring FEHR Harms,VHA: Veterans Health Administration,Retired
+VA,VA-2500,Podimetrics,VHA: Veterans Health Administration,retired,VA-24-2500,VA-24-2500,Podimetrics,VHA: Veterans Health Administration,Retired
+VA,VA-2504,Thematic Analysis of Chief Resident in Quality and Patient Safety (CRQS) Capstone Projects Using BERT Modeling,VHA: Veterans Health Administration,retired,VA-24-2504,VA-24-2504,Thematic Analysis Using BERT Modeling,VHA: Veterans Health Administration,Retired
+VA,VA-2508,My HealtheVet VSignals Main Improvement Summary,VHA: Veterans Health Administration,retired,VA-24-2508,VA-24-2508,My HealtheVet VSignals Main Improvement Summary,VHA: Veterans Health Administration,Retired
+VA,VA-2545,Privacy Act Automation Services - Disclosure.AI,VBA: Veterans Benefits Administration,continues,VA-24-2545,VA-24-2545,Privacy Act Automation,VBA: Veterans Benefits Administration,Deployed
+VA,VA-2549,Sentiment analysis for app feedback,VHA: Veterans Health Administration,continues,VA-24-2549,VA-24-2549,Sentiment analysis for app feedback,VHA: Veterans Health Administration,Pre-deployment
+VA,VA-2553,ESD-Predictive Intelligence,OIT: Office of Information & Technology,continues,VA-24-2553,VA-24-2553,ESD-Predictive Intelligence,OIT: Office of Information & Technology,Pre-deployment
+VA,VA-2582,AI Health Coach,VHA: Veterans Health Administration,retired,VA-24-2582,VA-24-2582,AI Health Coach,VHA: Veterans Health Administration,Retired
+VA,VA-2623,Verathon Prime Plus,VHA: Veterans Health Administration,continues,VA-24-2623,VA-24-2623,Verathon BladderScan Prime PLUS System,VHA: Veterans Health Administration,Deployed
+VA,VA-2672,App Feedback categorization model,VHA: Veterans Health Administration,continues,VA-24-2672,VA-24-2672,App Feedback categorization model,VHA: Veterans Health Administration,Deployed
+VA,VA-2713,LINQ and  LINQ II Loop Recorder,VHA: Veterans Health Administration,continues,VA-24-2713,VA-24-2713,LINQ II Insertable Cardiac Monitor,VHA: Veterans Health Administration,Deployed
+VA,VA-2717,VA.gov Chatbot: Use of AI for summative and/or intent classification of Va.gov content,OIT: Office of Information & Technology,continues,VA-24-2717,VA-24-2717,VA.gov Chatbot: Summative Content,OIT: Office of Information & Technology,Deployed
+VA,VA-2754,ZIO PATCH HEART MONITOR,VHA: Veterans Health Administration,continues,VA-24-2754,VA-24-2754,Zio ECG Utilization Service,VHA: Veterans Health Administration,Deployed
+VA,VA-2758,Caller intent classification using Google Dialogflow (VoiceBot),OIT: Office of Information & Technology,continues,VA-24-2758,VA-24-2758,VA VoiceBot for Call Center Modernization,OIT: Office of Information & Technology,Pre-deployment
+VA,VA-2791,Ordr,VHA: Veterans Health Administration,continues,VA-24-2791,VA-24-2791,Internet of Medical Things (IoMT) Inventory,VHA: Veterans Health Administration,Pilot
+VA,VA-2795,Machine Algorithm for Report Surveillance (MARS),OEHRM: Office of Electronic Health Record Modernization,retired,VA-24-2795,VA-24-2795,Machine Algorithm for Report Surveillance (MARS),OEHRM: Office of Electronic Health Record Modernization,Retired
+VA,VA-2828,Pharmacy AI Managed Inventory System (PHAIMIS),VHA: Veterans Health Administration,continues,VA-24-2828,VA-24-2828,Pharmacy AI Managed Inventory System (PHAIMIS),VHA: Veterans Health Administration,Pre-deployment
+VA,VA-2836,Silverberry Surgery Planning AI,VHA: Veterans Health Administration,continues,VA-24-2836,VA-24-2836,Silverberry Surgery Planning AI,VHA: Veterans Health Administration,Pre-deployment
+VA,VA-2869,ICU CIS/ARK PDF Medical Entity and Clinical Scoring Extraction (PHI 3.5 LLM),VHA: Veterans Health Administration,retired,VA-24-2869,VA-24-2869,ICU CIS/ARK PDF Medical Entity and Clinical Scoring Extraction (PHI 3.5 LLM),VHA: Veterans Health Administration,Retired
+VA,VA-2910,BlueTeam AI,VHA: Veterans Health Administration,continues,VA-24-2910,VA-24-2910,BlueTeam AI,VHA: Veterans Health Administration,Pre-deployment
+VA,VA-3004,"OAWP Investigative, Analytics, and Reporting Capabilities",OAWP: Office of Accountability and Whistleblower Protection,retired,VA-24-3004,VA-24-3004,"Investigative, Analytics, and Reporting Capabilities",OAWP: Office of Accountability and Whistleblower Protection,Retired
+VA,VA-3033,Multi-Modal Digital Image Exchange - AI (MDIE-AI),VHA: Veterans Health Administration,retired,VA-24-3033,VA-24-3033,Multi-Modal Digital Image Exchange - AI (MDIE-AI),VHA: Veterans Health Administration,Retired
+VA,VA-3045,VA Supply Chain Knowledge Management Dashboard,VHA: Veterans Health Administration,continues,VA-24-3045,VA-24-3045,VA Supply Chain Knowledge Management Dashboard,VHA: Veterans Health Administration,Deployed
+VA,VA-3082,Clinical outcomes for asynchronous teledermatology,VHA: Veterans Health Administration,continues,VA-24-3082,VA-24-3082,Teledermatology Clinical Outcome Classification,VHA: Veterans Health Administration,Pre-deployment
+VA,VA-3086,VA TryOpenAI,OIT: Office of Information & Technology,continues,VA-24-3086,VA-24-3086,VA GPT,OIT: Office of Information & Technology,Deployed
+VA,VA-3119,Lyssn for Mental Health,VHA: Veterans Health Administration,retired,VA-24-3119,VA-24-3119,Lyssn for Mental Health,VHA: Veterans Health Administration,Retired
+VA,VA-3131,SOMATOM go.Up; SOMATOM go.Now; SOMATOM go.All; SOMATOM go.Top; SOMATOM go.Sim; SOMATOM go.Open Pro; SOMATOM X.cite; SOMATOM X.ceed,VHA: Veterans Health Administration,continues,VA-24-3131,VA-24-3131,SOMATOM go.Up; SOMATOM go.Now; SOMATOM go.All; SOMATOM go.Top; SOMATOM go.Sim; SOMATOM go.Open Pro; SOMATOM,VHA: Veterans Health Administration,Deployed
+VA,VA-3164,"HCD User Feedback Summary, Analysis, and Design",VHA: Veterans Health Administration,continues,VA-24-3164,VA-24-3164,"Human-Centered Design (HCD) User Feedback Summary, Analysis, and Design",VHA: Veterans Health Administration,Deployed
+VA,VA-3205,3M/Solventum 360 Encompass Computer Assisted Coding - Auto Suggestion,VHA: Veterans Health Administration,continues,VA-24-3205,VA-24-3205,3M/Solventum 360 Encompass Computer Assisted Coding - Auto Suggestion,VHA: Veterans Health Administration,Deployed
+VA,VA-3213,Vivid iq,VHA: Veterans Health Administration,continues,VA-24-3213,VA-24-3213,Vivid iq,VHA: Veterans Health Administration,Deployed
+VA,VA-3254,Vivid E80/ Vivid E90/ Vivid E95,VHA: Veterans Health Administration,continues,VA-24-3254,VA-24-3254,Vivid E80/ Vivid E90/ Vivid E95,VHA: Veterans Health Administration,Deployed
+VA,VA-3291,Payment Redirect Fraud (PRF) Model,VBA: Veterans Benefits Administration,continues,VA-24-3291,VA-24-3291,Payment Redirect Fraud (PRF) Model,VBA: Veterans Benefits Administration,Deployed
+VA,VA-3295,"EchoPAC Software Only, EchoPAC Plug-In",VHA: Veterans Health Administration,continues,VA-24-3295,VA-24-3295,"EchoPAC Software Only, EchoPAC Plug-In",VHA: Veterans Health Administration,Deployed
+VA,VA-3320,Using Partially Observed Markov Decision Process to Implement a Response to Intervention Framework for Veterans with Post-Traumatic Stress Disorder,VHA: Veterans Health Administration,retired,VA-24-3320,VA-24-3320,Partially Observed Markov Decision Process for Post-Traumatic Stress Disorder,VHA: Veterans Health Administration,Retired
+VA,VA-3324,Microsoft Power Automate and AI,VHA: Veterans Health Administration,retired,VA-24-3324,VA-24-3324,Microsoft Power Automate and AI,VHA: Veterans Health Administration,Retired
+VA,VA-3365,IVC Access Transformation Transformative Care Modalities VA Health Connect Using Machine Learning to Evaluate First Contact Resolution (FCR),VHA: Veterans Health Administration,continues,VA-24-3365,VA-24-3365,Summarize Progress Notes,VHA: Veterans Health Administration,Pre-deployment
+VA,VA-3369,ECG system software,VHA: Veterans Health Administration,retired,VA-24-3369,VA-24-3369,ECG System Software,VHA: Veterans Health Administration,Retired
+VA,VA-3373,Avicenna ICH,VHA: Veterans Health Administration,continues,VA-24-3373,VA-24-3373,Avicenna CINA,VHA: Veterans Health Administration,Deployed
+VA,VA-3414,Densitas Density AI,VHA: Veterans Health Administration,continues,VA-24-3414,VA-24-3414,Densitas Density AI,VHA: Veterans Health Administration,Deployed
+VA,VA-3418,CLARUS,VHA: Veterans Health Administration,continues,VA-24-3418,VA-24-3418,CLARUS,VHA: Veterans Health Administration,Deployed
+VA,VA-3455,Riverain ClearRead CT,VHA: Veterans Health Administration,continues,VA-24-3455,VA-24-3455,Riverain ClearRead CT,VHA: Veterans Health Administration,Deployed
+VA,VA-3488,Clinical Key | Elsevier,VHA: Veterans Health Administration,retired,VA-24-3488,VA-24-3488,Clinical Key | Elsevier,VHA: Veterans Health Administration,Retired
+VA,VA-3492,ACS NSQIP Risk Score,VHA: Veterans Health Administration,retired,VA-24-3492,VA-24-3492,ACS NSQIP Risk Score,VHA: Veterans Health Administration,Retired
+VA,VA-3496,Avicenna LVO,VHA: Veterans Health Administration,retired,VA-24-3496,VA-24-3496,Avicenna LVO,VHA: Veterans Health Administration,Retired
+VA,VA-3500,Ysio Max,VHA: Veterans Health Administration,retired,VA-24-3500,VA-24-3500,Ysio Max,VHA: Veterans Health Administration,Retired
+VA,VA-3537,Transpara Breast Care,VHA: Veterans Health Administration,continues,VA-24-3537,VA-24-3537,Transpara Breast Care,VHA: Veterans Health Administration,Deployed
+VA,VA-3541,"XIDF-AWS801, Angio Workstation (Alphenix Workstation), V9.5",VHA: Veterans Health Administration,continues,VA-24-3541,VA-24-3541,"XIDF-AWS801, Angio Workstation (Alphenix Workstation), V9.5",VHA: Veterans Health Administration,Deployed
+VA,VA-3574,BlackBox Code research,VHA: Veterans Health Administration,retired,VA-24-3574,VA-24-3574,BlackBox Code research,VHA: Veterans Health Administration,Retired
+VA,VA-3578,Synthetic Data Creation,VBA: Veterans Benefits Administration,retired,VA-24-3578,VA-24-3578,Synthetic Data Creation,VBA: Veterans Benefits Administration,Retired
+VA,VA-3619,Billie GPT,VBA: Veterans Benefits Administration,retired,VA-24-3619,VA-24-3619,Billie GPT,VBA: Veterans Benefits Administration,Retired
+VA,VA-3623,X100HT with Slide Loader with Full Field Peripheral Blood Smear (PBS) Application,VHA: Veterans Health Administration,retired,VA-24-3623,VA-24-3623,X100HT with Slide Loader with Full Field Peripheral Blood Smear (PBS) Application,VHA: Veterans Health Administration,Retired
+VA,VA-3664,WRDensity by Whiterabbit.ai,VHA: Veterans Health Administration,retired,VA-24-3664,VA-24-3664,WRDensity by Whiterabbit.ai,VHA: Veterans Health Administration,Retired
+VA,VA-3705,Workflow Box,VHA: Veterans Health Administration,continues,VA-24-3705,VA-24-3705,Workflow Box,VHA: Veterans Health Administration,Deployed
+VA,VA-3738,BTSSS 3542 Review,VHA: Veterans Health Administration,continues,VA-24-3738,VA-24-3738,BTSSS 3542 Review,VHA: Veterans Health Administration,Deployed
+VA,VA-3746,Withings Scan Monitor 2.0,VHA: Veterans Health Administration,retired,VA-24-3746,VA-24-3746,Withings Scan Monitor 2.0,VHA: Veterans Health Administration,Retired
+VA,VA-3775,HTM-LLM,VHA: Veterans Health Administration,continues,VA-24-3775,VA-24-3775,BessISSTANT,VHA: Veterans Health Administration,Pre-deployment
+VA,VA-3783,Clinician-Administered PTSD Scale for DSM-5 (CAPS-5) Clinician Training Simulator,VHA: Veterans Health Administration,continues,VA-24-3783,VA-24-3783,Clinician-Administered PTSD Scale for DSM-5 (CAPS-5) Clinician Training Simulator,VHA: Veterans Health Administration,Pre-deployment
+VA,VA-3787,WellDoc BlueStar,VHA: Veterans Health Administration,retired,VA-24-3787,VA-24-3787,WellDoc BlueStar,VHA: Veterans Health Administration,Retired
+VA,VA-3824,Electronic Virtual Assistant (e-VA),VBA: Veterans Benefits Administration,retired,VA-24-3824,VA-24-3824,electronic Virtual Assistant (e-VA),VBA: Veterans Benefits Administration,Retired
+VA,VA-3828,WAVE Clinical Platform,VHA: Veterans Health Administration,retired,VA-24-3828,VA-24-3828,WAVE Clinical Platform,VHA: Veterans Health Administration,Retired
+VA,VA-3869,"VX1, VX1+",VHA: Veterans Health Administration,retired,VA-24-3869,VA-24-3869,"VX1, VX1+",VHA: Veterans Health Administration,Retired
+VA,VA-3898,Sybil - Lung Cancer Prediction Model by MIT,VHA: Veterans Health Administration,continues,VA-24-3898,VA-24-3898,Lung Cancer Prediction Model,VHA: Veterans Health Administration,Pilot
+VA,VA-3906,eCaremanager (Philips),VHA: Veterans Health Administration,continues,VA-24-3906,VA-24-3906,eCaremanager (Philips),VHA: Veterans Health Administration,Deployed
+VA,VA-3910,VUNO Med-DeepBrain,VHA: Veterans Health Administration,retired,VA-24-3910,VA-24-3910,VUNO Med-DeepBrain,VHA: Veterans Health Administration,Retired
+VA,VA-3939,Policy AId,VHA: Veterans Health Administration,continues,VA-24-3939,VA-24-3939,Policy AId,VHA: Veterans Health Administration,Pre-deployment
+VA,VA-3951,"Voluson Expert 22, Voluson Expert 20, Voluson Expert 18",VHA: Veterans Health Administration,continues,VA-24-3951,VA-24-3951,"Voluson Expert 22, Voluson Expert 20, Voluson Expert 18",VHA: Veterans Health Administration,Deployed
+VA,VA-3992,Volta AF-Xplorer,VHA: Veterans Health Administration,retired,VA-24-3992,VA-24-3992,Volta AF-Xplorer,VHA: Veterans Health Administration,Retired
+VA,VA-4066,Biotronik Home Monitoring System,VHA: Veterans Health Administration,retired,VA-24-4066,VA-24-4066,Biotronik Home Monitoring System,VHA: Veterans Health Administration,Retired
+VA,VA-4099,"Synthetic Data Generation:  Experimenting with OpenSource, Third Party and GenAI",VHA: Veterans Health Administration,retired,VA-24-4099,VA-24-4099,"Synthetic Data Generation:  Experimenting with OpenSource, Third Party and GenAI",VHA: Veterans Health Administration,Retired
+VA,VA-4107,CareLink Home Monitoring,VHA: Veterans Health Administration,continues,VA-24-4107,VA-24-4107,CareLink Home Monitoring,VHA: Veterans Health Administration,Deployed
+VA,VA-4148,Nuance Dragon Medical One (DMO),VHA: Veterans Health Administration,continues,VA-24-4148,VA-24-4148,Dragon Medical One,VHA: Veterans Health Administration,Deployed
+VA,VA-4152,Stratification Tool for Opioid Risk Mitigation (STORM) predictive model,VHA: Veterans Health Administration,continues,VA-24-4152,VA-24-4152,Stratification Tool for Opioid Risk Mitigation (STORM),VHA: Veterans Health Administration,Deployed
+VA,VA-4156,Vitrea CT Brain Perfusion,VHA: Veterans Health Administration,continues,VA-24-4156,VA-24-4156,"Aquilion ONE (TSX-306A/3) V10.12 with Spectral Imaging System, Vitrea Software Package, VSTP-001A",VHA: Veterans Health Administration,Deployed
+VA,VA-4193,Deep-Learning approaches to develop candidate lists of terms for use in text searches,VHA: Veterans Health Administration,continues,VA-24-4193,VA-24-4193,Deep-Learning approaches to develop candidate lists of terms for use in text searches,VHA: Veterans Health Administration,Deployed
+VA,VA-4197,Vereos PET/CT,VHA: Veterans Health Administration,continues,VA-24-4197,VA-24-4197,Vereos PET/CT,VHA: Veterans Health Administration,Deployed
+VA,VA-4234,Recovery Engagement and Coordination for Health – Veterans Enhanced Treatment (REACH VET) 1.0 predictive model,VHA: Veterans Health Administration,continues,VA-24-4234,VA-24-4234,REACH VET Suicide Risk Prediction and Recovery Engagement,VHA: Veterans Health Administration,Deployed
+VA,VA-4238,Venue; Venue Fit; Venue Go,VHA: Veterans Health Administration,continues,VA-24-4238,VA-24-4238,Venue Fit,VHA: Veterans Health Administration,Deployed
+VA,VA-4279,Velacur,VHA: Veterans Health Administration,continues,VA-24-4279,VA-24-4279,Velacur,VHA: Veterans Health Administration,Deployed
+VA,VA-4316,2268 Next Generation (2268NextGen),OSVA: Office of the Secretary,retired,VA-24-4316,VA-24-4316,2268 Next Generation (2268NextGen),OSVA: Office of the Secretary,Retired
+VA,VA-4320,Syngo Application Software,VHA: Veterans Health Administration,continues,VA-24-4320,VA-24-4320,Syngo Application Software,VHA: Veterans Health Administration,Deployed
+VA,VA-4349,Operationalizing Coronary Artery Calcium Computer Vision Model,VHA: Veterans Health Administration,continues,VA-24-4349,VA-24-4349,Coronary Artery Calcium Model,VHA: Veterans Health Administration,Pre-deployment
+VA,VA-4353,Rapid AI,VHA: Veterans Health Administration,continues,VA-24-4353,VA-24-4353,Rapid AI,VHA: Veterans Health Administration,Deployed
+VA,VA-4361,"Spine Planning (2.0), Elements Spine Planning, Elements Planning Spine",VHA: Veterans Health Administration,continues,VA-24-4361,VA-24-4361,"Spine Planning (2.0), Elements Spine Planning, Elements Planning Spine",VHA: Veterans Health Administration,Deployed
+VA,VA-4390,VRS Employment Support,VHA: Veterans Health Administration,retired,VA-24-4390,VA-24-4390,Vocational Rehabilition Services (VRS) Employment Support,VHA: Veterans Health Administration,Retired
+VA,VA-4431,Classifying the reportability of and extracting cancer diagnosis information from pathology reports or other clinical documents,VHA: Veterans Health Administration,continues,VA-24-4431,VA-24-4431,Reportability of Cancer Diagnosis Information,VHA: Veterans Health Administration,Pre-deployment
+VA,VA-4435,Post discharge 30-day readmission or death prediction model to select patients for expedited postdischarge clinic follow-up.,VHA: Veterans Health Administration,retired,VA-24-4435,VA-24-4435,Post-Discharge 30-day Readmission or Death Prediction,VHA: Veterans Health Administration,Retired
+VA,VA-4439,Using Artificial Intelligence to Predict Suicide,VHA: Veterans Health Administration,continues,VA-24-4439,VA-24-4439,Predict Patient Suicide,VHA: Veterans Health Administration,Pre-deployment
+VA,VA-4443,RayStation 11B,VHA: Veterans Health Administration,continues,VA-24-4443,VA-24-4443,RayStation 11B,VHA: Veterans Health Administration,Deployed
+VA,VA-4472,Identify access to genetic testing in Veterans with breast cancer.,VHA: Veterans Health Administration,continues,VA-24-4472,VA-24-4472,Identify access to genetic testing in Veterans with breast cancer.,VHA: Veterans Health Administration,Deployed
+VA,VA-4513,Classify clinical pathway for cancer patients,VHA: Veterans Health Administration,continues,VA-24-4513,VA-24-4513,Clinical Pathways for Cancer Patients,VHA: Veterans Health Administration,Pre-deployment
+VA,VA-4521,Enterprise Command Center - Generative AI,OIT: Office of Information & Technology,continues,VA-24-4521,VA-24-4521,Automated Incident Analysis,OIT: Office of Information & Technology,Pre-deployment
+VA,VA-4554,Extract patients’ diagnosis information and map the diagnosis to oncotree,VHA: Veterans Health Administration,continues,VA-24-4554,VA-24-4554,Extract patients’ diagnosis information and map the diagnosis to oncotree,VHA: Veterans Health Administration,Pre-deployment
+VA,VA-4562,Adobe Creative Cloud,VHA: Veterans Health Administration,retired,VA-24-4562,VA-24-4562,Adobe Creative Cloud,VHA: Veterans Health Administration,Retired
+VA,VA-4566,QLAB Advanced Quantification Software,VHA: Veterans Health Administration,continues,VA-24-4566,VA-24-4566,QLAB Advanced Quantification Software,VHA: Veterans Health Administration,Deployed
+VA,VA-4595,"Identify cancer patients symptom burden, including symptoms supported by embedded mental health.",VHA: Veterans Health Administration,continues,VA-24-4595,VA-24-4595,Cancer Patients Symptom Burden,VHA: Veterans Health Administration,Pre-deployment
+VA,VA-4599,Ambulatory heart rhythm monitoring,VHA: Veterans Health Administration,continues,VA-24-4599,VA-24-4599,Preventice 	BodyGuardian Remote Monitoring System,VHA: Veterans Health Administration,Deployed
+VA,VA-4603,Insights Engine,VEO: Veterans Experience Office,retired,VA-24-4603,VA-24-4603,VEO Insights Engine,VEO: Veterans Experience Office,Retired
+VA,VA-4607,"Philips EPIQ Diagnostic Ultrasound System, Philips Affiniti Diagnostic Ultrasound System",VHA: Veterans Health Administration,continues,VA-24-4607,VA-24-4607,EPIQ Series Diagnostic Ultrasound System; Affiniti Series Diagnostic Ultrasound System,VHA: Veterans Health Administration,Deployed
+VA,VA-4640,Glassbeam Clinsights,VHA: Veterans Health Administration,continues,VA-24-4640,VA-24-4640,Glassbeam Clinsights,VHA: Veterans Health Administration,Pre-deployment
+VA,VA-4644,VX Insights Hub Agent,VEO: Veterans Experience Office,retired,VA-24-4644,VA-24-4644,VX Insights Hub Agent,VEO: Veterans Experience Office,Retired
+VA,VA-4689,"OPTIS Mobile Next Imaging System, OPTIS Integrated Next Imaging System",VHA: Veterans Health Administration,continues,VA-24-4689,VA-24-4689,"OPTIS Mobile Next Imaging System, OPTIS Integrated Next Imaging System",VHA: Veterans Health Administration,Deployed
+VA,VA-4722,Automated Decision Support,VBA: Veterans Benefits Administration,continues,VA-24-4722,VA-24-4722,Automated Decision Support,VBA: Veterans Benefits Administration,Deployed
+VA,VA-4726,Compliance Made Easy (CME) Cloud Optimization,OIT: Office of Information & Technology,continues,VA-24-4726,VA-24-4726,Compliance Made Easy,Office of the Executive Secretary,Pre-deployment
+VA,VA-4730,O-arm O2 Imaging System,VHA: Veterans Health Administration,continues,VA-24-4730,VA-24-4730,O-arm O2 Imaging System,VHA: Veterans Health Administration,Deployed
+VA,VA-4763,Mail Automation Services,VBA: Veterans Benefits Administration,continues,VA-24-4763,VA-24-4763,Mail Automation Services,VBA: Veterans Benefits Administration,Deployed
+VA,VA-4771,NeuroQuant,VHA: Veterans Health Administration,continues,VA-24-4771,VA-24-4771,NeuroQuant,VHA: Veterans Health Administration,Deployed
+VA,VA-4804,Master Claims Assistance Tool (M-CAT),VBA: Veterans Benefits Administration,continues,VA-24-4804,VA-24-4804,Master Claims Assistance Tool (M-CAT),VBA: Veterans Benefits Administration,Pilot
+VA,VA-4812,MAGNETOM Vida; MAGNETOM Lumina; MAGNETOM Aera; MAGNETOM Skyra; MAGNETOM Prisma; MAGNETOM Prisma fit,VHA: Veterans Health Administration,continues,VA-24-4812,VA-24-4812,MAGNETOM Vida; MAGNETOM Lumina; MAGNETOM Aera; MAGNETOM Skyra; MAGNETOM Prisma; MAGNETOM Prisma fit,VHA: Veterans Health Administration,Deployed
+VA,VA-4923,3D Quorum,VHA: Veterans Health Administration,continues,VA-24-4923,VA-24-4923,3D Quorum,VHA: Veterans Health Administration,Deployed
+VA,VA-4935,INtuition-Structural Heart Module,VHA: Veterans Health Administration,continues,VA-24-4935,VA-24-4935,TeraRecon iNtuition-Structural Heart Module,VHA: Veterans Health Administration,Deployed
+VA,VA-4964,Intelligent 2D,VHA: Veterans Health Administration,retired,VA-24-4964,VA-24-4964,Intelligent 2D,VHA: Veterans Health Administration,Retired
+VA,VA-5005,QV CAD,VHA: Veterans Health Administration,continues,VA-24-5005,VA-24-5005,QVCAD System,VHA: Veterans Health Administration,Deployed
+VA,VA-5009,FlexLine: Detect patterns and make corrective action recommendations in application and dependency time to mitigation data.,VHA: Veterans Health Administration,retired,VA-24-5009,VA-24-5009,Actions for Application Vulnerabilities,VHA: Veterans Health Administration,Retired
+VA,VA-5013,Medical Imaging Auto-segmentation,VHA: Veterans Health Administration,retired,VA-24-5013,VA-24-5013,Medical Imaging Auto-segmentation,VHA: Veterans Health Administration,Retired
+VA,VA-5017,FFRangio,VHA: Veterans Health Administration,continues,VA-24-5017,VA-24-5017,FFRangio,VHA: Veterans Health Administration,Deployed
+VA,VA-5046,Quantra,VHA: Veterans Health Administration,continues,VA-24-5046,VA-24-5046,Quantra,VHA: Veterans Health Administration,Deployed
+VA,VA-5050,VSTOne – AI-Driven Patient Monitoring and Care Delivery,VHA: Veterans Health Administration,retired,VA-24-5050,VA-24-5050,VSTOne – AI-Driven Patient Monitoring and Care Delivery,VHA: Veterans Health Administration,Retired
+VA,VA-5054,Surveillance and Reporting of Suicidal Ideation Assessment in PTSD Specialty Care Clinical Notes using Natural Language Processing (NLP),VHA: Veterans Health Administration,continues,VA-24-5054,VA-24-5054,Surveillance and Reporting of Suicidal Ideation Assessment in PTSD Specialty Care Clinical Notes using Natural Language Processing (NLP),VHA: Veterans Health Administration,Pre-deployment
+VA,VA-5058,"FastStroke, CT Perfusion 4D",VHA: Veterans Health Administration,continues,VA-24-5058,VA-24-5058,"FastStroke, CT Perfusion 4D",VHA: Veterans Health Administration,Deployed
+VA,VA-5087,Koios,VHA: Veterans Health Administration,continues,VA-24-5087,VA-24-5087,Koios,VHA: Veterans Health Administration,Pre-deployment
+VA,VA-5136,Using AI to read PDFs and parse the information to SharePoint list,VHA: Veterans Health Administration,continues,VA-24-5136,VA-24-5136,Using AI to read PDFs and parse the information to SharePoint list,VHA: Veterans Health Administration,Pre-deployment
+VA,VA-5140,Discovery MI Gen2,VHA: Veterans Health Administration,continues,VA-24-5140,VA-24-5140,Discovery MI Gen2,VHA: Veterans Health Administration,Deployed
+VA,VA-5169,Genius AI,VHA: Veterans Health Administration,continues,VA-24-5169,VA-24-5169,Genius AI,VHA: Veterans Health Administration,Deployed
+VA,VA-5173,Implementation of a Severe COVID-19 Risk Prediction Tool,VHA: Veterans Health Administration,retired,VA-24-5173,VA-24-5173,Implementation of a Severe COVID-19 Risk Prediction Tool,VHA: Veterans Health Administration,Retired
+VA,VA-5181,CVI42,VHA: Veterans Health Administration,retired,VA-24-5181,VA-24-5181,CVI42,VHA: Veterans Health Administration,Retired
+VA,VA-5214,Discharge Predictive Model,VHA: Veterans Health Administration,retired,VA-24-5214,VA-24-5214,Discharge Predictive Model,VHA: Veterans Health Administration,Retired
+VA,VA-5218,HSRD IIR 19-069 Optimizing Renin Angiotensin System Blocker Use among Veterans with Kidney Disease,VHA: Veterans Health Administration,retired,VA-24-5218,VA-24-5218,Optimizing Renin Angiotensin System Blocker Use for Kidney Disease,VHA: Veterans Health Administration,Retired
+VA,VA-5222,CT CoPilot,VHA: Veterans Health Administration,continues,VA-24-5222,VA-24-5222,CT CoPilot,VHA: Veterans Health Administration,Deployed
+VA,VA-5263,"Cranial Navigation, Navigation Software Cranial, Navigation Software Craniofacial, Cranial EM System, Automatic Registration iMRI",VHA: Veterans Health Administration,continues,VA-24-5263,VA-24-5263,"Cranial Navigation, Navigation Software Cranial, Navigation Software Craniofacial, Cranial EM System, Automatic Registration iMRI",VHA: Veterans Health Administration,Deployed
+VA,VA-5333,Aquilion ONE (TSX-305A/6) V8.9 With AiCE,VHA: Veterans Health Administration,retired,VA-24-5333,VA-24-5333,Aquilion ONE with AiCE,VHA: Veterans Health Administration,Retired
+VA,VA-5427,CellaVision DM1200 with the body fluid application,VHA: Veterans Health Administration,continues,VA-24-5427,VA-24-5427,CellaVision DM1200 with the body fluid application,VHA: Veterans Health Administration,Deployed
+VA,VA-5464,Nediser reports QA,VHA: Veterans Health Administration,continues,VA-24-5464,VA-24-5464,Nediser Reports QA,VHA: Veterans Health Administration,Deployed
+VA,VA-5468,"CARTO 3 EP Navigation System Software V8.0 (FG-5400-00, FG-5400-00U)",VHA: Veterans Health Administration,continues,VA-24-5468,VA-24-5468,"CARTO 3 EP Navigation System Software V8.0 (FG-5400-00, FG-5400-00U)",VHA: Veterans Health Administration,Deployed
+VA,VA-5501,Care Assessment Needs (CAN) Score,VHA: Veterans Health Administration,continues,VA-24-5501,VA-24-5501,Care Assessment Needs (CAN) Score,VHA: Veterans Health Administration,Deployed
+VA,VA-5509,Cartesion Prime (PCD-1000A/3) V10.15,VHA: Veterans Health Administration,continues,VA-24-5509,VA-24-5509,Cartesion Prime (PCD-1000A/3) V10.15,VHA: Veterans Health Administration,Deployed
+VA,VA-5542,VA CART Percutaneous Coronary Intervention SYNTAX Score,VHA: Veterans Health Administration,continues,VA-24-5542,VA-24-5542,VA CART SYNTAX Risk Model,VHA: Veterans Health Administration,Deployed
+VA,VA-5550,Cardiac CT Function Software Application,VHA: Veterans Health Administration,continues,VA-24-5550,VA-24-5550,Cardiac CT Function Software Application,VHA: Veterans Health Administration,Deployed
+VA,VA-5579,Falls Prediction Tool,VHA: Veterans Health Administration,continues,VA-24-5579,VA-24-5579,Fall Prediction Tool,VHA: Veterans Health Administration,Pre-deployment
+VA,VA-5583,VA CART Percutaneous Coronary Intervention Mortality Model,VHA: Veterans Health Administration,continues,VA-24-5583,VA-24-5583,VA CART Mortality Model,VHA: Veterans Health Administration,Deployed
+VA,VA-5620,Pact Act Co-Pay Exemption Prediction Tool,VHA: Veterans Health Administration,retired,VA-24-5620,VA-24-5620,Pact Act Co-Pay Exemption Prediction Tool,VHA: Veterans Health Administration,Retired
+VA,VA-5624,VA CART Percutaneous Coronary Intervention Nephropathy Model,VHA: Veterans Health Administration,continues,VA-24-5624,VA-24-5624,VA CART Nephropathy Risk Model,VHA: Veterans Health Administration,Deployed
+VA,VA-5628,Purchase Order Filing,VHA: Veterans Health Administration,continues,VA-24-5628,VA-24-5628,Purchase Order Filing,VHA: Veterans Health Administration,Deployed
+VA,VA-5632,"Brainlab Elements Image Fusion, Contouring (4.5);Image Fusion (4.5);Fibertracking (2.0);BOLD MRI Mapping (1.0);Image Fusion Angio (1.0)",VHA: Veterans Health Administration,continues,VA-24-5632,VA-24-5632,"Brainlab Elements Image Fusion, Contouring (4.5);Image Fusion (4.5);Fibertracking (2.0);BOLD MRI Mapping (1.0);Image Fusion Angio (1.0)",VHA: Veterans Health Administration,Deployed
+VA,VA-5665,VA CART Myocardial Ischemia NLP,VHA: Veterans Health Administration,continues,VA-24-5665,VA-24-5665,VA CART Myocardial Ischemia NLP,VHA: Veterans Health Administration,Deployed
+VA,VA-5706,VA CART Ejection Fraction NLP,VHA: Veterans Health Administration,continues,VA-24-5706,VA-24-5706,VA CART Ejection Fraction NLP,VHA: Veterans Health Administration,Deployed
+VA,VA-5714,BioPlex 2200 ANA Screen with Medical Decision Support Software for Use with BioPlex 2200 Multi-Analyte Detection System,VHA: Veterans Health Administration,continues,VA-24-5714,VA-24-5714,BioPlex 2200 ANA Screen with Medical Decision Support Software for Use with BioPlex 2200 Multi-Analyte Detection System,VHA: Veterans Health Administration,Deployed
+VA,VA-5788,VA CART Percutaneous Coronary Intervention Bleeding Risk Model,VHA: Veterans Health Administration,continues,VA-24-5788,VA-24-5788,VA CART Bleeding Risk Model,VHA: Veterans Health Administration,Deployed
+VA,VA-5796,"Biograph Vision, Biograph MCT Family Of PET/CTs",VHA: Veterans Health Administration,continues,VA-24-5796,VA-24-5796,"Biograph Vision, Biograph MCT Family Of PET/CTs",VHA: Veterans Health Administration,Deployed
+VA,VA-5825,Rythm Express,VHA: Veterans Health Administration,retired,VA-24-5825,VA-24-5825,Rythm Express,VHA: Veterans Health Administration,Retired
+VA,VA-5837,AutoContour Model RADAC V3,VHA: Veterans Health Administration,continues,VA-24-5837,VA-24-5837,AutoContour Model RADAC V3,VHA: Veterans Health Administration,Deployed
+VA,VA-5874,A computer vision framework (CVF) for the image classification in the Veteran Health Administration (VHA),VHA: Veterans Health Administration,retired,VA-24-5874,VA-24-5874,Computer Vision Framework (CVF),VHA: Veterans Health Administration,Retired
+VA,VA-5903,Github Copilot,OIT: Office of Information & Technology,cots,,,,,
+VA,VA-5919,aPROMISE X,VHA: Veterans Health Administration,retired,VA-24-5919,VA-24-5919,aPROMISE X,VHA: Veterans Health Administration,Retired
+VA,VA-5956,AI coding,VHA: Veterans Health Administration,continues,VA-24-5956,VA-24-5956,Ask Sage – Generative AI Platform for VA Administrative Efficiency,VHA: Veterans Health Administration,Pilot
+VA,VA-5960,"Aplio i900, Aplio i800 and Aplio i700 Software V8.1 Diagnostic Ultrasound System",VHA: Veterans Health Administration,continues,VA-24-5960,VA-24-5960,"Aplio i900, Aplio i800 and Aplio i700 Software V8.1 Diagnostic Ultrasound System",VHA: Veterans Health Administration,Deployed
+VA,VA-6001,"Alignment System Cranial, Alignment Software Cranial, Cirq Alignment Software Cranial Biopsy, Cirq Alignment Software Cranial sEEG, Varioguide Alignment Software Cranial",VHA: Veterans Health Administration,continues,VA-24-6001,VA-24-6001,"Alignment System Cranial, Alignment Software Cranial, Cirq Alignment Software Cranial Biopsy, Cirq Alignment Software Cranial sEEG, Varioguide Alignment Software Cranial",VHA: Veterans Health Administration,Deployed
+VA,VA-6030,Dental - Dentsply Sirona CERE,VHA: Veterans Health Administration,retired,VA-24-6030,VA-24-6030,Dental - Dentsply Sirona CERE,VHA: Veterans Health Administration,Retired
+VA,VA-6038,Fusion 2024 (JAWS/ZoomText),OIT: Office of Information & Technology,continues,VA-24-6038,VA-24-6038,Fusion 2024,OIT: Office of Information & Technology,Deployed
+VA,VA-6042,"Acumen Hypotension Prediction Index - EV1000 Clinical Platform, Acumen Hypotension Prediction Index - Hemosphere Advanced Monitoring Platform, Acumen Hypotension Prediction Index, Hemosphere Advanced Monitoring Platform - Pressure",VHA: Veterans Health Administration,continues,VA-24-6042,VA-24-6042,"Acumen Hypotension Prediction Index - EV1000 Clinical Platform, Acumen Hypotension Prediction Index - Hemosphere Advanced Monitoring Platform, Acumen Hypotension Prediction Index, Hemosphere Advanced Monitoring Platform - Pressure",VHA: Veterans Health Administration,Deployed
+VA,VA-6067,Xtract WDS - OSSO,VHA: Veterans Health Administration,continues,VA-24-6067,VA-24-6067,Xtract WDS - OSLE,"OSP: Office of Operations, Security, and Preparedness",Pre-deployment
+DOI,D24-005,Adobe Firefly Generative Images,NPS,cots,,,,,
+DOI,D24-007,Use of AI to Enhance Flash Flood Forecast Tool,NPS,continues,D25-039,DOI-0266,Use of AI to Enhance Flash Flood Forecast Tool [2024 Inv#WO0000000110323],NPS,Pre-deployment
+DOI,D24-008,Liable Party Research,ONRR,retired,D25-045,DOI-0269,Liable Party Research [2024 INV#WO0000000110496],ONRR,Retired
+DOI,D24-009,Data Extraction Using MS Power Automate AI Functionality,ONRR,retired,D25-044,DOI-0270,Data Extraction Using MS Power Automate AI Functionality [2024 INV#WO0000000110500],ONRR,Retired
+DOI,D24-010,CESU project to detect of bird nests using deep learning to support annual colonial bird monitoring,NPS,renamed,D25-040,DOI-0265,Bird Nest Detection [2024 Inv#WO0000000110506],NPS,Pre-deployment
+DOI,D24-011,Image Generation and Audio Video Editing,ONRR,retired,D25-046,DOI-0252,Image Generation and Audio Video Editing [2024 Inv#WO0000000110551],ONRR,Retired
+DOI,D24-013,Machine Learning Model Optimization,ONRR,retired,D25-047,DOI-0251,Machine Learning Model Optimization[2024 INV#WO0000000110563],ONRR,Retired
+DOI,D24-015,Caseguard Studio,NPS,cots,,,,,
+DOI,D24-016,Azure based Internal Controls Testing App for Award Descriptions,OS - Office of the Secretary of the Interior,merged,D25-052,DOI-0180,Office of Grants Management (PGM) Grants Utility Tool,OS,Deployed
+DOI,D24-017,Internal Controls Testing - SAM.gov certifications,OS - Office of the Secretary of the Interior,merged,D25-052,DOI-0180,Office of Grants Management (PGM) Grants Utility Tool,OS,Deployed
+DOI,D24-019,Proposal for the I-NEPA System: Leveraging Artificial Intelligence (AI) for Enhanced Efficiency in E,OS - Office of the Secretary of the Interior,retired,D25-050,DOI-0268,I-NEPA System: Leveraging Artificial Intelligence (AI) for Enhanced Efficiency [2024 INV# WO0000000111250],OS,Retired
+DOI,D24-020,Public Comment Analysis Tool (PCAT): Leveraging Artificial Intelligence (AI) for Enhanced Efficiency,OS - Office of the Secretary of the Interior,retired,D25-051,DOI-0267,Public Comment Analysis Tool (PCAT): Leveraging Artificial Intelligence (AI) for Enhanced Efficiency  [2024 INV#WO0000000106351],OS,Retired
+DOI,D24-021,Pilot: Using Machine Learning to Harvest Data for Standardized Species Conservation,FWS,renamed,D25-035,DOI-0014,AI data harvesting project – ECOSphere [2024 INV#DOI-62],FWS,Pilot
+DOI,D24-022,Summarization of documents and output to ECOSphere species workflow,FWS,continues,D25-028,DOI-0184,Summarization of documents and output to ECOSphere species workflow [2024 INV#DOI-63],FWS,Pre-deployment
+DOI,D24-024,Computer Vision Model to Rapidly Identify Habitat Change,FWS,continues,D25-027,DOI-0254,Development of a computer vision model to monitor for early detection of habitat loss across the landscape. [2024 INV#DOI-65],FWS,Pre-deployment
+DOI,D24-025,Applying Deep Learning to Detect and Classify Ocean Wildlife,FWS,renamed,D25-030,DOI-0033,AI for Offshore Energy: Innovative Technology Streamlines Marine Wildlife Surveys [2024 INV#DOI-66],FWS,Pilot
+DOI,D24-026,Enhancing Migratory Bird Surveys with Thermal Imagery and Deep Learning,FWS,renamed,D25-032,DOI-0028,Implementation of Artificial Intelligence to Estimate Population Size of a Migratory Bird from Aerial Thermal Imagery [2024 INV#DOI-67],FWS,Pilot
+DOI,D24-028,ONRR Video Hosting Platform [OVHP],ONRR,retired,D25-049,DOI-0249,ONRR Video Hosting Platform [OVHP][2024 Inv#WO0000000110488],ONRR,Retired
+DOI,D24-029,Video Creation and Editing,ONRR,retired,D25-048,DOI-0250,Video Creation and Editing[2024 Inv#WO0000000110494],ONRR,Retired
+DOI,D24-031,Non-Generative AI use for Trust Information Analysis and Reporting Tool,BTFA,continues,D25-025,DOI-0002,Non-Generative AI use for Trust Information Analysis and Reporting Tool [2024 INV#WO0000000110516],BTFA,Pilot
+DOI,D24-032,Intelligent Optical Character Recognition,IBC,retired,D25-038,DOI-0253,Intelligent Optical Character Recognition [2024 INV#WO0000000110733],IBC,Retired
+DOI,D24-035,Data Driven Streamflow Forecasting,BOR,renamed,D25-014,DOI-0046,Piloting Machine Learning Inflow Forecasts Across Reclamation [2024 INV#DOI-58],BOR,Pilot
+DOI,D24-037,PyForecast ,BOR,renamed,D25-013,DOI-0047,Seasonal Water Supply Forecasting: Pyforecast [2024 INV#DOI-69],BOR,Pilot
+DOI,D24-038,Improved Processing and Analysis of Test and Operating Data from Rotating Machines,BOR,continues,D25-018,DOI-0041,Improved Processing and Analysis of Test and Operating Data from Rotating Machines [2024 INV#DOI-62],BOR,Pre-deployment
+DOI,D24-040,Photogrammetric Data Set Crack Mapping Technology Search ,BOR,renamed,D25-012,DOI-0048,Using Machine Learning to Automate Crack Mapping and Structural Health Monitoring,BOR,Pre-deployment
+DOI,D24-041,Effects of vehicle traffic on space use and road crossings of caribou in the Arctic,USGS,continues,D25-247,DOI-0007,Effects of vehicle traffic on space use and road crossings of caribou in the Arctic [2024 INV#WO0000000110111],USGS,Deployed
+DOI,D24-042,Automated Walrus Haulout Monitoring,USGS,continues,D25-063,DOI-0247,Automated Walrus Haulout Monitoring [2024 INV#WO0000000110052],USGS,Deployed
+DOI,D24-043,Forecasting Earthquake Ground Motion Time Series,USGS,continues,D25-166,DOI-0140,Forecasting Earthquake Ground Motion Time Series [2024 INV#WO0000000109733],USGS,Pre-deployment
+DOI,D24-044,CONUS EcoFlows Planning & Prototype,USGS,continues,D25-242,DOI-0032,CONUS EcoFlows Planning & Prototype [2024 INV#WO0000000109732],USGS,Pre-deployment
+DOI,D24-045,Prioritized Constituents: Sediment,USGS,continues,D25-073,DOI-0237,Prioritized Constituents: Sediment [2024 INV#WO0000000109726],USGS,Pilot
+DOI,D24-046,Avian population estimates from passive acoustic monitoring,USGS,continues,D25-074,DOI-0236,Avian population estimates from passive acoustic monitoring [2024 INV#WO0000000109725],USGS,Pre-deployment
+DOI,D24-047,FEMA mixed population flood-frequency analysis,USGS,continues,D25-075,DOI-0235,FEMA mixed population flood-frequency analysis [2024 INV#WO0000000109723],USGS,Pre-deployment
+DOI,D24-048,"Nutrient, Salinity, and temperature model development",USGS,renamed,D25-243,DOI-0031,"Nutrient, Salinity, sediment, temperature, and drought model development",USGS,Pre-deployment
+DOI,D24-049,Data-Driven Streamflow Drought,USGS,continues,D25-076,DOI-0234,Data-Driven Streamflow Drought [2024 INV#WO0000000109714],USGS,Pilot
+DOI,D24-051,National-Extent Groundwater Quality Prediction for the National Water Census and Regional Integrated,USGS,merged,D25-077,DOI-0233,National-Extent Groundwater Quality Prediction for the National Water Census and Regional Integrated Water Availability Assessments [2024 INV#WO0000000109709],USGS,Pilot
+DOI,D24-052,Use of artificial intelligence tools for optimization and documentation for computer codes,USGS,continues,D25-078,DOI-0232,Use of artificial intelligence tools for optimization and documentation for computer codes [2024 INV#WO0000000109681],USGS,Pilot
+DOI,D24-053,Improved earthquake detection for research studies,USGS,merged,D25-159,DOI-0147,Improved earthquake detection for research studies [2024 INV#WO0000000108499],USGS,Pre-deployment
+DOI,D24-054,NGWOS External R&D - Using advanced computing techniques for image-based monitoring,USGS,continues,D25-241,DOI-0034,Using advanced computing techniques for image-based monitoring [2024 INV#WO0000000109674],USGS,Pre-deployment
+DOI,D24-055,Water Use Model Development,USGS,continues,D25-244,DOI-0030,Water Use Model Development [2024 INV#WO0000000109669],USGS,Pre-deployment
+DOI,D24-058,National-Extent Groundwater Quality Prediction for the Integrated Water Availability Assessments,USGS,merged,D25-077,DOI-0233,National-Extent Groundwater Quality Prediction for the National Water Census and Regional Integrated Water Availability Assessments [2024 INV#WO0000000109709],USGS,Pilot
+DOI,D24-060,Mapping sagebrush from drones to satellites,USGS,continues,D25-079,DOI-0231,Mapping sagebrush from drones to satellites [2024 INV#WO0000000109568],USGS,Pre-deployment
+DOI,D24-061,Delineating sub-surface drainage using satellite imager,USGS,continues,D25-080,DOI-0230,Delineating sub-surface drainage using satellite imagery [2024 INV#WO0000000109525],USGS,Deployed
+DOI,D24-062,Vegetation mapping on the Hawaiian island of Lanai,USGS,continues,D25-081,DOI-0229,Vegetation mapping on the Hawaiian island of Lanai [2024 INV#WO0000000109501],USGS,Pilot
+DOI,D24-063,Machine Learning for automatic fracture mapping and rock identification,USGS,continues,D25-151,DOI-0155,Machine Learning for automatic fracture mapping and rock identification [2024 INV#WO0000000109499],USGS,Deployed
+DOI,D24-064,Reinforcement Learning for Helmholtz Coil Operation and Simulation,USGS,continues,D25-082,DOI-0228,Reinforcement Learning for Helmholtz Coil Operation and Simulation [2024 INV#WO0000000109497],USGS,Pre-deployment
+DOI,D24-065,Deep-learning Integration into NEIC Operations,USGS,continues,D25-185,DOI-0119,Deep?learning Integrations into NEIC Operations [2024 INV#WO0000000109496],USGS,Deployed
+DOI,D24-066,Predictions of PFAS Concentrations in Groundwater,USGS,renamed,D25-219,DOI-0078,PFAS Groundwater Model,USGS,Pre-deployment
+DOI,D24-067,NGWOS External R&D - Using advanced computing techniques for mobile monitoring platforms,USGS,continues,D25-240,DOI-0035,Using advanced computing techniques for mobile monitoring platforms [2024 INV#WO0000000109492],USGS,Pre-deployment
+DOI,D24-068,Population and critical habitat modeling of overwintering monarch butterflies,USGS,continues,D25-083,DOI-0227,Population and critical habitat modeling of overwintering monarch butterflies [2024 INV#WO0000000109410],USGS,Pilot
+DOI,D24-069,Automating the Detection and Classification of Wildlife in Aerial Imagery,USGS,continues,D25-222,DOI-0075,Automating the Detection and Classification of Wildlife in Aerial Imagery [2024 INV#WO0000000109409],USGS,Pilot
+DOI,D24-070,Machine Learning algorithm for stream velocity prediction,USGS,continues,D25-084,DOI-0226,Machine Learning algorithm for stream velocity prediction [2024 INV#WO0000000109319],USGS,Pre-deployment
+DOI,D24-071,Machine Learning for streamflow forecasting,USGS,continues,D25-143,DOI-0167,Machine learning for streamflow forecasting [2024 INV#WO0000000109317],USGS,Pre-deployment
+DOI,D24-072,Automated otolith aging using image processing,USGS,continues,D25-085,DOI-0225,Automated otolith aging using image processing [2024 INV#WO0000000109315],USGS,Pilot
+DOI,D24-074,Machine learning for tsunami source zones,USGS,continues,D25-086,DOI-0224,Machine learning for tsunami source zones [2024 INV#WO0000000109313],USGS,Pilot
+DOI,D24-075,Shoreline Modeling,USGS,merged,D25-125,DOI-0185,Shoreline modeling [2024 INV#WO0000000108297; 2024 INV#WO0000000109312],USGS,Pilot
+DOI,D24-076,Determining the resource potential of critical minerals in seafloor massive sulfide deposits,USGS,continues,D25-144,DOI-0163,Determining the resource potential of critical minerals in seafloor massive sulfide deposits [2024 INV#WO0000000109311],USGS,Pre-deployment
+DOI,D24-077,"Oceanographic, coastal, and geomorphic change analysis: data generation, QC/QA, and data management",USGS,continues,D25-087,DOI-0223,"Oceanographic, coastal, and geomorphic change analysis: data generation, QC/QA, and data management [2024 INV#WO0000000109310]",USGS,Pilot
+DOI,D24-078,Synthesizing mapping and monitoring data to inform prairie dog management in National Parks,USGS,continues,D25-188,DOI-0116,Synthesizing mapping and monitoring data to understand fluctuations in prairie dog colony size and densities in Theodore Roosevelt National Park [2024 INV#WO0000000109308],USGS,Pre-deployment
+DOI,D24-079,"Quantifying the effects of land-use change and bioenergy crop production on pollinators, wildlife, a",USGS,continues,D25-088,DOI-0222,"Quantifying the effects of land-use change and bioenergy crop production on pollinators, wildlife, and ecosystem services in the Northern Great Plains [2024 INV#WO0000000109305]",USGS,Pilot
+DOI,D24-080,Computationally efficient emulation of spheroidal elastic deformation sources using machine learning,USGS,continues,D25-089,DOI-0221,Computationally efficient emulation of spheroidal elastic deformation sources using machine learning [2024 INV#WO0000000109302],USGS,Pilot
+DOI,D24-081,Wildlife species recognition and distance from camera estimation,USGS,continues,D25-090,DOI-0220,Wildlife species recognition and distance from camera estimation [2024 INV#WO0000000109245],USGS,Pre-deployment
+DOI,D24-083,Machine Learning to evaluate water quality,USGS,continues,D25-091,DOI-0219,Machine Learning to evaluate water quality [2024 INV#WO0000000109241],USGS,Pilot
+DOI,D24-084,Ecological niche models for bat species,USGS,continues,D25-092,DOI-0218,Ecological niche models for bat species [2024 INV#WO0000000109233],USGS,Pilot
+DOI,D24-085,HotLINK: The volcanic hotspot learning and identification network,USGS,renamed,D25-148,DOI-0158,HOTLink: identifying elevated thermal anomalies at volcanoes [2024 INV#WO0000000109217],USGS,Pilot
+DOI,D24-086,Development of a Strategic Framework for Use and Implementation of Machine Learning in Energy Resour,USGS,continues,D25-093,DOI-0217,Development of a Strategic Framework for Use and Implementation of Machine Learning in Energy Resource Program Workflows [2024 INV#WO0000000109216],USGS,Pre-deployment
+DOI,D24-087,"Quantifying Watershed Controls on Fine Sediment Flux to Lake Tahoe, California/Nevada",USGS,continues,D25-094,DOI-0216,"Quantifying Watershed Controls on Fine Sediment Flux to Lake Tahoe, California/Nevada [2024 INV#WO0000000109215]",USGS,Pilot
+DOI,D24-088,Seismology of Magmatic Injection,USGS,continues,D25-095,DOI-0215,Seismology of Magmatic Injection [2024 INV#WO0000000109214],USGS,Pilot
+DOI,D24-089,Earthquake Catalog Development,USGS,continues,D25-096,DOI-0214,Earthquake Catalog Development [2024 INV#WO0000000109208],USGS,Pilot
+DOI,D24-090,Seedling Identification and Percent Growth Analysis,USGS,continues,D25-097,DOI-0213,Seedling Identification and Percent Growth Analysis [2024 INV#WO0000000109200],USGS,Pilot
+DOI,D24-091,Gulf Coast Geologic Energy Machine Learning,USGS,continues,D25-098,DOI-0212,Gulf Coast Geologic Energy Machine Learning [2024 INV#WO0000000109198],USGS,Pilot
+DOI,D24-092,Flow Photo Explorer to estimate flow,USGS,continues,D25-187,DOI-0117,USGS Flow Photo Explorer [2024 INV#WO0000000109196],USGS,Deployed
+DOI,D24-093,Predicting Sparse (Geothermal) Resources Availability by using Machine Learning,USGS,continues,D25-099,DOI-0211,Predicting Sparse (Geothermal) Resources Availability by using Machine Learning [2024 INV#WO0000000109195],USGS,Pre-deployment
+DOI,D24-094,National Wildlife Disease Database,USGS,merged,D25-128,DOI-0181,National Wildlife Disease Database (NWDD) [2024 INV#WO0000000108149; 2024 INV#WO0000000109192],USGS,Pre-deployment
+DOI,D24-096,Using Machine Learning Methods for Automatic Discovery and Catalog of North Dakota Stock Ponds and Other Impoundments,USGS,renamed,D25-197,DOI-0108,Catalog of stock ponds using machine learning,USGS,Pilot
+DOI,D24-099,Predicting inundation dynamics of small forested wetlands,USGS,merged,D25-110,DOI-0200,Predicting inundation dynamics of small forested wetlands [2024 INV#WO0000000109089],USGS,Pre-deployment
+DOI,D24-101,Using machine learning to detect invasive bullfrogs,USGS,continues,D25-100,DOI-0210,Using machine learning to detect invasive bullfrogs [2024 INV#WO0000000109159],USGS,Pilot
+DOI,D24-102,"Deep Learning application for automated mapping of surficial landforms, surficial geological deposit",USGS,continues,D25-101,DOI-0209,"Deep Learning application for automated mapping of surficial landforms, surficial geological deposits, and abandoned mine sites from lidar-derived topography [2024 INV#WO0000000109153]",USGS,Pilot
+DOI,D24-103,Zero shot segmentation to expedite Quaternary geologic mapping,USGS,merged,D25-121,DOI-0189,Zero shot segmentation to expedite Quaternary geologic mapping [2024 INV#WO0000000108739; 2024 INV#WO0000000109150],USGS,Pre-deployment
+DOI,D24-104,Oil Spil Response for Ice-Covered Rivers,USGS,continues,D25-102,DOI-0208,Oil Spill Response for Ice-Covered Rivers [2024 INV#WO0000000109142],USGS,Deployed
+DOI,D24-106,Pacific Northwest Stream Flow Permanence,USGS,continues,D25-103,DOI-0207,Pacific Northwest Stream Flow Permanence [2024 INV#WO0000000109137],USGS,Deployed
+DOI,D24-107,SAMPLE Toolbox,USGS,continues,D25-104,DOI-0206,SAMPLE Toolbox [2024 INV#WO0000000109123],USGS,Pre-deployment
+DOI,D24-108,Mapping wildfire fuels in previously burned landscapes,USGS,continues,D25-105,DOI-0205,Mapping wildfire fuels in previously burned landscapes [2024 INV#WO0000000109121],USGS,Pre-deployment
+DOI,D24-109,Inventorying landforms with convolutional neural networks,USGS,merged,D25-122,DOI-0188,Inventorying landforms with convolutional neural networks [2024 INV#WO0000000108738; WO0000000109117],USGS,Pilot
+DOI,D24-110,Lava lake thermal pattern classification using self organizing maps and relationships to eruption pr,USGS,continues,D25-106,DOI-0204,"Lava lake thermal pattern classification using self organizing maps and relationships to eruption processes at Kilauea Volcano, Hawaii [2024 INV#WO0000000109098]",USGS,Pilot
+DOI,D24-111,Advancing image-based surveys to support sea duck conservation along the Pacific Flyway,USGS,continues,D25-107,DOI-0203,Advancing image-based surveys to support sea duck conservation along the Pacific Flyway [2024 INV#WO0000000109096],USGS,Pre-deployment
+DOI,D24-112,Probabilistic source classification of large tephra producing eruptions using supervised machine lea,USGS,renamed,D25-147,DOI-0159,Tephra classification with machine learning [2024 INV#WO0000000109095],USGS,Pilot
+DOI,D24-113,InSAR and other geodetic studies at Volcanoes,USGS,continues,D25-108,DOI-0202,InSAR and other geodetic studies at Volcanoes [2024 INV#WO0000000109093],USGS,Pilot
+DOI,D24-114,Climate Futures for Lizards and Snakes in Western North America,USGS,continues,D25-109,DOI-0201,Climate Futures for Lizards and Snakes in Western North America [2024 INV#WO0000000109092],USGS,Deployed
+DOI,D24-115,Predicting inundation dynamics of small forested wetlands,USGS,merged,D25-110,DOI-0200,Predicting inundation dynamics of small forested wetlands [2024 INV#WO0000000109089],USGS,Pre-deployment
+DOI,D24-117,Machine-learning model to delineate sub-surface agricultural drainage from satellite imagery,USGS,continues,D25-111,DOI-0199,Machine-learning model to delineate sub-surface agricultural drainage from satellite imagery [2024 INV#WO0000000109078],USGS,Pilot
+DOI,D24-118,Environmental streamflows in the United States: historical patterns and predictions,USGS,continues,D25-112,DOI-0198,Environmental streamflows in the United States: historical patterns and predictions [2024 INV#WO0000000109075],USGS,Pre-deployment
+DOI,D24-119,PROSPER,USGS,continues,D25-150,DOI-0156,PRObability of Streamflow PERmanence (PROSPER models) [2024 INV#WO0000000109074],USGS,Deployed
+DOI,D24-120,[Un]supervised clustering of [non-]earthquake signals commonly recorded on regional seismic networks,USGS,continues,D25-181,DOI-0121,[Un]supervised clustering of [non-]earthquake signals commonly recorded on regional seismic networks,USGS,Pre-deployment
+DOI,D24-121,"Extracting robust, searchable data from narrative geologic descriptions",USGS,merged,D25-113,DOI-0197,"Extracting robust, searchable data from narrative geologic descriptions [2024 INV#WO0000000109022]",USGS,Pilot
+DOI,D24-122,Classifying GPS data to understand flight behavior of birds.,USGS,merged,D25-114,DOI-0196,Classifying GPS data to understand flight behavior of birds [2024 INV#WO0000000109015],USGS,Pilot
+DOI,D24-123,Whole-lake indexing of round goby abundances with photographic catch data,USGS,continues,D25-115,DOI-0195,Whole-lake indexing of round goby abundances with photographic catch data [2024 INV#WO0000000109010],USGS,Pilot
+DOI,D24-124,Predicting PFAS in shallow soils in northern New England,USGS,continues,D25-116,DOI-0194,Predicting PFAS in shallow soils in northern New England [2024 INV#WO0000000108973],USGS,Pilot
+DOI,D24-125,Improving accuracy and precision of sonar-based estimates of fish abundance,USGS,continues,D25-117,DOI-0193,Improving accuracy and precision of sonar-based estimates of fish abundance [2024 INV#WO0000000108800],USGS,Pilot
+DOI,D24-126,Classifying GPS data to understand flight behavior of birds.,USGS,merged,D25-114,DOI-0196,Classifying GPS data to understand flight behavior of birds [2024 INV#WO0000000109015],USGS,Pilot
+DOI,D24-127,Machine learning-based landscape feature classification using satellite and airborne imagery,USGS,continues,D25-118,DOI-0192,Machine learning-based landscape feature classification using satellite and airborne imagery [2024 INV#WO0000000108791; 2024 INV#WO0000000108794],USGS,Pilot
+DOI,D24-128,Predicting PFAS occurrence in groundwater using machine learning,USGS,continues,D25-119,DOI-0191,Predicting PFAS occurrence in groundwater using machine learning [2024 INV#WO0000000108780],USGS,Pilot
+DOI,D24-129,Machine Learning Image Classification,USGS,renamed,D25-120,DOI-0190,Machine Learning Image Classification of Wetlands and Soil moisture [2024 INV#WO0000000108779],USGS,Pilot
+DOI,D24-130,Zero shot segmentation to expedite Quaternary geologic mapping,USGS,merged,D25-121,DOI-0189,Zero shot segmentation to expedite Quaternary geologic mapping [2024 INV#WO0000000108739; 2024 INV#WO0000000109150],USGS,Pre-deployment
+DOI,D24-131,Inventorying landforms with convolutional neural networks,USGS,merged,D25-122,DOI-0188,Inventorying landforms with convolutional neural networks [2024 INV#WO0000000108738; WO0000000109117],USGS,Pilot
+DOI,D24-132,Tracking wetlands and water movement across watersheds,USGS,continues,D25-123,DOI-0187,Tracking wetlands and water movement across watersheds [2024 INV#WO0000000108734],USGS,Pre-deployment
+DOI,D24-133,"Everglades-Flux, Digital Surveys",USGS,continues,D25-124,DOI-0186,"Everglades-Flux, Digital Surveys [2024 INV#WO0000000108630]",USGS,Pre-deployment
+DOI,D24-135,Improved earthquake detection for research studies,USGS,merged,D25-159,DOI-0147,Improved earthquake detection for research studies [2024 INV#WO0000000108499],USGS,Pre-deployment
+DOI,D24-136,Machine learning for tsunami source zones,USGS,renamed,D25-142,DOI-0165,Tsunami Hazard Analysis [2024 INV#WO0000000108470],USGS,Pre-deployment
+DOI,D24-137,Mendenhall postdoctoral fellow using machine learning,USGS,renamed,D25-065,DOI-0245,Machine Learning approach to predict the composition of seafloor massive sulfide deposits [2024 INV#WO0000000108420],USGS,Pilot
+DOI,D24-138,Critical Mineral Assessment with AI Support (CriticalMAAS),USGS,merged,D25-232,DOI-0065,DARPAs CriticalMAAS [2024 INV#WO0000000108419; WO0000000096527],USGS,Pilot
+DOI,D24-139,Shoreline modeling,USGS,merged,D25-125,DOI-0185,Shoreline modeling [2024 INV#WO0000000108297; 2024 INV#WO0000000109312],USGS,Pilot
+DOI,D24-140,Cell Phone Application for Oil Spill Detection,USGS,continues,D25-126,DOI-0183,Cell Phone Application for Oil Spill Detection [2024 INV#WO0000000108285],USGS,Pre-deployment
+DOI,D24-141,Wave runup and total water level observations from time series imagery at several sites with varying,USGS,continues,D25-127,DOI-0182,Wave runup and total water level observations from time series imagery at several sites with varying nearshore morphologies [2024 INV#WO0000000108262],USGS,Pilot
+DOI,D24-142,Development of a Ploidy Distinction Application: A Machine Learning Approach for Discriminating Trip,USGS,renamed,D25-206,DOI-0091,Diploid Detector/Triploid Tracker for Grass Carp,USGS,Pre-deployment
+DOI,D24-143,Storm Induced Erosion Response Network,USGS,continues,D25-193,DOI-0107,Storm Induced Erosion Response Network,USGS,Pre-deployment
+DOI,D24-145,National Wildlife Disease Database,USGS,merged,D25-128,DOI-0181,National Wildlife Disease Database (NWDD) [2024 INV#WO0000000108149; 2024 INV#WO0000000109192],USGS,Pre-deployment
+DOI,D24-146,Sediment Transport in Coastal Environments (funded by San Francisco Bay-Delta PES),USGS,continues,D25-129,DOI-0179,Sediment Transport in Coastal Environments [2024 INV#WO0000000108118],USGS,Pilot
+DOI,D24-147,"Machine learning based shoreline time-series imputation, classification and forecasting (time-series",USGS,continues,D25-130,DOI-0178,"Machine learning based shoreline time-series imputation, classification and forecasting (time-series analyses) [2024 INV#WO0000000108117]",USGS,Pilot
+DOI,D24-148,National Oceanographic Partnership Program (NOPP),USGS,continues,D25-131,DOI-0177,National Oceanographic Partnership Program (NOPP) [2024 INV#WO0000000108018],USGS,Pilot
+DOI,D24-149,RSCC and TCA projects.,USGS,continues,D25-192,DOI-0112,RSCC and TCA projects [2024 INV#WO0000000108017],USGS,Pilot
+DOI,D24-150,Machinine Learning based shoreline detection and sea ice dynamics using coastal cameras,USGS,continues,D25-141,DOI-0166,Machine Learning based shoreline detection and sea ice dynamics using coastal cameras [2024 INV#WO0000000108008],USGS,Pre-deployment
+DOI,D24-151,Using Machine Learning in USGS StreamStats to make suspended sediment and bedload predictions,USGS,continues,D25-132,DOI-0176,Using Machine Learning in USGS StreamStats to make suspended sediment and bedload predictions [2024 INV#WO0000000107977],USGS,Deployed
+DOI,D24-152,Merbok Supplemental,USGS,renamed,D25-133,DOI-0175,Deep Learning based image segmentation [2024 INV#WO0000000107975],USGS,Pilot
+DOI,D24-153,Annual National Land Cover Database Deep Learning,USGS,continues,D25-231,DOI-0066,National Land Cover Database (NLCD) [2024 INV#WO0000000107887],USGS,Deployed
+DOI,D24-155,Data-driven approaches to filling missing time-series data within the San Francisco Bay-Delta,USGS,merged,D25-134,DOI-0174,Data-driven approaches to filling missing time-series data within the San Francisco Bay-Delta [2024 INV#WO0000000107683; INV#WO0000000107488],USGS,Pre-deployment
+DOI,D24-156,Seabird and Marine Mammal Surveys Near Potential Renewable Energy Sites Offshore Central and Souther,USGS,continues,D25-135,DOI-0173,Seabird and Marine Mammal Surveys Near Potential Renewable Energy Sites Offshore Central and Southern California [2024 INV#WO0000000107535],USGS,Deployed
+DOI,D24-157,Data-driven approaches to filling missing time-series data within the San Francisco Bay-Delta,USGS,merged,D25-134,DOI-0174,Data-driven approaches to filling missing time-series data within the San Francisco Bay-Delta [2024 INV#WO0000000107683; INV#WO0000000107488],USGS,Pre-deployment
+DOI,D24-158,Image classification from images on robotic platforms,USGS,renamed,D25-178,DOI-0127,AI/ML For Hazard Detection in Austere Environments with Automated or Remotely-Operated Rovers [2024 INV#WO0000000107424],USGS,Pilot
+DOI,D24-159,ChatGPT to write Python scripts for ArcGIS Pro Maps to be CVD-Friendly,USGS,continues,D25-064,DOI-0246,ChatGPT to write Python scripts for ArcGIS Pro Maps to be CVD-Friendly [2024 INV#WO0000000107402],USGS,Pre-deployment
+DOI,D24-163,Foundation Models to Advance Earth Science,USGS,continues,D25-136,DOI-0172,Foundation Models to Advance Earth Science [2024 INV#WO0000000107153],USGS,Pilot
+DOI,D24-164,Rangeland Condition Monitoring Assessment and Projection (RCMAP),USGS,continues,D25-137,DOI-0171,Rangeland Condition Monitoring Assessment and Projection (RCMAP) [2024 INV#WO0000000107126],USGS,Deployed
+DOI,D24-165,Global Food Security-Support Analysis Data (GFSAD) Project,USGS,continues,D25-204,DOI-0095,Global food-and-water security-support analysis data (GFSAD) project [2024 INV#WO0000000107073],USGS,Deployed
+DOI,D24-166,Extracting analysis ready information from narrative geologic descriptions,USGS,merged,D25-113,DOI-0197,"Extracting robust, searchable data from narrative geologic descriptions [2024 INV#WO0000000109022]",USGS,Pilot
+DOI,D24-167,21st Century Prospecting: AI-assisted Surveying of Critical Mineral Potential,USGS,merged,D25-232,DOI-0065,DARPAs CriticalMAAS [2024 INV#WO0000000108419; WO0000000096527],USGS,Pilot
+DOI,D24-168,Articulate Training Develpment AI Add On,OS - Office of the Secretary of the Interior,cots,,,,,
+DOI,D24-169,Machine Learning Applied to Geotechnical Engineering: Statistical Methods Applied to Seismic Analysis 1,BOR,merged,D25-016,DOI-0044,Machine Learning Applied to Geotechnical Engineering: Statistical Methods Applied to Seismic Analysis [2024 INV#DOI-71 (NEW)],BOR,Pre-deployment
+DOI,D24-170,Machine Learning Applied to Geotechnical Engineering: Statistical Methods Applied to Seismic Analysis 1,BOR,merged,D25-016,DOI-0044,Machine Learning Applied to Geotechnical Engineering: Statistical Methods Applied to Seismic Analysis [2024 INV#DOI-71 (NEW)],BOR,Pre-deployment
+DOI,D24-172,Machine Learning for Chemical Savings at Reverse Osmosis Plants,BOR,continues,D25-017,DOI-0043,Machine Learning for Chemical Savings at Reverse Osmosis Plants [2024 INV#DOI-73 (NEW)],BOR,Pre-deployment
+DOI,D24-173,Machine Learning Refines Quagga Habitat Suitability,BOR,continues,D25-015,DOI-0045,Machine Learning Refines Quagga Habitat Suitability [2024 INV#DOI-74 (NEW)],BOR,Pre-deployment
+DOI,D24-175,Autonomous Drone Inspections,BSEE,continues,D25-024,DOI-0255,Autonomous Drone Inspections,BSEE,Pre-deployment
+DOI,D24-176,Well Activity Report Classification,BSEE,continues,D25-023,DOI-0256,Well Activity Report Classification,BSEE,Pre-deployment
+DOI,D24-177,Level 1 Survey Report Corrosion Level Classification,BSEE,continues,D25-022,DOI-0257,Level 1 Survey Report Corrosion Level Classification,BSEE,Pre-deployment
+DOI,D24-178,Well Risk Assessment,BSEE,retired,D25-020,DOI-0259,Well Risk Assessment [2024 Inv# WO0000000108776],BSEE,Retired
+DOI,D24-179,Sustained Casing Pressure Identification,BSEE,retired,D25-021,DOI-0258,Sustained Casing Pressure Identification [2024 Inv# WO0000000108777],BSEE,Retired
+DOI,D24-180,ROV Smart Touch Subsea Pipeline Inspections,BSEE,continues,D25-019,DOI-0260,ROV Smart Touch Subsea Pipeline Inspections,BSEE,Pre-deployment
+NASA,N24-001,NextGen Advanced Methods: Air Traffic Control System Command Center (ATCSCC) Webinar Speech2Text and Analysis,Ames Research Center,continues,N25-015,NASA-25,NextGen Advanced Methods: ATCSCC Webinar Speech2Text and Analysis,ARC: Ames Research Center,Deployed
+NASA,N24-002,NextGen Data Analytics: Letters of Agreement,Ames Research Center,continues,N25-016,NASA-26,NextGen Data Analytics: Letters of Agreement,ARC: Ames Research Center,Deployed
+NASA,N24-003,AEGIS: Autonomous Exploration for Gathering Increased Science,Jet Propulsion Laboratory,continues,N25-280,NASA-214,AEGIS: Autonomous Exploration for Gathering Increased Science,JPL: Jet Propulsion Laboratory,Deployed
+NASA,N24-004,ASPEN Mission Planner,Jet Propulsion Laboratory,continues,N25-282,NASA-217,ASPEN Mission Planner,JPL: Jet Propulsion Laboratory,Deployed
+NASA,N24-005,CLASP Coverage Planning & Scheduling,Jet Propulsion Laboratory,continues,N25-283,NASA-221,CLASP Coverage Planning & Scheduling,JPL: Jet Propulsion Laboratory,Deployed
+NASA,N24-006,Enhanced AutoNav for Perseverance Rover on Mars,Jet Propulsion Laboratory,continues,N25-285,NASA-225,Enhanced AutoNav for Perseverance Rover on Mars,JPL: Jet Propulsion Laboratory,Deployed
+NASA,N24-007,Mars2020 Rover (Perseverance),Jet Propulsion Laboratory,continues,N25-288,NASA-232,Mars2020 Rover (Perseverance),JPL: Jet Propulsion Laboratory,Deployed
+NASA,N24-008,MLNav (Machine Learning Navigation),Jet Propulsion Laboratory,continues,N25-289,NASA-234,MLNav (Machine Learning Navigation),JPL: Jet Propulsion Laboratory,Deployed
+NASA,N24-009,Perseverance Rover on Mars - Terrain Relative Navigation,Jet Propulsion Laboratory,continues,N25-291,NASA-237,Perseverance Rover on Mars - Terrain Relative Navigation,JPL: Jet Propulsion Laboratory,Deployed
+NASA,N24-010,SPOC (Soil Property and Object Classification),Jet Propulsion Laboratory,continues,N25-294,NASA-244,SPOC (Soil Property and Object Classification),JPL: Jet Propulsion Laboratory,Deployed
+NASA,N24-011,Volcano SensorWeb,Jet Propulsion Laboratory,retired,N25-296,NASA-249,Volcano SensorWeb,JPL: Jet Propulsion Laboratory,Retired
+NASA,N24-012,NASA OCIO STI Concept Tagging Service,Langley Research Center,continues,N25-356,NASA-334,NASA OCIO STI Concept Tagging Service,LaRC: Langley Research Center,Deployed
+NASA,N24-013,Autonomous WAiting Room Evaluation (AWARE),Langley Research Center,continues,N25-365,NASA-398,Autonomous WAiting Room Evaluation (AWARE),LaRC: Langley Research Center,Deployed
+NASA,N24-014,Onboard Planner for Mars2020 Rover (Perseverance),Jet Propulsion Laboratory,continues,N25-298,NASA-450,Onboard Planner for Mars2020 Rover (Perseverance),JPL: Jet Propulsion Laboratory,Deployed
+NASA,N24-015,"SensorWeb: Volcano, Flood, Wildfire, and others.",Jet Propulsion Laboratory,continues,N25-299,NASA-451,"SensorWeb: Volcano, Flood, Wildfire, and others.",JPL: Jet Propulsion Laboratory,Deployed
+NASA,N24-016,"Global, Seasonal Mars Frost Maps",Jet Propulsion Laboratory,continues,N25-303,NASA-708,"Global, Seasonal Mars Frost Maps",JPL: Jet Propulsion Laboratory,Deployed
+NASA,N24-017,Purchase Card Management System (PCMS),Jet Propulsion Laboratory,continues,N25-307,NASA-715,Purchase Card Management System (PCMS),JPL: Jet Propulsion Laboratory,Deployed
+NASA,N24-018,New Technology and Software Reporting (NTR),Jet Propulsion Laboratory,continues,N25-308,NASA-716,New Technology and Software Reporting (NTR),JPL: Jet Propulsion Laboratory,Deployed
+DOE,E24-001,Groundwater Modeling,LM HQ - Office of Legacy Management (LM),continues,E25-136,DOE-659,Groundwater Modeling,LM HQ - Office of Legacy Management (LM),Deployed
+DOE,E24-002,OpenText for Records Management (Email Auto-Classification),EE HQ - EE Headquarters (EE),retired,E25-041,DOE-548,OpenText for Records Management (Email Auto-Classification),EE HQ - EE Headquarters (EE),Retired
+DOE,E24-008,"AI for system design optimization (e.g., detector, accelerator)",SLAC - SLAC National Accelerator Laboratory (SC43 OIM),retired,E25-299,DOE-410,"AI for system design optimization (e.g., detector, accelerator)",SLAC - SLAC National Accelerator Laboratory (SC43 OIM),Retired
+DOE,E24-009,PARSGPT,PM HQ -  Office of Project Management (PM),continues,E25-239,DOE-426,PARSGPT,PM HQ -  Office of Project Management (PM),Deployed
+DOE,E24-010,CrowdStrike,LM HQ - Office of Legacy Management (LM),cots,,,,,
+DOE,E24-012,ServiceNow Predictive Intelligence,LANL - Los Alamos National Lab (LAFO),continues,E25-112,DOE-430,ServiceNow Predictive Intelligence,LANL - Los Alamos National Lab (LAFO),Deployed
+DOE,E24-013,AI-Enhanced Lab Assist,PNNL - Pacific Northwest National Laboratory (SC43 OIM),continues,E25-254,DOE-431,AI-Enhanced Lab Assist,PNNL - Pacific Northwest National Laboratory (SC43 OIM),Deployed
+DOE,E24-014,Microsoft 365 Copilot (Productivity Suite),PNNL - Pacific Northwest National Laboratory (SC43 OIM),continues,E25-255,DOE-433,Microsoft 365 Copilot (Productivity Suite),PNNL - Pacific Northwest National Laboratory (SC43 OIM),Deployed
+DOE,E24-015,NLCOO AI for Lessons Learned tool ,LANL - Los Alamos National Lab (LAFO),continues,E25-113,DOE-434,NLCOO AI for Lessons Learned tool,LANL - Los Alamos National Lab (LAFO),Deployed
+DOE,E24-016," Spot for automated sensing, inspection, and capture",PNNL - Pacific Northwest National Laboratory (SC43 OIM),continues,E25-256,DOE-435,"Spot for automated sensing, inspection, and capture",PNNL - Pacific Northwest National Laboratory (SC43 OIM),Pilot
+DOE,E24-017,Microsoft Power Platform capability that provides AI to automate processes in Power Apps and Power Automate,PNNL - Pacific Northwest National Laboratory (SC43 OIM),continues,E25-257,DOE-436,Microsoft Power Platform capability that provides AI to automate processes in Power Apps and Power Automate,PNNL - Pacific Northwest National Laboratory (SC43 OIM),Deployed
+DOE,E24-018,CAISY,HC HQ -  Office of the Chief Human Capital Officer (HC),continues,E25-099,DOE-437,CAISY,HC HQ -  Office of the Chief Human Capital Officer (HC),Deployed
+DOE,E24-019,ServiceNow Virtual Agent,LANL - Los Alamos National Lab (LAFO),continues,E25-114,DOE-438,ServiceNow Virtual Agent,LANL - Los Alamos National Lab (LAFO),Deployed
+DOE,E24-020,Databricks AI for Cloud Data Warehouse,PNNL - Pacific Northwest National Laboratory (SC43 OIM),continues,E25-258,DOE-439,Databricks AI for Cloud Data Warehouse,PNNL - Pacific Northwest National Laboratory (SC43 OIM),Deployed
+DOE,E24-021,DOE Technical Standards,EHSS HQ -  Office of Environment Health Safety & Security (EHSS),continues,E25-048,DOE-440,DOE Technical Standards,EHSS HQ - Office of Environment Health Safety and Security (EHSS),Deployed
+DOE,E24-022,Microsoft Copilot for Security,PNNL - Pacific Northwest National Laboratory (SC43 OIM),continues,E25-259,DOE-441,Microsoft Copilot for Security,PNNL - Pacific Northwest National Laboratory (SC43 OIM),Deployed
+DOE,E24-023,Text To Speech Audio Generation,KCNSC - Kansas City National Security Campus (KCFO),continues,E25-108,DOE-442,Text To Speech Audio Generation,KCNSC - Kansas City National Security Campus (KCFO),Deployed
+DOE,E24-024,Lex Natural Language Interface ,NREL - National Renewable Energy Laboratory (EE),continues,E25-205,DOE-443,Lex Natural Language Interface,NREL - National Renewable Energy Laboratory (EE),Deployed
+DOE,E24-025,Scopus AI,NE INL - NE Idaho National Laboratory (NE),continues,E25-143,DOE-446,Scopus AI,NE INL - NE Idaho National Laboratory (NE),Deployed
+DOE,E24-026,EnerGPT,IM-50 - Architecture Engineering Technology and Innovation (IM),continues,E25-100,DOE-449,EnerGPT,IM-50 - Architecture Engineering Technology and Innovation (IM),Deployed
+DOE,E24-027,MAPPRITE,EHSS HQ -  Office of Environment Health Safety & Security (EHSS),continues,E25-049,DOE-450,MAPPRITE,EHSS HQ - Office of Environment Health Safety and Security (EHSS),Pilot
+DOE,E24-028,MI8 Collimators Surogate Model,FNAL - Fermi National Accelerator (SC43 OIM),continues,E25-081,DOE-453,MI8 Collimators Surogate Model,FNAL - Fermi National Accelerator (SC43 OIM),Pilot
+DOE,E24-029,Records Digitization,SEPA - Southeastern Power Administration (PMA),continues,E25-298,DOE-455,Records Digitization,SEPA - Southeastern Power Administration (PMA),Pre-deployment
+DOE,E24-030,Machine Learning components within Splunk Enterprise Security,SLAC - SLAC National Accelerator Laboratory (SC43 OIM),continues,E25-300,DOE-456,Machine Learning components within Splunk Enterprise Security,SLAC - SLAC National Accelerator Laboratory (SC43 OIM),Deployed
+DOE,E24-031,Machine Learning components within CrowdStrike,SLAC - SLAC National Accelerator Laboratory (SC43 OIM),continues,E25-301,DOE-458,Machine Learning components within CrowdStrike,SLAC - SLAC National Accelerator Laboratory (SC43 OIM),Deployed
+DOE,E24-032,AskOEDI,NREL - National Renewable Energy Laboratory (EE),continues,E25-206,DOE-460,AskOEDI,NREL - National Renewable Energy Laboratory (EE),Deployed
+DOE,E24-033,Hanford Search,RL - Hanford - Richland Operations Office - Hanford (EM),retired,E25-288,DOE-462,Hanford Search,RL - Hanford - Richland Operations Office - Hanford (EM),Retired
+DOE,E24-034,AI Chat Bot for IT User Services,PPPL - Princeton Plasma Physics Laboratory (SC43 OIM),continues,E25-280,DOE-463,AI Chat Bot for IT User Services,PPPL - Princeton Plasma Physics Laboratory (SC43 OIM),Pilot
+DOE,E24-035,Hanford Popfon Search,RL - Hanford - Richland Operations Office - Hanford (EM),retired,E25-289,DOE-464,Hanford Popfon Search,RL - Hanford - Richland Operations Office - Hanford (EM),Retired
+DOE,E24-036,AI for Intelligent Automation,NE INL - NE Idaho National Laboratory (NE),continues,E25-144,DOE-466,AI for Intelligent Automation,NE INL - NE Idaho National Laboratory (NE),Deployed
+DOE,E24-037,Hanford Ai Liaison,RL - Hanford - Richland Operations Office - Hanford (EM),renamed,E25-290,DOE-469,Hanford Ai Liaison (HAL) 1.1,RL - Hanford - Richland Operations Office - Hanford (EM),Deployed
+DOE,E24-039,ServiceNow Now Assist,NE INL - NE Idaho National Laboratory (NE),continues,E25-121,DOE-657,ServiceNow Now Assist,LANL - Los Alamos National Lab (LAFO),Pre-deployment
+DOE,E24-040,Enhancing ClimRR Capabilities to Better Support Electric Utility Applications and Technical Assistance,GDO HQ -  Grid Deployment Office (GDO),renamed,E25-098,DOE-472,Argonne Resilience AI Assistant ARAIA (nee CALLM),GDO HQ - Grid Deployment Office (GDO),Pre-deployment
+DOE,E24-041,WCD-AI,ANL - Argonne National Laboratory (SC43 OIM),continues,E25-002,DOE-474,WCD-AI,ANL - Argonne National Laboratory (SC43 OIM),Deployed
+DOE,E24-042,OpenText for Records Management (File share auto-classification),EE HQ - EE Headquarters (EE),continues,E25-045,DOE-665,OpenText for Records Management (File share auto-classification),EE HQ - EE Headquarters (EE),Deployed
+DOE,E24-043,OPQ-AI,ANL - Argonne National Laboratory (SC43 OIM),continues,E25-003,DOE-477,OPQ-AI,ANL - Argonne National Laboratory (SC43 OIM),Deployed
+DOE,E24-044,Funding Finder,IM-50 - Architecture Engineering Technology and Innovation (IM),retired,E25-101,DOE-479,Funding Finder,IM-50 - Architecture Engineering Technology and Innovation (IM),Retired
+DOE,E24-045,PDF Analyzer,IM-50 - Architecture Engineering Technology and Innovation (IM),continues,E25-102,DOE-481,PDF Analyzer,IM-50 - Architecture Engineering Technology and Innovation (IM),Deployed
+DOE,E24-046,Hanford  Service Ticket Lookup,RL - Hanford - Richland Operations Office - Hanford (EM),retired,E25-291,DOE-482,Hanford  Service Ticket Lookup,RL - Hanford - Richland Operations Office - Hanford (EM),Retired
+DOE,E24-047,INL AI Virtual Assitant (AiVA),NE INL - NE Idaho National Laboratory (NE),continues,E25-146,DOE-483,INL AI Virtual Assitant (AiVA),NE INL - NE Idaho National Laboratory (NE),Deployed
+DOE,E24-048,Unleashing AI Transformer Models on FPGAs for Accelerating LHC and Particle Physics,FNAL - Fermi National Accelerator (SC43 OIM),continues,E25-082,DOE-485,Unleashing AI Transformer Models on FPGAs for Accelerating LHC and Particle Physics,FNAL - Fermi National Accelerator (SC43 OIM),Pre-deployment
+DOE,E24-049,Hanford Procedure Search,RL - Hanford - Richland Operations Office - Hanford (EM),retired,E25-292,DOE-486,Hanford Procedure Search,RL - Hanford - Richland Operations Office - Hanford (EM),Retired
+DOE,E24-050,LLM EV ,NREL - National Renewable Energy Laboratory (EE),continues,E25-207,DOE-487,LLM EV,NREL - National Renewable Energy Laboratory (EE),Deployed
+DOE,E24-051,AskPRIMR,NREL - National Renewable Energy Laboratory (EE),continues,E25-208,DOE-488,AskPRIMR,NREL - National Renewable Energy Laboratory (EE),Deployed
+DOE,E24-052,Coupa,KCNSC - Kansas City National Security Campus (KCFO),cots,,,,,
+DOE,E24-053,GitHub Copilot with the OpenAI Codex,PNNL - Pacific Northwest National Laboratory (SC43 OIM),continues,E25-260,DOE-490,GitHub Copilot with the OpenAI Codex,PNNL - Pacific Northwest National Laboratory (SC43 OIM),Deployed
+DOE,E24-054,First Alert DataMinr AI,NA-IM (Enterprise) – Office of the Associate Administrator for Information Management and Chief Information Officer (HQ-Enterprise) (NNSA HQ),continues,E25-138,DOE-491,First Alert DataMinr AI,NA-IM (Enterprise) - Office of the Associate Administrator for Information Management and Chief Information Officer (HQ-Enterprise) (NNSA HQ),Deployed
+DOE,E24-055,Yurts AI search function,SLAC - SLAC National Accelerator Laboratory (SC43 OIM),continues,E25-302,DOE-492,Yurts AI search function,SLAC - SLAC National Accelerator Laboratory (SC43 OIM),Deployed
+DOE,E24-056,"Interactive platform to help review and create ""Promoting Inclusive and Equitable Research"" Plans",PPPL - Princeton Plasma Physics Laboratory (SC43 OIM),retired,E25-281,DOE-493,"Interactive platform to help review and create ""Promoting Inclusive and Equitable Research"" Plans",PPPL - Princeton Plasma Physics Laboratory (SC43 OIM),Retired
+DOE,E24-057,Energy Wizard,NREL - National Renewable Energy Laboratory (EE),continues,E25-209,DOE-494,Energy Wizard,NREL - National Renewable Energy Laboratory (EE),Deployed
+DOE,E24-058,LANL AI Portal,LANL - Los Alamos National Lab (LAFO),continues,E25-115,DOE-495,LANL AI Portal,LANL - Los Alamos National Lab (LAFO),Deployed
+DOE,E24-059,Position Description Tool,IM-50 - Architecture Engineering Technology and Innovation (IM),renamed,E25-103,DOE-497,SmartPD Creator,IM-50 - Architecture Engineering Technology and Innovation (IM),Deployed
+DOE,E24-060,ChatGPT Enterprise,LANL - Los Alamos National Lab (LAFO),continues,E25-116,DOE-498,ChatGPT Enterprise,LANL - Los Alamos National Lab (LAFO),Deployed
+DOE,E24-061,Argo,ANL - Argonne National Laboratory (SC43 OIM),continues,E25-004,DOE-499,Argo,ANL - Argonne National Laboratory (SC43 OIM),Deployed
+DOE,E24-062,AI Chat Bot for Facility Sustainability Practices,PPPL - Princeton Plasma Physics Laboratory (SC43 OIM),retired,E25-282,DOE-500,AI Chat Bot for Facility Sustainability Practices,PPPL - Princeton Plasma Physics Laboratory (SC43 OIM),Retired
+DOE,E24-063,AskGDR,NREL - National Renewable Energy Laboratory (EE),continues,E25-210,DOE-501,AskGDR,NREL - National Renewable Energy Laboratory (EE),Deployed
+DOE,E24-064,Topic Modeling for Energy.gov ,PA HQ -  Office of Public Affairs (PA),retired,E25-238,DOE-502,Topic Modeling for Energy.gov,PA HQ -  Office of Public Affairs (PA),Retired
+DOE,E24-066,Boston Dynamics Spot Robotics,Y-12 - Consolidated Nuclear Security Y-12 (NPO),continues,E25-337,DOE-503,Boston Dynamics Spot Robotics,Y-12 - Consolidated Nuclear Security Y-12 (YFO),Deployed
+DOE,E24-067,Elastic Stack Technology (ELK),Y-12 - Consolidated Nuclear Security Y-12 (NPO),continues,E25-338,DOE-57,Elastic Stack Technology (ELK),Y-12 - Consolidated Nuclear Security Y-12 (YFO),Deployed
+DOE,E24-068,Raytheon Multimedia Monitoring System (M3S),Y-12 - Consolidated Nuclear Security Y-12 (NPO),continues,E25-339,DOE-58,Raytheon Multimedia Monitoring System (M3S),Y-12 - Consolidated Nuclear Security Y-12 (YFO),Deployed
+DOE,E24-069,Cognitive Prescreen Tool (CPT),Y-12 - Consolidated Nuclear Security Y-12 (NPO),continues,E25-340,DOE-59,Cognitive Prescreen Tool (CPT),Y-12 - Consolidated Nuclear Security Y-12 (YFO),Deployed
+DOE,E24-070,Machine Learning for Linac Improved Performance,FNAL - Fermi National Accelerator (SC43 OIM),continues,E25-083,DOE-60,Machine Learning for Linac Improved Performance,FNAL - Fermi National Accelerator (SC43 OIM),Pilot
+DOE,E24-071,Next-Generation Beam Cooling and Control with Optical Stochastic Cooling,FNAL - Fermi National Accelerator (SC43 OIM),continues,E25-085,DOE-62,Next-Generation Beam Cooling and Control with Optical Stochastic Cooling,FNAL - Fermi National Accelerator (SC43 OIM),Pre-deployment
+DOE,E24-072,high level synthesis for machine learning (previously hls4ml),FNAL - Fermi National Accelerator (SC43 OIM),continues,E25-087,DOE-64,high level synthesis for machine learning (previously hls4ml),FNAL - Fermi National Accelerator (SC43 OIM),Deployed
+DOE,E24-073,Streamining intelligent detectors for sPHENIX/EIC,FNAL - Fermi National Accelerator (SC43 OIM),continues,E25-088,DOE-65,Streamining intelligent detectors for sPHENIX/EIC,FNAL - Fermi National Accelerator (SC43 OIM),Pre-deployment
+DOE,E24-074,In-pixel AI for future tracking detectors,FNAL - Fermi National Accelerator (SC43 OIM),continues,E25-089,DOE-66,In-pixel AI for future tracking detectors,FNAL - Fermi National Accelerator (SC43 OIM),Pilot
+DOE,E24-075,SONIC: AI acceleration as a service,FNAL - Fermi National Accelerator (SC43 OIM),continues,E25-090,DOE-67,SONIC: AI acceleration as a service,FNAL - Fermi National Accelerator (SC43 OIM),Pilot
+DOE,E24-076,READS: Real-time Edge AI for Distributed Systems,FNAL - Fermi National Accelerator (SC43 OIM),continues,E25-093,DOE-70,READS: Real-time Edge AI for Distributed Systems,FNAL - Fermi National Accelerator (SC43 OIM),Deployed
+DOE,E24-077,Extreme data reduction for the edge,FNAL - Fermi National Accelerator (SC43 OIM),continues,E25-096,DOE-72,Extreme data reduction for the edge,FNAL - Fermi National Accelerator (SC43 OIM),Pre-deployment
+DOE,E24-078,Machine Learning for Accelerator Operations Using Big Data Analytics / L-CAPE,FNAL - Fermi National Accelerator (SC43 OIM),continues,E25-097,DOE-73,Machine Learning for Accelerator Operations Using Big Data Analytics / L-CAPE,FNAL - Fermi National Accelerator (SC43 OIM),Pilot
+DOE,E24-079,Soil Moisture Modeling,LM HQ - Office of Legacy Management (LM),continues,E25-134,DOE-545,Soil Moisture Modeling,LM HQ - Office of Legacy Management (LM),Pilot
+USDA,U24-001,Repair Spend,ARS: Agricultural Research Service,continues,U25-140,USDA-001,Repair Spend,"Research, Education and Economics",Deployed
+USDA,U24-002,ARS Project Mapping,ARS: Agricultural Research Service,retired,U25-141,USDA-002,ARS Project Mapping,"Research, Education and Economics",Retired
+USDA,U24-003,NAL Automated Indexing,ARS: Agricultural Research Service,continues,U25-142,USDA-003,NAL Automated Indexing,"Research, Education and Economics",Deployed
+USDA,U24-004,Predictive Modeling of Invasive Pest Species,APHIS: Animal and Plant Health Inspection Service,continues,U25-037,USDA-004,Predictive Modeling of Invasive Pest Species,Marketing and Regulatory Programs,Pre-deployment
+USDA,U24-005,Detection of Pre-symptomatic HLB Infected Citrus,APHIS: Animal and Plant Health Inspection Service,retired,,,,,
+USDA,U24-006,High Throughput Phenotyping in Citrus Orchards,APHIS: Animal and Plant Health Inspection Service,retired,,,,,
+USDA,U24-007,Detection of Aquatic Weeds,APHIS: Animal and Plant Health Inspection Service,retired,,,,,
+USDA,U24-008,Automated Detection & Mapping of Host Plants from Ground Level Imagery,APHIS: Animal and Plant Health Inspection Service,retired,,,,,
+USDA,U24-009,Democratizing Data,NASS: National Agricultural Statistics Service,continues,U25-143,USDA-009,Democratizing Data,"Research, Education and Economics",Deployed
+USDA,U24-010,Land Change Analysis Tool (LCAT),FPAC-BC: FPAC Business Center,renamed,U25-002,USDA-011,LCAT - Land Change Analysis Technique,Farm Production and Conservation,Pilot
+USDA,U24-012,Retailer Receipt Analysis,FNS: Food and Nutrition Service,retired,U25-035,USDA-013,Retailer Receipt Analysis,"Food, Nutrition, and Consumer Services",Retired
+USDA,U24-013,Ecosystem Management Decision Support System (EMDS),FS: Forest Service,continues,U25-053,USDA-014,Ecosystem Management Decision Support System (EMDS),Natural Resources and Environment,Deployed
+USDA,U24-014,Cross-Laminated Timber (CLT) Knowledge Database,FS: Forest Service,retired,U25-054,USDA-016,Cross-Laminated Timber (CLT) Knowledge Database,Natural Resources and Environment,Retired
+USDA,U24-015,Raster Tools,FS: Forest Service,continues,U25-055,USDA-017,Raster Tools,Natural Resources and Environment,Pilot
+USDA,U24-016,TreeMap and FuelMap (all versions),FS: Forest Service; Forest Service Research & Development,continues,U25-056,USDA-018,TreeMap and FuelMap (all versions),Natural Resources and Environment,Deployed
+USDA,U24-017,Landscape Change Monitoring System (LCMS),FS: Forest Service,continues,U25-057,USDA-019,Landscape Change Monitoring System (LCMS),Natural Resources and Environment,Deployed
+USDA,U24-018,Forest Health Detection Monitoring,FS: Forest Service,continues,U25-058,USDA-021,Forest Health Detection Monitoring,Natural Resources and Environment,Pilot
+USDA,U24-019,Cropland Data Layer,NASS: National Agricultural Statistics Service,continues,U25-144,USDA-022,Cropland Data Layer,"Research, Education and Economics",Deployed
+USDA,U24-020,List Frame Deadwood Identification,NASS: National Agricultural Statistics Service,continues,U25-145,USDA-023,List Frame Deadwood Identification,"Research, Education and Economics",Deployed
+USDA,U24-021,Climate Change Classification NLP,NIFA: National Institute of Food and Agriculture,retired,U25-146,USDA-024,Climate Change Classification NLP,"Research, Education and Economics",Retired
+USDA,U24-022,Video Surveillance System,"OSSP: Office of Safety, Security, and Protection",continues,U25-130,USDA-025,Video Surveillance System,"Office of Safety, Security, and Protection",Deployed
+USDA,U24-023,Aquisition Approval Request Compliance Tool,OCIO: Office of the Chief Information Officer,continues,U25-131,USDA-026,Aquisition Approval Request Compliance Tool,Office of the Chief Information Officer,Pre-deployment
+USDA,U24-024,Operational Water Supply Forecasting for Western US Rivers,NRCS: Natural Resources Conservation Service,continues,U25-003,USDA-027,Operational Water Supply Forecasting for Western US Rivers,Farm Production and Conservation,Deployed
+USDA,U24-025,Standardization of Cut Flower Business Names for Message Set Data,APHIS: Animal and Plant Health Inspection Service,retired,U25-038,USDA-028,Standardization of Cut Flower Business Names for Message Set Data,Marketing and Regulatory Programs,Retired
+USDA,U24-026,Intelligent Ticket Routing,OCIO: Office of the Chief Information Officer,retired,U25-132,USDA-029,Intelligent Ticket Routing,Office of the Chief Information Officer,Retired
+USDA,U24-027,Predictive Maintenance Impacts,OCIO: Office of the Chief Information Officer,retired,U25-133,USDA-030,Predictive Maintenance Impacts,Office of the Chief Information Officer,Retired
+USDA,U24-028,Artificial Intelligence SPAM Mitigation Project,OASCR: Office of the Assistant Secretary for Civil Rights,retired,,,,,
+USDA,U24-029,Approximate String Matching (aka fuzzy matching) to Standardize Data,APHIS: Animal and Plant Health Inspection Service,continues,U25-039,USDA-032,Approximate String Matching (aka fuzzy matching) to Standardize Data,Marketing and Regulatory Programs,Deployed
+USDA,U24-030,Automated PDF Document Processing and Information Extraction,APHIS: Animal and Plant Health Inspection Service,continues,U25-040,USDA-033,Automated PDF Document Processing and Information Extraction,Marketing and Regulatory Programs,Deployed
+USDA,U24-031,Census Propensity Scores via ML,NASS: National Agricultural Statistics Service,renamed,U25-147,USDA-035,Census of Agriculture Propensity Scores via Machne Learning,"Research, Education and Economics",Deployed
+USDA,U24-032,Ecological Site Descriptions (Machine Learning),NRCS: Natural Resources Conservation Service,retired,,,,,
+USDA,U24-033,Conservation Effects Assessment Project,NRCS: Natural Resources Conservation Service,continues,U25-004,USDA-037,Conservation Effects Assessment Project,Farm Production and Conservation,Pre-deployment
+USDA,U24-034,Digital Imagery (no-change) for NRI Program,NRCS: Natural Resources Conservation Service,continues,U25-005,USDA-038,Digital Imagery (no-change) for NRI Program,Farm Production and Conservation,Pre-deployment
+USDA,U24-035,Nutrition Education & Local Access Dashboard,FNS: Food and Nutrition Service,continues,U25-036,USDA-039,Nutrition Education & Local Access Dashboard,"Food, Nutrition, and Consumer Services",Deployed
+USDA,U24-036,Survey Text Remarks Value Scoring,NASS: National Agricultural Statistics Service,retired,U25-148,USDA-040,Survey Text Remarks Value Scoring,"Research, Education and Economics",Retired
+USDA,U24-037,Survey Outlier Detection Model,NASS: National Agricultural Statistics Service,continues,U25-149,USDA-041,Survey Outlier Detection Model,"Research, Education and Economics",Deployed
+USDA,U24-038,Multilingual Translation of Recalls and Public Health Alerts,FSIS: Food Safety and Inspection Service,retired,U25-022,USDA-042,Multilingual Translation of Recalls and Public Health Alerts,Food Safety,Retired
+USDA,U24-039,Genomic Analyses of Pathogen Subtypes,FSIS: Food Safety and Inspection Service,continues,U25-023,USDA-043,Genomic Analyses of Pathogen Subtypes,Food Safety,Pilot
+USDA,U24-040,Foodborne Illness Source Attribution,FSIS: Food Safety and Inspection Service,continues,U25-024,USDA-044,Foodborne Illness Source Attribution,Food Safety,Pilot
+USDA,U24-041,Public Comments Analysis,APHIS: Animal and Plant Health Inspection Service; AMS: Agricultural Marketing Service,continues,U25-136,USDA-173,Public Comments Analysis,Office of the Chief Information Officer,Pre-deployment
+USDA,U24-042,Rangeland Analysis Platform,ARS: Agricultural Research Service,continues,U25-162,USDA-046,Rangeland Analysis Platform,"Research, Education and Economics; Farm Production and Conservation",Deployed
+USDA,U24-043,Predictive Cropland Data Layer,NASS: National Agricultural Statistics Service,continues,U25-150,USDA-047,Predictive Cropland Data Layer,"Research, Education and Economics",Deployed
+USDA,U24-044,Dam Inspection Report Document Processing,NRCS: Natural Resources Conservation Service,continues,U25-006,USDA-048,Dam Inspection Report Document Processing,Farm Production and Conservation,Deployed
+USDA,U24-045,Portfolio Approval and Management (PAM) Bot,ERS: Economic Research Service,continues,U25-151,USDA-049,Portfolio Approval and Management (PAM) Bot,"Research, Education and Economics",Pre-deployment
+USDA,U24-046,GIS Invasive Tree Extraction for Field Level Users,NRCS: Natural Resources Conservation Service,continues,U25-007,USDA-050,GIS Invasive Tree Extraction for Field Level Users,Farm Production and Conservation,Deployed
+USDA,U24-047,DISTRIB-II: Habitat Suitability of Eastern United States Tree,FS: Forest Service,continues,U25-059,USDA-051,DISTRIB-II: Habitat Suitability of Eastern United States Tree,Natural Resources and Environment,Deployed
+USDA,U24-048,FSA FLP Chatbot,FSA: Farm Service Agency,continues,U25-008,USDA-052,FSA FLP Chatbot,Farm Production and Conservation,Pilot
+USDA,U24-049,ROE Document Recognition - RoeDR,RMA: Risk Management Agency,continues,U25-009,USDA-053,ROE Document Recognition - RoeDR,Farm Production and Conservation,Deployed
+USDA,U24-050,IRIS,APHIS: Animal and Plant Health Inspection Service,retired,U25-041,USDA-054,IRIS,Marketing and Regulatory Programs,Retired
+USDA,U24-051,Ticket Resolution Categorization (Incident/Change),OCIO: Office of the Chief Information Officer,retired,U25-134,USDA-055,Ticket Resolution Categorization (Incident/Change),Office of the Chief Information Officer,Retired
+USDA,U24-052,Ticket Templatization,OCIO: Office of the Chief Information Officer,retired,U25-135,USDA-056,Ticket Templatization,Office of the Chief Information Officer,Retired
+USDA,U24-053,File Rename Automation,FSA: Farm Service Agency,renamed,U25-010,USDA-057,File Rename,Farm Production and Conservation,Pilot
+USDA,U24-054,Rapid Drafting of ARS Research Summaries,ARS: Agricultural Research Service,continues,U25-152,USDA-058,Rapid Drafting of ARS Research Summaries,"Research, Education and Economics",Pre-deployment
+USDA,U24-055,DS Hub Geo-metadata generation,NRCS: Natural Resources Conservation Service,continues,U25-011,USDA-059,DS Hub Geo-metadata generation,Farm Production and Conservation,Pre-deployment
+USDA,U24-056,Dynamic Soils Hub ,NRCS: Natural Resources Conservation Service,continues,U25-012,USDA-060,Dynamic Soils Hub,Farm Production and Conservation,Pre-deployment
+USDA,U24-057,Cover Crop Mapping,RMA: Risk Management Agency,continues,U25-013,USDA-061,Cover Crop Mapping,Farm Production and Conservation,Pre-deployment
+USDA,U24-058,Planting Date Detection,RMA: Risk Management Agency,continues,U25-014,USDA-062,Planting Date Detection,Farm Production and Conservation,Pre-deployment
+USDA,U24-059,Acreage and Crop Type Validation,RMA: Risk Management Agency,continues,U25-015,USDA-063,Acreage and Crop Type Validation,Farm Production and Conservation,Pre-deployment
+USDA,U24-060,U.S. Poultry Operations and Populations Dataset,APHIS: Animal and Plant Health Inspection Service,renamed,U25-042,USDA-064,US Poultry and Operations Dataset,Marketing and Regulatory Programs,Deployed
+USDA,U24-061,Equine Operations and Populations Dataset for the U.S.,APHIS: Animal and Plant Health Inspection Service,continues,U25-043,USDA-065,Equine Operations and Populations Dataset for the U.S.,Marketing and Regulatory Programs,Pre-deployment
+USDA,U24-062,NASS - Naggle 2.0 Automated Editing Tool,NASS: National Agricultural Statistics Service,renamed,U25-153,USDA-066,NASS Automated Editing Tool,"Research, Education and Economics",Pre-deployment
+USDA,U24-063,County-level remotely-sensed corn and soybean yield estimation,NASS: National Agricultural Statistics Service,continues,U25-154,USDA-067,County-Level Remotely-Sensed Corn and Soybean Yield Estimation,"Research, Education and Economics",Deployed
+USDA,U24-064,NASSportal Intranet Bot,NASS: National Agricultural Statistics Service,renamed,U25-155,USDA-068,NASSportal Intranet Agent,"Research, Education and Economics",Pre-deployment
+USDA,U24-065,XyloTron/XyloPhone Wood Identification System,FS: Forest Service,continues,U25-060,USDA-069,XyloTron/XyloPhone Wood Identification System,Natural Resources and Environment,Pilot
+USDA,U24-066,Incident Invoice Document Understanding,FS: Forest Service,continues,U25-061,USDA-070,Incident Invoice Document Understanding,Natural Resources and Environment,Pre-deployment
+USDA,U24-067,Forest disease detection and screening,FS: Forest Service,continues,U25-062,USDA-071,Forest disease detection and screening,Natural Resources and Environment,Pre-deployment
+USDA,U24-068,Use of LLMs for data extraction,FS: Forest Service,continues,U25-063,USDA-072,Use of LLMs for data extraction,Natural Resources and Environment,Pre-deployment
+USDA,U24-069,IPWG Application Survey Analysis,FS: Forest Service,retired,U25-064,USDA-073,IPWG Application Survey Analysis,Natural Resources and Environment,Retired
+USDA,U24-070,Fire Resilent Landscapes,FS: Forest Service,continues,U25-065,USDA-074,Fire Resilient Landscapes,Natural Resources and Environment,Pilot
+USDA,U24-071,PC Rasterize,FS: Forest Service,retired,U25-066,USDA-075,PC Rasterize,Natural Resources and Environment,Retired
+USDA,U24-072,Spread and Balance Sample Design,FS: Forest Service,continues,U25-067,USDA-076,Spread and Balance Sample Design,Natural Resources and Environment,Pilot
+USDA,U24-073,"Regression, Classification, Clustering with Hilbert Curves",FS: Forest Service,continues,U25-068,USDA-077,"Regression, Classification, Clustering with Hilbert Curves",Natural Resources and Environment,Pilot
+USDA,U24-074,"The Big Data, Mapping, and Analytics Platform (BIGMAP) Project",FS: Forest Service,continues,U25-069,USDA-079,"The Big Data, Mapping, and Analytics Platform (BIGMAP) Project",Natural Resources and Environment,Deployed
+USDA,U24-075,BirdNET to detect bird vocalizations for research and species monitoring,FS: Forest Service,continues,U25-070,USDA-080,BirdNET to detect bird vocalizations for research and species monitoring,Natural Resources and Environment,Deployed
+USDA,U24-077,Predictive flood modeling,FS: Forest Service; USDOT: US Department of Transportation,continues,U25-071,USDA-082,Predictive flood modeling,Natural Resources and Environment,Deployed
+USDA,U24-078,FuelCast,FS: Forest Service,retired,U25-072,USDA-083,FuelCast,Natural Resources and Environment,Retired
+USDA,U24-079,R1 Forest Vegetation Modeling,FS: Forest Service,retired,U25-073,USDA-084,R1 Forest Vegetation Modeling,Natural Resources and Environment,Retired
+USDA,U24-080,ESRI Support Chat Bot,FS: Forest Service,continues,U25-074,USDA-085,ESRI Support Chat Bot,Natural Resources and Environment,Pre-deployment
+USDA,U24-081,Wildlife deterrent system,FS: Forest Service; Forest Service Research & Development,continues,U25-075,USDA-086,Wildlife Deterrent System,Natural Resources and Environment,Pilot
+USDA,U24-082,The Lost Meadows Model,FS: Forest Service,retired,U25-076,USDA-087,The Lost Meadows Model,Natural Resources and Environment,Retired
+USDA,U24-083,Markov random fields,FS: Forest Service,renamed,U25-077,USDA-088,Markov random fields for mixed forests,Natural Resources and Environment,Pre-deployment
+USDA,U24-084,AI for regional forest mapping and monitoring,FS: Forest Service,continues,U25-078,USDA-089,AI for regional forest mapping and monitoring,Natural Resources and Environment,Deployed
+USDA,U24-085,IOL Focus Group and Survey Sensemaking,FS: Forest Service,continues,U25-079,USDA-090,IOL Focus Group and Survey Sensemaking,Natural Resources and Environment,Pre-deployment
+USDA,U24-086,Esri ArcGIS Pro Deep Learning Modules,FS: Forest Service,continues,U25-080,USDA-091,Esri ArcGIS Pro Deep Learning Modules,Natural Resources and Environment,Deployed
+USDA,U24-087,EMC Comment Parsing and Analysis,FS: Forest Service,renamed,U25-138,USDA-175,AI for Environmental Permitting Review,Office of the Chief Information Officer,Pilot
+USDA,U24-088,QUIC-Fire processing and analysis,FS: Forest Service,retired,U25-081,USDA-093,QUIC-Fire processing and analysis,Natural Resources and Environment,Retired
+USDA,U24-089,Analysis of prescribed fire turbulence data,FS: Forest Service,retired,U25-082,USDA-094,Analysis of prescribed fire turbulence data,Natural Resources and Environment,Retired
+DHS,S24-001,Non-Intrusive Inspection (NII) 3D Imaging Tool,CBP,continues,S25-030,DHS-163,Non-Intrusive Inspection (NII) 3D Imaging Tool,CBP,Pilot
+DHS,S24-002,Babel,CBP,continues,S25-031,DHS-185,Babel,CBP,Deployed
+DHS,S24-003,Fivecast ONYX,CBP,renamed,S25-042,DHS-2538,Open Source and Social Media Analysis,CBP,Deployed
+DHS,S24-004,Public Information Compilation for Travel  Threat Analysis (Dataminr),CBP,continues,S25-052,DHS-183,Public Information Compilation for Travel Threat Analysis (Dataminr),CBP,Deployed
+DHS,S24-006,Advanced Analytics for X-ray Images (AAXI),CBP,continues,S25-002,DHS-313,Advanced Analytics for X-ray Images (AAXI),CBP,Pre-deployment
+DHS,S24-007,Automated Data Annotation,CBP,retired,S25-076,DHS-165,Automated Data Annotation,CBP,Retired
+DHS,S24-008,AI Enabled Autonomous Underwater Vehicle,CBP,continues,S25-004,DHS-194,AI Enabled Autonomous Underwater Vehicle,CBP,Pre-deployment
+DHS,S24-009,Relocatable Multi-Sensor System,CBP,continues,S25-005,DHS-234,Relocatable Multi-Sensor System,CBP,Pre-deployment
+DHS,S24-010,AI/LLM to generate testable synthetic data,CBP,renamed,S25-011,DHS-2362,AI to generate testable synthetic data,CBP,Pre-deployment
+DHS,S24-011,Anomaly Detection COV Structure,CBP,continues,S25-006,DHS-2363,Anomaly Detection COV Structure,CBP,Pre-deployment
+DHS,S24-012,Anomaly Detection Homogenous Cargo,CBP,retired,S25-077,DHS-2364,Anomaly Detection Homogenous Cargo,CBP,Retired
+DHS,S24-013,Anomaly Detection POV Structure,CBP,continues,S25-007,DHS-2365,Anomaly Detection POV Structure,CBP,Pre-deployment
+DHS,S24-014,CBP Careers Bot - Leo,CBP,continues,S25-066,DHS-2366,CBP Careers Bot - Leo,CBP,Deployed
+DHS,S24-015,Computer Vision for Aerial Detection of Land and Open Water Items of Interest,CBP,retired,S25-078,DHS-2367,Computer Vision for Aerial Detection of Land and Open Water Items of Interest,CBP,Retired
+DHS,S24-016,AI for Software Delivery,CBP,retired,S25-079,DHS-2369,AI for Software Delivery,CBP,Retired
+DHS,S24-017,Optical Counter - UAS Detection,CBP,retired,S25-080,DHS-2371,Optical Counter - UAS Detection,CBP,Retired
+DHS,S24-018,Thermal Power Generation with Geoseismic IoI Detection and Classification,CBP,continues,S25-012,DHS-2375,Thermal Power Generation with Geoseismic IoI Detection and Classification,CBP,Pre-deployment
+DHS,S24-019,Underwater ROV,CBP,retired,S25-081,DHS-2377,Underwater ROV,CBP,Retired
+DHS,S24-020,Wellness and Physical Fitness Application ,CBP,retired,S25-082,DHS-2378,Wellness and Physical Fitness Application,CBP,Retired
+DHS,S24-021,API Security Vulnerability Technology,CBP,continues,S25-013,DHS-2444,API Security Vulnerability Technology,CBP,Pre-deployment
+DHS,S24-022,Cyber Threat Detection,CBP,continues,S25-014,DHS-2446,Cyber Threat Detection,CBP,Pre-deployment
+DHS,S24-023,Multi-media Insight Tool,CBP,continues,S25-016,DHS-2449,Multi-media Insight Tool,CBP,Pre-deployment
+DHS,S24-024,Position Description Generation and Evaluation,CBP,continues,S25-068,DHS-2451,Position Description Generation and Evaluation,CBP,Deployed
+DHS,S24-025,Source Code Development Tool,CBP,continues,S25-017,DHS-2452,Source Code Development Tool,CBP,Pre-deployment
+DHS,S24-026,AI Curated Synthetic Data,CBP,retired,,,,,
+DHS,S24-027,Integrated Defense and Security Solutions (IDSS),CBP,continues,S25-027,DHS-311,Integrated Defense and Security Solutions (IDSS),CBP,Pre-deployment
+DHS,S24-028,Advance RPM Maintenance Operating Reporter (ARMOR),CBP,continues,S25-003,DHS-314,Advance RPM Maintenance Operating Reporter (ARMOR),CBP,Pre-deployment
+DHS,S24-029,RAPTOR (Rapid Tactical Operations Reconnaissance),CBP,continues,S25-010,DHS-317,RAPTOR (Rapid Tactical Operations Reconnaissance),CBP,Pre-deployment
+DHS,S24-030,Vessel Detection,CBP,continues,S25-060,DHS-38,Vessel Detection,CBP,Deployed
+DHS,S24-031,AI for Autonomous Situational Awareness,CBP,retired,S25-083,DHS-P2,AI for Autonomous Situational Awareness,CBP,Retired
+DHS,S24-032,RVSS Legacy Overhauled System Project,CBP,retired,,,,,
+DHS,S24-033,Agent Portable Surveillance,CBP,retired,,,,,
+DHS,S24-034,Open-Source News Aggregation,CBP,retired,,,,,
+DHS,S24-035,Autonomous Aerostat,CBP,retired,,,,,
+DHS,S24-036,Geospatial Imagery Utilizing Annotation,CBP,retired,,,,,
+DHS,S24-037,Use of technology to identify proof of life,CBP,retired,,,,,
+DHS,S24-038,Integrated Digital Environment,CBP,retired,,,,,
+DHS,S24-039,Data and Entity Resolution,CBP,retired,,,,,
+DHS,S24-040,Port of Entry Risk Assessments,CBP,retired,,,,,
+DHS,S24-041,Traveler Verification Service (TVS),CBP,retired,,,,,
+DHS,S24-042,I4 Viewer Matroid Image Analysis,CBP,retired,,,,,
+DHS,S24-043,Autonomous Maritime Awareness,CBP,retired,,,,,
+DHS,S24-044,Advanced Trade Analytics Platform (ATAP),CBP,continues,S25-051,DHS-101,The Advanced Trade Analytics Platform (ATAP),CBP,Deployed
+DHS,S24-045,CBP Employee Experience,CBP,continues,S25-067,DHS-2373,CBP Employee Experience,CBP,Deployed
+DHS,S24-046,Passive Body Scanner,CBP,continues,S25-032,DHS-2380,Passive Body Scanner,CBP,Deployed
+DHS,S24-047,Unmanned Aircraft Collision Avoidance (Skydio),CBP,renamed,S25-054,DHS-2383,Unmanned Aircraft Collision Avoidance,CBP,Deployed
+DHS,S24-048,CBP Translate,CBP,continues,S25-033,DHS-2388,CBP Translate,CBP,Deployed
+DHS,S24-049,Entity Resolution,CBP,continues,S25-055,DHS-24,Entity Resolution,CBP,Deployed
+DHS,S24-050,Supervised Traveler Identity Verification Services (Officer Initiated),CBP,continues,S25-037,DHS-2412,Supervised Traveler Identity Verification Services (Officer Initiated),CBP,Deployed
+DHS,S24-051,Semi-Supervised Traveler Identity Verification Services (Traveler Initiated),CBP,continues,S25-038,DHS-2413,Semi-Supervised Traveler Identity Verification Services (Traveler Initiated),CBP,Deployed
+DHS,S24-052,3rd Party Traveler Identity Verification Services,CBP,continues,S25-039,DHS-2414,3rd Party Traveler Identity Verification Services,CBP,Deployed
+DHS,S24-053,Mobile Traveler Identity Verification,CBP,renamed,S25-040,DHS-2415,Traveler Self-Service Mobile Identity Verification,CBP,Deployed
+DHS,S24-054,Traveler Identity Verification Services (Vetting),CBP,continues,S25-041,DHS-2416,Traveler Identity Verification Services (Vetting),CBP,Deployed
+DHS,S24-055,Customs Broker License Exam - Proctor Support,CBP,continues,S25-057,DHS-310,Customs Broker License Exam - Proctor Support,CBP,Deployed
+DHS,S24-056,ERNIE,CBP,continues,S25-048,DHS-315,ERNIE,CBP,Deployed
+DHS,S24-057,Autonomous Surveillance Tower (AST),CBP,continues,S25-058,DHS-35,Autonomous Surveillance Tower,CBP,Deployed
+DHS,S24-058,Automated Item of Interest Detection,CBP,continues,S25-059,DHS-37,Automated Item of Interest Detection,CBP,Deployed
+DHS,S24-059,CBP One,CBP,renamed,S25-045,DHS-2619,CBP Link,CBP,Deployed
+DHS,S24-060,Unified Processing/Mobile Intake,CBP,continues,S25-049,DHS-398,Unified Processing/Mobile Intake,CBP,Deployed
+DHS,S24-061,Cyber Threat Analysis (Recorded Future),CBP,continues,S25-072,DHS-399,Cyber Threat Analysis (Recorded Future),CBP,Deployed
+DHS,S24-062,Vault Access Log (SPVAA),CBP,continues,S25-061,DHS-401,Vault Access Log (SPVAA),CBP,Deployed
+DHS,S24-063,HTS Classifier,CBP,renamed,S25-075,DHS-94,Cargo Classification Tool,CBP,Deployed
+DHS,S24-064,CISAChat,CISA,continues,S25-087,DHS-2306,CISAChat,CISA,Deployed
+DHS,S24-065,Critical Infrastructure Network Anomaly Detection,CISA,continues,S25-086,DHS-106,Critical Infrastructure Network Anomaly Detection,CISA,Deployed
+DHS,S24-066,Malware Reverse Engineering,CISA,continues,S25-084,DHS-107,Malware Reverse Engineering,CISA,Pre-deployment
+DHS,S24-067,Draft Tailored Summaries of Media Materials for Different Publication Channels,CISA,continues,S25-085,DHS-2335,Draft Tailored Summaries of Media Materials for Different Publication Channels,CISA,Pre-deployment
+DHS,S24-068,Security Information and Event Management (SIEM) Alerting Models,CISA,retired,,,,,
+DHS,S24-069,Advanced Analytic Enabled Forensic Investigation,CISA,retired,,,,,
+DHS,S24-070,Advanced Network Anomaly Alerting,CISA,retired,,,,,
+DHS,S24-071,Cyber Threat Intelligence Feed Correlation,CISA,retired,,,,,
+DHS,S24-072,Cyber Incident Reporting,CISA,retired,,,,,
+DHS,S24-073,Cyber Vulnerability Reporting,CISA,retired,,,,,
+DHS,S24-074,AI Security and Robustness,CISA,retired,,,,,
+DHS,S24-075,Operational Activities Explorer,CISA,retired,,,,,
+DHS,S24-076,Security Operation Center (SOC) Network Anomaly Detection,CISA,retired,S25-089,DHS-2403,Security Operation Center (SOC) Network Anomaly Detection,CISA,Retired
+DHS,S24-077,Automated Detection of Personally Identifiable Information (PII) in Cybersecurity Data,CISA,continues,S25-088,DHS-4,Automated Detection of Personally Identifiable Information (PII) in Cybersecurity Data,CISA,Deployed
+DHS,S24-078,Confidence Scoring for Cybersecurity Threat Indicators,CISA,retired,S25-090,DHS-5,Confidence Scoring for Cybersecurity Threat Indicators,CISA,Retired
+DHS,S24-079,Report Analysis and Archive System (RAAS),CWMD,retired,S25-091,DHS-406,Report Analysis and Archive System (RAAS),CWMD,Retired
+DHS,S24-080,RelativityOne,DHS,cots,,,,,
+DHS,S24-081,Commercial Generative AI for Text Generation (AI Chatbot),DHS,cots,S25-093,DHS-368,Commercial Generative AI for Text Generation (AI Chatbot),DHS,Retired
+DHS,S24-082,Commercial Generative AI for Image Generation,DHS,cots,S25-094,DHS-369,Commercial Generative AI for Image Generation,DHS,Retired
+DHS,S24-083,Commercial Generative AI for Code Generation,DHS,cots,S25-095,DHS-373,Commercial Generative AI for Code Generation,DHS,Retired
+DHS,S24-084,OCFO Code Assist GPT,FEMA,continues,S25-108,DHS-2441,OCFO Code Assist GPT,FEMA,Deployed
+DHS,S24-085,Geospatial Damage Assessments,FEMA,retired,S25-117,DHS-346,Geospatial Damage Assessments,FEMA,Retired
+DHS,S24-086,Hazard Mitigation Assistance Chatbot,FEMA,continues,S25-104,DHS-2439,Hazard Mitigation Assistance Chatbot,FEMA,Pilot
+DHS,S24-087,Planning Assistant for Resilient Communities (PARC),FEMA,retired,S25-116,DHS-254,Planning Assistant for Resilient Communities (PARC),FEMA,Retired
+DHS,S24-088,Recovery and Resilience Resource (RRR) Portal,FEMA,retired,S25-112,DHS-2440,Recovery and Resilience Resource (RRR) Portal,FEMA,Retired
+DHS,S24-089,Digital Processing Procedure Manual (D-PPM),FEMA,retired,S25-113,DHS-2442,Digital Processing Procedure Manual (D-PPM),FEMA,Retired
+DHS,S24-090,FEMA OCFO GPT,FEMA,retired,,,,,
+DHS,S24-091,OCFO Response Augmentation Suite,FEMA,continues,S25-107,DHS-2296,OCFO Response Augmentation Suite,FEMA,Deployed
+DHS,S24-092,Incident Management Workforce Deployment Model (depmod),FEMA,retired,S25-114,DHS-248,Incident Management Workforce Deployment Model (depmod),FEMA,Retired
+DHS,S24-093,Individual Assistance (IA) & Public Assistance (PA) Projections,FEMA,retired,S25-115,DHS-251,Individual Assistance (IA) & Public Assistance (PA) Projections,FEMA,Retired
+DHS,S24-094,Voice Analytics for Investigative Data,ICE,retired,S25-165,DHS-123,Voice Analytics for Investigative Data,ICE,Retired
+DHS,S24-095,Semantic Search and Summarization for Investigative Reports,ICE,renamed,S25-119,DHS-204,Semantic Search and Summarization for Investigative Data,ICE,Pre-deployment
+DHS,S24-097,Machine Learning Translation Technology Initiative,ICE,renamed,S25-118,DHS-2749,Real-Time Language Translation Services,ICE,Pre-deployment
+DHS,S24-098,Policy Analyst Assistant,ICE,continues,S25-125,DHS-208,Policy Analyst Assistant,ICE,Pre-deployment
+DHS,S24-099,SEVP Response Center Chatbot - SID (SEVIS Interactive Dialog),ICE,continues,S25-126,DHS-2402,SEVP Response Center Chatbot - SID (SEVIS Interactive Dialog),ICE,Pre-deployment
+DHS,S24-100,Title III Semantic Search and Summarization for Translated Content,ICE,continues,S25-124,DHS-206,Title III Semantic Search and Summarization for Translated Content,ICE,Pre-deployment
+DHS,S24-101,Digital Records Manager (DRM) User Assistance Chatbot,ICE,continues,S25-127,DHS-2423,Digital Records Manager (DRM) User Assistance Chatbot,ICE,Pre-deployment
+DHS,S24-102,Burlington Finance Center Voice Bot,ICE,continues,S25-128,DHS-2436,Burlington Finance Center Voice Bot,ICE,Pre-deployment
+DHS,S24-103,RAVEn Compliance Automation Tool (CAT),ICE,retired,,,,,
+DHS,S24-104,Data Tagging and Classification,ICE,retired,,,,,
+DHS,S24-105,Facial Recognition Service,ICE,retired,,,,,
+DHS,S24-106,"Machine Translation
+(Previously Language Translator)",ICE,retired,,,,,
+DHS,S24-107,Investigative Prioritization Aggregator,ICE,continues,S25-146,DHS-125,Investigative Prioritization Aggregator,ICE,Deployed
+DHS,S24-108,Hurricane Score,ICE,continues,S25-138,DHS-2408,Hurricane Score,ICE,Deployed
+DHS,S24-109,ICE Mobile Check-in Application,ICE,retired,S25-164,DHS-2409,ICE Mobile Check-in Application,ICE,Retired
+DHS,S24-110,AI Assisted Compromise Email Detector (AACED),ICE,continues,S25-154,DHS-2424,AI Assisted Compromise Email Detector (AACED),ICE,Deployed
+DHS,S24-111,Intelligent Document Processing for Workflow Automation,ICE,renamed,S25-155,DHS-2425,Intelligent Document Processing,ICE,Deployed
+DHS,S24-112,"Cybersecurity Threat Management, Detection, and Response",ICE,continues,S25-156,DHS-2426,"Cybersecurity Threat Management, Detection, and Response",ICE,Deployed
+DHS,S24-113,Translation and Transcription for Investigative Data,ICE,continues,S25-147,DHS-2427,Translation and Transcription for Investigative Data,ICE,Deployed
+DHS,S24-114,Biometric Check-in for ATD-ISAP (SmartLINK),ICE,continues,S25-153,DHS-407,Biometric Check-in for ATD-ISAP (SmartLINK),ICE,Deployed
+DHS,S24-115,Email Analytics for Investigative Data,ICE,continues,S25-123,DHS-48,Email Analytics for Investigative Data,ICE,Pre-deployment
+DHS,S24-116,Mobile Device Analytics for Investigative Data,ICE,retired,S25-166,DHS-49,Mobile Device Analytics for Investigative Data,ICE,Retired
+DHS,S24-117,Identification Card and Travel Document Code Detection,ICE,retired,S25-167,DHS-53,Identification Card and Travel Document Code Detection,ICE,Retired
+DHS,S24-118,Normalization Services,ICE,continues,S25-161,DHS-P1,Normalization Services,ICE,Deployed
+DHS,S24-119,JES and Appropriations Insight,MGMT,continues,S25-169,DHS-2342,JES and Appropriations Insight,MGMT,Pre-deployment
+DHS,S24-120,CFO Companion,MGMT,renamed,S25-170,DHS-2343,CFO Navigator,MGMT,Pre-deployment
+DHS,S24-122,Spending Analysis and Budget Execution Risk (SABER) Model,MGMT,continues,S25-172,DHS-418,Spending Analysis and Budget Execution Risk (SABER) Model,MGMT,Pre-deployment
+DHS,S24-123,AdaptiveMFA,MGMT,continues,S25-177,DHS-419,AdaptiveMFA,MGMT,Deployed
+DHS,S24-124,ESEC Inquiry (STORM) Summarization,MGMT,continues,S25-176,DHS-2453,ESEC Inquiry (STORM) Summarization,MGMT,Deployed
+DHS,S24-125,One Health Threat Detection and Risk Assessment Platform (OH-TREADS) / Planner,OHS,continues,S25-181,DHS-2421,One Health Threat Detection and Risk Assessment Platform (OH-TREADS) / Planner,OHS,Pre-deployment
+DHS,S24-126,Sentiment Analysis and Topic Modeling (SenTop),MGMT,retired,,,,,
+DHS,S24-127,DHS-Chat,MGMT,continues,S25-175,DHS-2433,DHS-Chat,MGMT,Deployed
+DHS,S24-128,User and Entity Behavior Analytics (UEBA),MGMT,continues,S25-174,DHS-2434,User and Entity Behavior Analytics (UEBA),MGMT,Deployed
+DHS,S24-129,Text Analytics for Survey Responses (TASR),MGMT,continues,S25-178,DHS-45,Text Analytics for Survey Responses (TASR),MGMT,Deployed
+DHS,S24-130,MiX Phenotyping,OHS,continues,S25-179,DHS-2418,MiX Phenotyping,OHS,Pre-deployment
+DHS,S24-131,MiX Indicators,OHS,continues,S25-180,DHS-2419,MiX Indicators,OHS,Pre-deployment
+DHS,S24-132,MiX MedINT (Medical Intelligence Dashboard and Canvas),OHS,retired,S25-182,DHS-2420,MiX MedINT (Medical Intelligence Dashboard and Canvas),OHS,Retired
+DHS,S24-133,Low Probability of False Alarm (Low-Pfa) Algorithm for on-person screening.,TSA,continues,S25-199,DHS-135,Low Probability of False Alarm (Low-Pfa) Algorithm for on-person screening.,TSA,Deployed
+DHS,S24-134,Automated Target Recognition (ATR) Developments for Standard Screening,TSA,continues,S25-183,DHS-131,Automated Target Recognition (ATR) Developments for Standard Screening,TSA,Pre-deployment
+DHS,S24-135,Accessible Property Screening (APS) Checkpoint CT Prohibited Items (PI) Detection,TSA,continues,S25-184,DHS-132,Accessible Property Screening (APS) Checkpoint CT Prohibited Items (PI) Detection,TSA,Pre-deployment
+DHS,S24-136,Walk-Through Metal Detector (WTMD) Alternative Automated Target Recognition (ATR) Developments,TSA,continues,S25-185,DHS-133,Walk-Through Metal Detector (WTMD) Alternative Automated Target Recognition (ATR) Developments,TSA,Pre-deployment
+DHS,S24-137,Conversation Training and Feedback Simulator,TSA,retired,S25-208,DHS-2395,Conversation Training and Feedback Simulator,TSA,Retired
+DHS,S24-138,Answer Engine,TSA,continues,S25-190,DHS-2400,Answer Engine,TSA,Pre-deployment
+DHS,S24-139,Automated Field Data Collection,TSA,continues,S25-193,DHS-2430,Automated Field Data Collection,TSA,Pre-deployment
+DHS,S24-140,Plan of Day Staff Optimization,TSA,continues,S25-194,DHS-2431,Plan of Day Staff Optimization,TSA,Pre-deployment
+DHS,S24-141,TSA Contact Center Virtual Assistant,TSA,continues,S25-198,DHS-374,TSA Contact Center Virtual Assistant,TSA,Pre-deployment
+DHS,S24-142,Machine Learning Analysis Applied to Cyber Threat Hunt Data,TSA,continues,S25-188,DHS-417,Machine Learning Analysis Applied to Cyber Threat Hunt Data,TSA,Pre-deployment
+DHS,S24-143,Synthetic Data for Improved Automated Threat Recognition (ATR) in Checkpoint Screening,TSA,continues,S25-186,DHS-134,Synthetic data for improved Automated Threat Recognition (ATR) in checkpoint screening,TSA,Pre-deployment
+DHS,S24-144,OTA Automated Passenger Screening Gate System,TSA,continues,S25-189,DHS-2397,OTA Automated Passenger Screening Gate System,TSA,Pre-deployment
+DHS,S24-145,Axon Capture Application,TSA,renamed,S25-187,DHS-2399,Electronic Evidence/Video Recording Transcription and Summarization Tool,TSA,Pre-deployment
+DHS,S24-146,Contract Requirement Automation,TSA,continues,S25-191,DHS-2428,Contract Requirement Automation,TSA,Pre-deployment
+DHS,S24-147,TSA Case Handling Platform,TSA,continues,S25-192,DHS-2429,TSA Case Handling Platform,TSA,Pre-deployment
+DHS,S24-148,CDC Airport Hotspot Throughput (PageRank),TSA,retired,,,,,
+DHS,S24-149,Airport Throughput Predictive Model,TSA,continues,S25-202,DHS-2432,Airport Throughput Predictive Model,TSA,Deployed
+DHS,S24-150,Credential Authentication Technology with Camera System (CAT-2) and AutoCAT (CAT-2 in an e-gate form factor),TSA,continues,S25-200,DHS-327,Credential Authentication Technology with Camera System (CAT-2) and AutoCAT (CAT-2 in an e-gate form factor),TSA,Deployed
+DHS,S24-151,PreCheck Touchless Identity Solution (TIS),TSA,continues,S25-201,DHS-345,PreCheck Touchless Identity Solution,TSA,Deployed
+DHS,S24-152,Silicon Valley Innovation Program (SVIP) Language Translator,USCG,retired,,,,,
+DHS,S24-153,Adaptive Risk Model for Inspected Small Passenger Vessels,USCG,continues,S25-211,DHS-178,Adaptive Risk Model for Inspected Small Passenger Vessels,USCG,Deployed
+DHS,S24-154,Intelligent Document Processing (IDP) for I-539 Form Digitization,USCIS,continues,S25-229,DHS-2385,Intelligent Document Processing (IDP) for I-539 Form Digitization,USCIS,Deployed
+DHS,S24-155,Large Language Models for an Officer Training Tool,USCIS,renamed,S25-231,DHS-366,AI Interview Simulator for Officer Training,USCIS,Deployed
+DHS,S24-156,User Entity and Behavior Analytics (UEBA) for Security Operations (SecOps) Anomaly Identification,USCIS,continues,S25-226,DHS-372,User Entity and Behavior Analytics (UEBA) for Security Operations (SecOps) Anomaly Identification,USCIS,Deployed
+DHS,S24-157,I-765 - USCIS Face Capture Mobile App,USCIS,retired,S25-232,DHS-414,I-765 - USCIS Face Capture Mobile App,USCIS,Retired
+DHS,S24-158,Case Processing Improvements in FDNS-DS NexGen,USCIS,retired,S25-234,DHS-17,Case Processing Improvements in FDNS-DS NexGen,USCIS,Retired
+DHS,S24-159,USCIS Translation Service,USCIS,renamed,S25-212,DHS-2305,USCIS Document Translation Service,USCIS,Pre-deployment
+DHS,S24-160,Verification Match Model,USCIS,continues,S25-219,DHS-2384,Verification Match Model,USCIS,Deployed
+DHS,S24-161,Sentiment Analysis -FOD Field Offices Complaints and Reviews,USCIS,continues,S25-215,DHS-2386,Sentiment Analysis -FOD Field Offices Complaints and Reviews,USCIS,Pre-deployment
+DHS,S24-162,Asylum Text Analytics,USCIS,retired,,,,,
+DHS,S24-163,Biometrics Enrollment Tool (BET) Fingerprint Quality Score,USCIS,retired,,,,,
+DHS,S24-164,Timeseries Analysis and Forecasting,USCIS,retired,,,,,
+DHS,S24-165,Testing Performance of ML Model using H2O,USCIS,retired,,,,,
+DHS,S24-166,USCIS  Consular Consolidated Database (CCD) Facial Recognition (FR) On Demand Report (VISA Only),USCIS,continues,S25-092,DHS-365,Consular Consolidated Database (CCD) Facial Recognition (FR) On Demand Report (VISA Only),DHS,Deployed
+DHS,S24-167,Sentiment Analysis - Employee Satisfaction Surveys,USCIS,retired,,,,,
+DHS,S24-168,Sentiment Analysis - ELIS Case Notes,USCIS,retired,,,,,
+DHS,S24-169,Predicted to Natzuralize,USCIS,retired,,,,,
+DHS,S24-170,I-485 Family Matching,USCIS,retired,,,,,
+DHS,S24-171,Topic Modeling on Request For Evidence (RFE) Data Sets,USCIS,retired,,,,,
+DHS,S24-172,I-539 approval prediction,USCIS,retired,,,,,
+DHS,S24-173,Text Analytics Data Science Sentence Similarity Model,USCIS,continues,S25-217,DHS-130,Text Analytics Data Science Sentence Similarity Model,USCIS,Deployed
+DHS,S24-174,Biometrics Enrollment Tool (BET) Fingerprint Maximization,USCIS,renamed,S25-222,DHS-14,Biometrics Enrollment Tool (BET) Fingerprint Quality Check,USCIS,Deployed
+DHS,S24-175,ELIS Evidence Classifier Machine Learning (ML) Tagging Solution,USCIS,renamed,S25-228,DHS-16,ELIS Evidence Classifier Service,USCIS,Deployed
+DHS,S24-176,Automated Name and Date of Birth (DOB) Harvesting from Existing Records,USCIS,renamed,S25-223,DHS-180,Automated Name and Date of Birth (DOB) Harvesting Service,USCIS,Deployed
+DHS,S24-177,Automated Realtime Global Organization Specialist (ARGOS) for Company Registration Submissions to E-Verify,USCIS,continues,S25-218,DHS-181,Automated Realtime Global Organization Specialist (ARGOS) for Company Registration Submissions to E-Verify,USCIS,Deployed
+DHS,S24-178,ELIS Card Photo Validation via myUSCIS,USCIS,renamed,S25-224,DHS-189,ELIS Card Photo Validation Service,USCIS,Deployed
+DHS,S24-179,I-765 - USCIS Facial Recognition through IDENT (1:1 Face Recognition/Validation),USCIS,continues,S25-220,DHS-413,I-765 - USCIS Facial Recognition through IDENT (1:1 Face Recognition/Validation),USCIS,Deployed
+DHS,S24-180,Person-Centric Identity Services Deduplication Model,USCIS,continues,S25-221,DHS-55,Person-Centric Identity Services Deduplication Model,USCIS,Deployed
+DHS,S24-181,Person-Centric Identity Services A-Number Management Model,USCIS,renamed,S25-227,DHS-56,Person-Centric Identity Services Information Compilation Check,USCIS,Deployed
+DHS,S24-182,Identity Match Option (IMO) Tool for Record Compilation,USCIS,retired,S25-233,DHS-57,Identity Match Option (IMO) Tool for Record Compilation,USCIS,Retired
+DHS,S24-183,Criminal Investigations (OBIM),USSS,continues,S25-237,DHS-415,Criminal Investigations (OBIM),USSS,Deployed
