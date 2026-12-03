@@ -14,10 +14,13 @@ Steps, applied in this order to the 2025 count:
      because 2024 rules counted them individually.
   4. Consolidation: merged 2024 entries are split back out, so 2025 is
      counted at 2024 granularity (merged rows minus their 2025 targets).
-  5. Research scope: active 2025 entries with no 2024 link that meet the
+  5. Software list entries: active 2025 entries with no 2024 link whose
+     benefits field says AI was automatically integrated into the product
+     without an identified benefit are removed. They are not use cases.
+  6. Research scope: active 2025 entries with no 2024 link that meet the
      field rule (topic Science, not Deployed) are removed, because 2024
      rules excluded research.
-Step 5 also runs at the judgment bounds for NASA and DOE (spec 1.5).
+Step 6 also runs at the judgment bounds for NASA and DOE (spec 1.5).
 
 Writes results/restate/restate-eight.csv (per agency, private) and prints
 the eight-agency totals, which are the publishable figures.
@@ -34,6 +37,7 @@ RES = ROOT / "results"
 AGENCIES = {"DOJ": None, "HHS": "H", "VA": None, "DOI": "D", "NASA": "N", "DOE": "E", "USDA": "U", "DHS": "S"}
 LINK = {"continues", "renamed", "merged", "retired", "cots"}
 # Judgment shares of the reviewed pool labeled research (two raters, spec 1.5).
+SOFTWARE_LIST = "automatically integrated into the product without an identified benefit"
 JUDGMENT = {"NASA": (13 / 20, 15 / 20), "DOE": (5 / 20, 18 / 20)}
 
 
@@ -72,6 +76,10 @@ def main():
         consol = len(m) - m["matched_2025_key"].replace("", pd.NA).dropna().nunique()
         linked = set(rev[rev["label"].isin(LINK)]["matched_2025_key"]) - {""}
         pool = new[~new["ret"] & ~new["key"].isin(linked)]
+        sw_mask = pool["benefits"].fillna("").str.lower().str.contains(SOFTWARE_LIST)
+        sci_mask = ((pool["topic_area"].fillna("").str.strip().str.lower() == "science")
+                    & (pool["development_stage"].fillna("").str.strip().str.lower() != "deployed"))
+        software = int((sw_mask & ~sci_mask).sum())
         rule = int(((pool["topic_area"].fillna("").str.strip().str.lower() == "science")
                     & (pool["development_stage"].fillna("").str.strip().str.lower() != "deployed")).sum())
         lo = hi = rule
@@ -80,13 +88,13 @@ def main():
             lo, hi = min([rule] + j), max([rule] + j)
         unsure = int((rev["label"] == "unsure").sum()) + int((rev["label"] == "").sum())
         rows.append({"agency": ag, "n24": n24, "n25": n25, "ret24": ret24, "a24": a24, "a25": a25,
-                     "cots": cots, "consol": consol, "pool": len(pool), "scope_rule": rule,
+                     "cots": cots, "consol": consol, "software": software, "pool": len(pool), "scope_rule": rule,
                      "scope_lo": lo, "scope_hi": hi, "gone": int((rev["label"] == "gone").sum()),
                      "unlabeled_or_unsure": unsure})
 
     df = pd.DataFrame(rows)
     df["published_growth"] = pct(df["n25"], df["n24"]).round(1)
-    df["restated_growth_rule"] = pct(df["a25"] + df["cots"] + df["consol"] - df["scope_rule"], df["a24"]).round(1)
+    df["restated_growth_rule"] = pct(df["a25"] + df["cots"] + df["consol"] - df["software"] - df["scope_rule"], df["a24"]).round(1)
     (RES / "restate").mkdir(parents=True, exist_ok=True)
     df.to_csv(RES / "restate" / "restate-eight.csv", index=False)
 
@@ -100,14 +108,15 @@ def main():
     g = pct(t.a25, t.a24); steps.append(("2. retired removed, both years", t.a25, t.a24, g))
     c25 = t.a25 + t.cots; steps.append(("3. commercial products added back", c25, t.a24, pct(c25, t.a24)))
     k25 = c25 + t.consol; steps.append(("4. consolidation split back out", k25, t.a24, pct(k25, t.a24)))
-    s25 = k25 - t.scope_rule; steps.append(("5. research scope removed, field rule", s25, t.a24, pct(s25, t.a24)))
+    w25 = k25 - t.software; steps.append(("5. software list entries removed", w25, t.a24, pct(w25, t.a24)))
+    s25 = w25 - t.scope_rule; steps.append(("6. research scope removed, field rule", s25, t.a24, pct(s25, t.a24)))
     prev = None
     print(f"{'step':40} {'2025':>6} {'2024':>6} {'growth':>8} {'change':>8}")
     for name, n, b, gr in steps:
         ch = "" if prev is None else f"{gr - prev:+.1f}"
         print(f"{name:40} {int(n):6} {int(b):6} {gr:7.1f}% {ch:>8}")
         prev = gr
-    lo25, hi25 = k25 - t.scope_hi, k25 - t.scope_lo
+    lo25, hi25 = w25 - t.scope_hi, w25 - t.scope_lo
     print()
     print(f"restated growth, 2024 ruler: {pct(s25, t.a24):.1f}% under the field rule")
     print(f"range across the research scope judgment bounds: {pct(lo25, t.a24):.1f}% to {pct(hi25, t.a24):.1f}%")

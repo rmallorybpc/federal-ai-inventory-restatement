@@ -59,8 +59,8 @@ OMB = [
 # Date format: YYYY-MM-DD. Leave a value blank if unknown.
 AGENCY_SOURCES = {
     "FINAL_2024 DOJ AI Use Case Inventory_01-21-25.csv": {
-        "url": "",
-        "retrieved": "",
+        "url": "https://web.archive.org/web/20250118020821/https://www.justice.gov/media/1385506/dl?inline",
+        "retrieved": "2026-11-03",
     },
 }
 
