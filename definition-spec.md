@@ -1,6 +1,6 @@
 # Definition spec: Federal AI Inventory Restatement
 
-Version 1.7, 2026-11-25. Locked when committed to the repo.
+Version 1.8, 2026-12-04. Locked when committed to the repo.
 
 This spec fixes every definition and rule the build uses. It is committed to the repo before any classification starts. After it is locked, a change requires a dated entry in the amendment log, and any results produced under the earlier version are rerun.
 
@@ -118,7 +118,7 @@ Strict minimizes genuine new use cases. Loose maximizes them.
 - For the commercial component, the 2025 ruler is exact. The 2024 ruler is a floor, because commercial uses that began in 2025 have no use case records.
 - Research and development scope: 2024 excluded research use cases. 2025 includes research whose purpose is to develop an AI application for agency use. The scope component is measured by a field rule, not by judgment: an entry counts as research when its topic area is Science and its stage is not Deployed. Applied to entries with no 2023 or 2024 record. Restated in one direction only: removed from 2025 under the 2024 ruler.
 - Judgment labels (`research-app`, `research-basic`, `operational`) are reported beside the rule as a check, never as the estimate. Two raters agreed on 13 of 40 sample rows, kappa 0.09, so the judgment cannot carry the figure.
-- Entries whose benefits text says the AI was automatically integrated without an identified benefit are counted separately and grouped with the commercial product adjustments.
+- Entries whose benefits text says the AI was automatically integrated without an identified benefit are software list entries, not use cases. Under the 2024 ruler, active 2025 entries of this kind with no 2024 link are removed from the 2025 count as their own step.
 - The gap between rulers that comes from applying the same adjustments to two different bases is arithmetic. It is not reported as a finding.
 
 ## 10. Headline metrics
@@ -166,3 +166,4 @@ Strict minimizes genuine new use cases. Loose maximizes them.
 | 2026-11-23 | 1.5 | Scope component moved to a field rule (topic Science, not deployed). Judgment labels kept as a check. Embedded features with no identified benefit counted separately. |
 | 2026-11-23 | 1.6 | A 2025 name that cites a prior inventory number is a disclosed link, even when the OMB file lacks the number. Retirement is read from both years' stage fields. Duplicate 2024 entries under one name are labeled merged and counted separately from consolidation. |
 | 2026-11-25 | 1.7 | A 2024 entry for a commercial product used as sold is labeled cots when it has no 2025 individual entry, whether or not the 2025 commercial file has a matching row. The 2025 file has fixed categories, so a use outside them has no place to be reported. An agency-built tool on a commercial platform is not covered and follows the usual gone rule. A matching row is recorded in notes when one exists. |
+| 2026-12-04 | 1.8 | Software list entries are removed from the 2025 count as their own step, not grouped with the commercial product adjustments. Matches the eight-agency restatement in the brief. |
