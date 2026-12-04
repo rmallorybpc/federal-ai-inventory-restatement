@@ -1,18 +1,313 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Federal AI Inventory Restatement | The Mallory Group</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="tmg.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Federal AI Inventory Restatement | The Mallory Group</title>
+<meta name="description" content="Federal AI use cases at eight large agencies grew 97.4 percent from 2024 to 2025 as published, and 48.0 percent when both years are counted under the 2024 rules.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="tmg.css">
+<style>
+  .tmg-nav-left { display:flex; align-items:center; gap:20px; }
+  .tmg-navlinks { display:flex; gap:4px; }
+  .tmg-navlink { font-size:13px; font-weight:500; color:rgba(45,52,54,0.60);
+    text-decoration:none; padding:6px 10px; border-radius:6px; transition:all .12s; }
+  .tmg-navlink:hover { background:rgba(132,169,140,0.10); color:var(--tmg-charcoal); }
+  .tmg-navlink.active { color:var(--tmg-charcoal); background:rgba(132,169,140,0.15); }
+  .tmg-dd-group { font-size:11px; font-weight:500; letter-spacing:.07em;
+    text-transform:uppercase; color:rgba(45,52,54,0.42); margin:10px 12px 4px; }
+  .tmg-dropdown-menu > div:first-child .tmg-dd-group { margin-top:4px; }
+  .tmg-dropdown-menu { min-width:270px; max-height:70vh; overflow-y:auto; }
+  .tmg-dropdown-menu a[aria-current="page"] { background:rgba(132,169,140,0.15); color:var(--tmg-charcoal); }
+  .prose p { margin:0 0 14px; line-height:1.6; } .prose ul { margin:0 0 14px; padding-left:20px; }
+  .prose li { margin-bottom:6px; line-height:1.5; }
+  .prose h3 { font-size:16px; font-weight:500; margin:22px 0 8px; }
+  .big { font-size:40px; font-weight:500; line-height:1.1; margin:0 0 4px; }
+  .muted { font-size:13px; color:rgba(45,52,54,.62); margin:10px 0 0; line-height:1.5; }
+  .note { border-left:3px solid var(--tmg-sage); padding:2px 0 2px 14px;
+    margin:16px 0; color:rgba(45,52,54,.72); font-size:15px; }
+  .scroll { overflow-x:auto; }
+  .num { text-align:right; font-variant-numeric:tabular-nums; }
+  @media (max-width:640px) { .tmg-navlinks { display:none; } .big { font-size:32px; } }
+  .steps { margin:8px 0 0; }
+  .step { position:relative; padding:10px 0; border-bottom:1px solid rgba(45,52,54,.08); outline:none; }
+  .step:last-child { border-bottom:none; }
+  .step:focus-visible { box-shadow:0 0 0 3px rgba(132,169,140,.35); border-radius:6px; }
+  .step-head { display:flex; justify-content:space-between; gap:12px; font-size:13px; margin-bottom:6px; }
+  .step-name { color:var(--tmg-charcoal); font-weight:500; }
+  .step-chg { color:rgba(45,52,54,.62); font-variant-numeric:tabular-nums; white-space:nowrap; }
+  .track { position:relative; height:14px; background:rgba(45,52,54,.05); border-radius:4px; }
+  .fill { position:absolute; left:0; top:0; bottom:0; background:var(--tmg-sage); border-radius:0 4px 4px 0; }
+  .step.final .fill { background:var(--tmg-charcoal); }
+  .val { position:absolute; top:-1px; font-size:12px; font-weight:500; color:var(--tmg-charcoal);
+    padding-left:8px; font-variant-numeric:tabular-nums; line-height:16px; }
+  .range { position:absolute; top:50%; height:2px; background:var(--tmg-charcoal); }
+  .range::before, .range::after { content:""; position:absolute; top:-5px; width:2px; height:12px; background:var(--tmg-charcoal); }
+  .range::before { left:0; } .range::after { right:0; }
+  .axis { display:flex; justify-content:space-between; font-size:11px; color:rgba(45,52,54,.5); margin-top:6px; }
+  .tip { position:absolute; z-index:50; pointer-events:none; background:var(--tmg-white); border:var(--tmg-border);
+    border-radius:8px; padding:8px 10px; font-size:12px; color:var(--tmg-charcoal); box-shadow:0 4px 14px rgba(45,52,54,.12);
+    max-width:260px; line-height:1.45; display:none; }
+  .chart-wrap { position:relative; }
+  .val.inside { color:var(--tmg-white); padding-left:0; padding-right:8px; transform:translateX(-100%); }
+  .tmg-table th.num { text-align:right; }
+
+</style>
 </head>
 <body>
-  <div class="tmg-page tmg-container">
-    <p class="tmg-eyebrow">The Mallory Group</p>
-    <h1 class="tmg-page-title">Federal AI Inventory Restatement</h1>
-    <p class="tmg-page-desc">Pipeline test. The findings page replaces this placeholder.</p>
+<nav class="tmg-nav" role="banner">
+  <div class="tmg-nav-left">
+    <div class="tmg-logo" aria-label="The Mallory Group">
+      <span>TM</span><div class="tmg-logo-divider" aria-hidden="true"></div><span>G</span>
+    </div>
+    <div class="tmg-navlinks"><a href="index.html" class="tmg-navlink active" aria-current="page">Findings</a><a href="methods.html" class="tmg-navlink">Methods</a></div>
   </div>
+  <div class="tmg-dropdown-wrap">
+    <button class="tmg-dropdown-btn" id="tmgDdBtn" aria-haspopup="true"
+            aria-expanded="false" aria-controls="tmgDdMenu">
+      TMG Tool Suite
+      <svg class="tmg-chevron" viewBox="0 0 12 12" fill="none" width="12" height="12" aria-hidden="true">
+        <path d="M2 4l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+      </svg>
+    </button>
+    <div class="tmg-dropdown-menu" id="tmgDdMenu" role="menu">
+      <div role="group" aria-label="Research and Systems">
+        <p class="tmg-dd-group">Research and Systems</p>
+        <a href="https://rmallorybpc.github.io/federal-ai-spend-audit/" target="_blank" rel="noreferrer" role="menuitem">Federal AI Spend Audit</a>
+        <a href="https://rmallorybpc.github.io/federal-ai-inventory-restatement/" role="menuitem" aria-current="page">Federal AI Inventory Restatement</a>
+        <a href="https://rmallorybpc.github.io/pdf-multi-agent-analysis/" target="_blank" rel="noreferrer" role="menuitem">PDF Multi-Agent Analysis</a>
+        <a href="https://content-integrity-audit.pages.dev/" target="_blank" rel="noreferrer" role="menuitem">Content Integrity</a>
+        <a href="https://rmallorybpc.github.io/colorado-snowpack-enso/" target="_blank" rel="noreferrer" role="menuitem">Colorado ENSO Explorer</a>
+      </div>
+      <div role="group" aria-label="Talent Research">
+        <p class="tmg-dd-group">Talent Research</p>
+        <a href="https://rmallorybpc.github.io/talent-portability-research/" target="_blank" rel="noreferrer" role="menuitem">Talent Portability Research</a>
+        <a href="https://rmallorybpc.github.io/external-hire-premium/" target="_blank" rel="noreferrer" role="menuitem">External Hire Premium</a>
+        <a href="https://rmallorybpc.github.io/nfl-coach-continuity/" target="_blank" rel="noreferrer" role="menuitem">NFL Coach Continuity</a>
+        <a href="https://rmallorybpc.github.io/nhl-reunion/" target="_blank" rel="noreferrer" role="menuitem">NHL Reunion</a>
+        <a href="https://rmallorybpc.github.io/nhl-play-for-contract/" target="_blank" rel="noreferrer" role="menuitem">NHL Play for Contract</a>
+        <a href="https://rmallorybpc.github.io/nhl-free-agency-research/welcome.html" target="_blank" rel="noreferrer" role="menuitem">NHL Free Agency Research</a>
+        <a href="https://rmallorybpc.github.io/nhl-pto-survival/" target="_blank" rel="noreferrer" role="menuitem">NHL PTO</a>
+        <a href="https://rmallorybpc.github.io/nba-research-project/" target="_blank" rel="noreferrer" role="menuitem">NBA Supermax Research</a>
+      </div>
+      <div role="group" aria-label="Sports Tools">
+        <p class="tmg-dd-group">Sports Tools</p>
+        <a href="https://rmallorybpc.github.io/nflanalysis/dashboard/src/findings.html?season=2022&amp;team_id=PHI" target="_blank" rel="noreferrer" role="menuitem">NFL Team Findings Dashboard</a>
+        <a href="https://rmallorybpc.github.io/nfl-environment-reprojection/" target="_blank" rel="noreferrer" role="menuitem">NFL Environment Reprojection</a>
+      </div>
+      <div role="group" aria-label="Personal">
+        <p class="tmg-dd-group">Personal</p>
+        <a href="https://rmallorybpc.github.io/recipes/" target="_blank" rel="noreferrer" role="menuitem">Family Recipes and Grocery List</a>
+        <a href="https://rmallorybpc.github.io/housing-market-intel/" target="_blank" rel="noreferrer" role="menuitem">Housing Market Intel</a>
+        <a href="https://rmallorybpc.github.io/real-estate-report/" target="_blank" rel="noreferrer" role="menuitem">Real Estate Report</a>
+      </div>
+    </div>
+  </div>
+</nav>
+<div class="tmg-page tmg-container">
+  <div class="tmg-page-header">
+    <p class="tmg-eyebrow">Federal technology &middot; Eight agencies &middot; 2024 to 2025</p>
+    <h1 class="tmg-page-title">Federal AI use grew about half as fast as the published counts show</h1>
+    <p class="tmg-page-desc">The 2024 and 2025 inventories, counted under the same rules. DOJ, HHS, VA, DOI, NASA, DOE, USDA, and DHS.</p>
+  </div>
+
+  <div class="tmg-bento-grid">
+
+    <div class="tmg-card" role="group" aria-label="Published growth">
+      <p class="tmg-card-label">As published</p>
+      <p class="big">97.4%</p>
+      <p class="tmg-card-sub">growth in reported use cases</p>
+      <p class="muted">1,287 in 2024 to 2,540 in 2025</p>
+    </div>
+
+    <div class="tmg-card" role="group" aria-label="Restated growth">
+      <p class="tmg-card-label">Restated, 2024 rules</p>
+      <p class="big">48.0%</p>
+      <p class="tmg-card-sub">growth under one set of rules</p>
+      <p class="muted">1,214 active in 2024 to 1,797 in 2025</p>
+    </div>
+
+    <div class="tmg-card" role="group" aria-label="Judgment range">
+      <p class="tmg-card-label">Judgment range</p>
+      <p class="big">33.8 to 56.4%</p>
+      <p class="tmg-card-sub">restated growth</p>
+      <p class="muted">How research entries are judged sets the range. The headline uses a fixed field rule.</p>
+    </div>
+
+    <div class="tmg-card-wide prose">
+      <p class="tmg-card-label">The finding</p>
+      <h2 class="tmg-h2">The rules changed between years. The trend line did not account for it.</h2>
+      <p>Federal agencies publish an inventory of their AI use cases each year. The counts get quoted as a measure of how fast government is adopting AI.</p>
+      <p>Between the 2024 and 2025 inventories, OMB changed the reporting rules. Research projects came into scope. Commercial products moved to a separate file. Some agencies merged entries. One agency listed desktop software that has AI built in.</p>
+      <p>At eight large agencies, the published counts nearly doubled. Counted under the 2024 rules, growth is 48.0 percent. Real growth is still large. It is about half of what the published counts suggest.</p>
+      <p>Most of the gap comes from one change: research entries. 2025 rules brought them in. 2024 rules left them out.</p>
+    </div>
+
+    <div class="tmg-card-wide">
+      <p class="tmg-card-label">From published to restated</p>
+      <h2 class="tmg-card-title">Growth after each step, 2024 to 2025</h2>
+      <div class="chart-wrap" id="chartWrap">
+        <div class="steps" id="steps" role="list" aria-label="Growth after each restatement step"></div>
+        <div class="axis" aria-hidden="true"><span>0%</span><span>25%</span><span>50%</span><span>75%</span><span>100%</span></div>
+        <div class="tip" id="tip" role="tooltip"></div>
+      </div>
+      <p class="muted">Each bar is growth after that step and every step above it. The line on the last bar is the judgment range for research entries. The same figures are in the table below.</p>
+    </div>
+
+    <div class="tmg-card-wide">
+      <p class="tmg-card-label">Table view</p>
+      <h2 class="tmg-card-title">The six steps</h2>
+      <div class="scroll">
+        <table class="tmg-table">
+          <thead><tr><th scope="col">Step</th><th scope="col" class="num">2025</th><th scope="col" class="num">2024</th><th scope="col" class="num">Growth</th><th scope="col" class="num">Change</th></tr></thead>
+          <tbody>
+            <tr><td>Published</td><td class="num">2,540</td><td class="num">1,287</td><td class="num">97.4%</td><td class="num"></td></tr>
+            <tr><td>Retired entries removed, both years</td><td class="num">2,315</td><td class="num">1,214</td><td class="num">90.7%</td><td class="num">&minus;6.7</td></tr>
+            <tr><td>Commercial products added back</td><td class="num">2,350</td><td class="num">1,214</td><td class="num">93.6%</td><td class="num">+2.9</td></tr>
+            <tr><td>Merged entries split back out</td><td class="num">2,379</td><td class="num">1,214</td><td class="num">96.0%</td><td class="num">+2.4</td></tr>
+            <tr><td>Software list entries removed</td><td class="num">2,348</td><td class="num">1,214</td><td class="num">93.4%</td><td class="num">&minus;2.6</td></tr>
+            <tr><td>Research entries removed</td><td class="num">1,797</td><td class="num">1,214</td><td class="num">48.0%</td><td class="num">&minus;45.4</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="tmg-card prose">
+      <p class="tmg-card-label">Research entries</p>
+      <p class="tmg-card-value">&minus;45.4 points</p>
+      <p>2025 rules brought research projects into the inventory. 2024 rules left them out. One agency reported 18 use cases in 2024 and 420 active entries in 2025. 364 of those are research under the field rule.</p>
+    </div>
+
+    <div class="tmg-card prose">
+      <p class="tmg-card-label">Retired entries</p>
+      <p class="tmg-card-value">&minus;6.7 points</p>
+      <p>Both years list use cases the agency had already retired. They are removed from each year's count.</p>
+    </div>
+
+    <div class="tmg-card prose">
+      <p class="tmg-card-label">Commercial products</p>
+      <p class="tmg-card-value">+2.9 points</p>
+      <p>In 2025, many commercial tools moved to a separate file with fixed categories. They are added back so 2025 counts them the way 2024 did. This is a floor. Some moves cannot be traced.</p>
+    </div>
+
+    <div class="tmg-card prose">
+      <p class="tmg-card-label">Merged entries</p>
+      <p class="tmg-card-value">+2.4 points</p>
+      <p>Some agencies combined several 2024 entries into one 2025 entry. They are split back out to 2024 granularity.</p>
+    </div>
+
+    <div class="tmg-card prose">
+      <p class="tmg-card-label">Software list entries</p>
+      <p class="tmg-card-value">&minus;2.6 points</p>
+      <p>31 entries at one agency list software with AI built in and no identified benefit. Examples include a chat client and a code library. They are not use cases.</p>
+    </div>
+
+    <div class="tmg-card prose">
+      <p class="tmg-card-label">Checking the new entries</p>
+      <p class="tmg-card-value">40 of 46</p>
+      <p>A random sample of entries counted as new was checked against each agency's full 2024 list. 40 of the 46 still counted as new are new. The other 6 are research the field rule missed. None were missed matches to a 2024 entry.</p>
+    </div>
+
+    <div class="tmg-card-wide prose">
+      <p class="tmg-card-label">What else the study found</p>
+      <p>131 of 1,287 use cases from 2024, or 10.2 percent, have no 2025 counterpart and no retirement record. This figure is reported only as a total across the eight agencies. No agency is named.</p>
+      <p>Text review can miss a renamed entry, so this is a ceiling. Some of these may continue under a name the review did not match.</p>
+    </div>
+
+    <div class="tmg-card-wide prose">
+      <p class="tmg-card-label">Read this with care</p>
+      <ul>
+        <li><strong>Eight agencies, not the whole government.</strong> They hold 60 percent of 2024 use cases and 70 percent of 2025 use cases. They were selected for size and for the reporting patterns under study. They are not a random sample.</li>
+        <li><strong>One analyst.</strong> Every link was reviewed by one analyst, with proposals from an AI-assisted rater. A blind test on VA identifiers measured the error of the review method.</li>
+        <li><strong>Judgment calls.</strong> Research scope uses a fixed field rule. Two review samples set the range around it.</li>
+        <li><strong>Counts, not impact.</strong> An inventory entry says a use case exists. It says nothing about size, cost, or results.</li>
+      </ul>
+    </div>
+
+    <div class="tmg-card-wide prose">
+      <p class="tmg-card-label">Data and code</p>
+      <p>The crosswalk links each reviewed 2024 entry to the 2025 inventory: 1,156 rows across the eight agencies. The rules, the brief, and the scripts that build every figure are in the repository.</p>
+      <p style="margin-top:18px">
+        <a class="tmg-btn" href="https://github.com/rmallorybpc/federal-ai-inventory-restatement" target="_blank" rel="noreferrer">View the repository</a>
+        <a class="tmg-btn-ghost" href="https://github.com/rmallorybpc/federal-ai-inventory-restatement/blob/main/data/crosswalk/crosswalk-2024-2025.csv" target="_blank" rel="noreferrer" style="margin-left:8px">Get the crosswalk</a>
+        <a class="tmg-btn-ghost" href="methods.html" style="margin-left:8px">Read the methods</a>
+      </p>
+    </div>
+
+  </div>
+</div>
+<footer class="tmg-footer">The Mallory Group &middot; Federal AI Inventory Restatement &middot; OMB inventories for 2024 and 2025, eight agencies</footer>
+<script>
+(function () {
+  const btn  = document.getElementById('tmgDdBtn');
+  const menu = document.getElementById('tmgDdMenu');
+  if (!btn || !menu) return;
+
+  btn.addEventListener('click', function (e) {
+    e.stopPropagation();
+    const isOpen = menu.classList.toggle('open');
+    btn.classList.toggle('open', isOpen);
+    btn.setAttribute('aria-expanded', String(isOpen));
+  });
+
+  document.addEventListener('click', function () {
+    menu.classList.remove('open');
+    btn.classList.remove('open');
+    btn.setAttribute('aria-expanded', 'false');
+  });
+
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') {
+      menu.classList.remove('open');
+      btn.classList.remove('open');
+      btn.setAttribute('aria-expanded', 'false');
+      btn.focus();
+    }
+  });
+})();
+</script>
+<script>
+(function () {
+  var data = [
+    { name: "Published", g: 97.4, chg: "", n: "2,540 vs 1,287", why: "Counts as OMB published them." },
+    { name: "Retired entries removed, both years", g: 90.7, chg: "−6.7", n: "2,315 vs 1,214", why: "Use cases the agency had already retired." },
+    { name: "Commercial products added back", g: 93.6, chg: "+2.9", n: "2,350 vs 1,214", why: "Tools that moved to the 2025 commercial file." },
+    { name: "Merged entries split back out", g: 96.0, chg: "+2.4", n: "2,379 vs 1,214", why: "2024 entries combined into one 2025 entry." },
+    { name: "Software list entries removed", g: 93.4, chg: "−2.6", n: "2,348 vs 1,214", why: "Software with AI built in and no identified benefit." },
+    { name: "Research entries removed", g: 48.0, chg: "−45.4", n: "1,797 vs 1,214", why: "Research projects, out of scope under 2024 rules. Judgment range 33.8 to 56.4 percent.", lo: 33.8, hi: 56.4, final: true }
+  ];
+  var host = document.getElementById("steps"), tip = document.getElementById("tip"), wrap = document.getElementById("chartWrap");
+  if (!host) return;
+  data.forEach(function (d) {
+    var row = document.createElement("div");
+    row.className = "step" + (d.final ? " final" : "");
+    row.setAttribute("role", "listitem");
+    row.tabIndex = 0;
+    row.setAttribute("aria-label", d.name + ": growth " + d.g.toFixed(1) + " percent" + (d.chg ? ", change " + d.chg + " points" : ""));
+    var range = d.final ? '<div class="range" style="left:' + d.lo + '%;width:' + (d.hi - d.lo) + '%"></div>' : "";
+    row.innerHTML =
+      '<div class="step-head"><span class="step-name">' + d.name + '</span><span class="step-chg">' + (d.chg ? d.chg + " pts" : "") + '</span></div>' +
+      '<div class="track"><div class="fill" style="width:' + d.g + '%"></div>' + range +
+      '<span class="val' + (!d.final && d.g > 80 ? ' inside' : '') + '" style="left:' + (d.final ? d.hi : d.g) + '%">' + d.g.toFixed(1) + '%</span></div>';
+    function show(e) {
+      tip.innerHTML = "<strong>" + d.name + "</strong><br>Growth " + d.g.toFixed(1) + "%" + (d.chg ? " (" + d.chg + " pts)" : "") + "<br>2025 vs 2024: " + d.n + "<br>" + d.why;
+      tip.style.display = "block";
+      var r = row.getBoundingClientRect(), w = wrap.getBoundingClientRect();
+      var x = e && e.clientX ? e.clientX - w.left + 12 : 12;
+      x = Math.min(x, w.width - tip.offsetWidth - 4);
+      tip.style.left = Math.max(0, x) + "px";
+      tip.style.top = (r.bottom - w.top + 4) + "px";
+    }
+    function hide() { tip.style.display = "none"; }
+    row.addEventListener("mousemove", show);
+    row.addEventListener("mouseleave", hide);
+    row.addEventListener("focus", function () { show(null); });
+    row.addEventListener("blur", hide);
+    host.appendChild(row);
+  });
+})();
+</script>
+
 </body>
 </html>
