@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Methods | Federal AI Inventory Restatement | The Mallory Group</title>
+<meta name="description" content="Federal AI use cases at eight large agencies grew 97.4 percent from 2024 to 2025 as published, and 48.0 percent when both years are counted under the 2024 rules.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="tmg.css">
+<style>
+  .tmg-nav-left { display:flex; align-items:center; gap:20px; }
+  .tmg-navlinks { display:flex; gap:4px; }
+  .tmg-navlink { font-size:13px; font-weight:500; color:rgba(45,52,54,0.60);
+    text-decoration:none; padding:6px 10px; border-radius:6px; transition:all .12s; }
+  .tmg-navlink:hover { background:rgba(132,169,140,0.10); color:var(--tmg-charcoal); }
+  .tmg-navlink.active { color:var(--tmg-charcoal); background:rgba(132,169,140,0.15); }
+  .tmg-dd-group { font-size:11px; font-weight:500; letter-spacing:.07em;
+    text-transform:uppercase; color:rgba(45,52,54,0.42); margin:10px 12px 4px; }
+  .tmg-dropdown-menu > div:first-child .tmg-dd-group { margin-top:4px; }
+  .tmg-dropdown-menu { min-width:270px; max-height:70vh; overflow-y:auto; }
+  .tmg-dropdown-menu a[aria-current="page"] { background:rgba(132,169,140,0.15); color:var(--tmg-charcoal); }
+  .prose p { margin:0 0 14px; line-height:1.6; } .prose ul { margin:0 0 14px; padding-left:20px; }
+  .prose li { margin-bottom:6px; line-height:1.5; }
+  .prose h3 { font-size:16px; font-weight:500; margin:22px 0 8px; }
+  .big { font-size:40px; font-weight:500; line-height:1.1; margin:0 0 4px; }
+  .muted { font-size:13px; color:rgba(45,52,54,.62); margin:10px 0 0; line-height:1.5; }
+  .note { border-left:3px solid var(--tmg-sage); padding:2px 0 2px 14px;
+    margin:16px 0; color:rgba(45,52,54,.72); font-size:15px; }
+  .scroll { overflow-x:auto; }
+  .num { text-align:right; font-variant-numeric:tabular-nums; }
+  @media (max-width:640px) { .tmg-navlinks { display:none; } .big { font-size:32px; } }
+  .tmg-table th.num { text-align:right; }
+  .tmg-table td { vertical-align:top; }
+
+</style>
+</head>
+<body>
+<nav class="tmg-nav" role="banner">
+  <div class="tmg-nav-left">
+    <div class="tmg-logo" aria-label="The Mallory Group">
+      <span>TM</span><div class="tmg-logo-divider" aria-hidden="true"></div><span>G</span>
+    </div>
+    <div class="tmg-navlinks"><a href="index.html" class="tmg-navlink">Findings</a><a href="methods.html" class="tmg-navlink active" aria-current="page">Methods</a></div>
+  </div>
+  <div class="tmg-dropdown-wrap">
+    <button class="tmg-dropdown-btn" id="tmgDdBtn" aria-haspopup="true"
+            aria-expanded="false" aria-controls="tmgDdMenu">
+      TMG Tool Suite
+      <svg class="tmg-chevron" viewBox="0 0 12 12" fill="none" width="12" height="12" aria-hidden="true">
+        <path d="M2 4l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+      </svg>
+    </button>
+    <div class="tmg-dropdown-menu" id="tmgDdMenu" role="menu">
+      <div role="group" aria-label="Research and Systems">
+        <p class="tmg-dd-group">Research and Systems</p>
+        <a href="https://rmallorybpc.github.io/federal-ai-spend-audit/" target="_blank" rel="noreferrer" role="menuitem">Federal AI Spend Audit</a>
+        <a href="https://rmallorybpc.github.io/federal-ai-inventory-restatement/" role="menuitem" aria-current="page">Federal AI Inventory Restatement</a>
+        <a href="https://rmallorybpc.github.io/pdf-multi-agent-analysis/" target="_blank" rel="noreferrer" role="menuitem">PDF Multi-Agent Analysis</a>
+        <a href="https://content-integrity-audit.pages.dev/" target="_blank" rel="noreferrer" role="menuitem">Content Integrity</a>
+        <a href="https://rmallorybpc.github.io/colorado-snowpack-enso/" target="_blank" rel="noreferrer" role="menuitem">Colorado ENSO Explorer</a>
+      </div>
+      <div role="group" aria-label="Talent Research">
+        <p class="tmg-dd-group">Talent Research</p>
+        <a href="https://rmallorybpc.github.io/talent-portability-research/" target="_blank" rel="noreferrer" role="menuitem">Talent Portability Research</a>
+        <a href="https://rmallorybpc.github.io/external-hire-premium/" target="_blank" rel="noreferrer" role="menuitem">External Hire Premium</a>
+        <a href="https://rmallorybpc.github.io/nfl-coach-continuity/" target="_blank" rel="noreferrer" role="menuitem">NFL Coach Continuity</a>
+        <a href="https://rmallorybpc.github.io/nhl-reunion/" target="_blank" rel="noreferrer" role="menuitem">NHL Reunion</a>
+        <a href="https://rmallorybpc.github.io/nhl-play-for-contract/" target="_blank" rel="noreferrer" role="menuitem">NHL Play for Contract</a>
+        <a href="https://rmallorybpc.github.io/nhl-free-agency-research/welcome.html" target="_blank" rel="noreferrer" role="menuitem">NHL Free Agency Research</a>
+        <a href="https://rmallorybpc.github.io/nhl-pto-survival/" target="_blank" rel="noreferrer" role="menuitem">NHL PTO</a>
+        <a href="https://rmallorybpc.github.io/nba-research-project/" target="_blank" rel="noreferrer" role="menuitem">NBA Supermax Research</a>
+      </div>
+      <div role="group" aria-label="Sports Tools">
+        <p class="tmg-dd-group">Sports Tools</p>
+        <a href="https://rmallorybpc.github.io/nflanalysis/dashboard/src/findings.html?season=2022&amp;team_id=PHI" target="_blank" rel="noreferrer" role="menuitem">NFL Team Findings Dashboard</a>
+        <a href="https://rmallorybpc.github.io/nfl-environment-reprojection/" target="_blank" rel="noreferrer" role="menuitem">NFL Environment Reprojection</a>
+      </div>
+      <div role="group" aria-label="Personal">
+        <p class="tmg-dd-group">Personal</p>
+        <a href="https://rmallorybpc.github.io/recipes/" target="_blank" rel="noreferrer" role="menuitem">Family Recipes and Grocery List</a>
+        <a href="https://rmallorybpc.github.io/housing-market-intel/" target="_blank" rel="noreferrer" role="menuitem">Housing Market Intel</a>
+        <a href="https://rmallorybpc.github.io/real-estate-report/" target="_blank" rel="noreferrer" role="menuitem">Real Estate Report</a>
+      </div>
+    </div>
+  </div>
+</nav>
+<div class="tmg-page tmg-container">
+  <div class="tmg-page-header">
+    <p class="tmg-eyebrow">Methods &middot; Definition spec version 1.7</p>
+    <h1 class="tmg-page-title">How the restatement was built</h1>
+    <p class="tmg-page-desc">Sources, matching, labels, the six steps, and how the work was checked.</p>
+  </div>
+
+  <div class="tmg-bento-grid">
+
+    <div class="tmg-card-wide prose">
+      <p class="tmg-card-label">Design</p>
+      <h2 class="tmg-h2">One ruler, both years</h2>
+      <p>The study restates the 2025 inventory under the 2024 rules. It then compares growth as published with growth under one set of rules.</p>
+      <p>Every 2024 use case at the eight agencies was matched to the 2025 inventory and given one label. The labels drive each step of the restatement. The rules were written down and committed to the repository before classification started. Every later change has a dated entry in the amendment log.</p>
+      <p>The reverse restatement, 2024 counted under the 2025 rules, was dropped. Research scope can be restated in one direction only, and the rest of the gap between the two rulers is arithmetic, not a finding.</p>
+    </div>
+
+    <div class="tmg-card prose">
+      <p class="tmg-card-label">Sources</p>
+      <ul>
+        <li>OMB 2024 Federal AI Use Case Inventory, revised file.</li>
+        <li>OMB 2025 Federal Agency AI Use Case Inventory, individually reported file and commercial product file.</li>
+        <li>Agency files from DOJ, HHS, and VA, used where they carry identifiers OMB's files lack.</li>
+      </ul>
+      <p>OMB files are pinned to a commit. Every source file has its retrieval date and SHA-256 hash in the manifest.</p>
+    </div>
+
+    <div class="tmg-card prose">
+      <p class="tmg-card-label">Agencies</p>
+      <p>DOJ, HHS, VA, DOI, NASA, DOE, USDA, and DHS.</p>
+      <p>They hold 1,287 of 2,133 use cases from 2024, or 60 percent, and 2,540 of 3,611 from 2025, or 70 percent.</p>
+      <p>They were selected for size and for the reporting patterns under study: identifiers, commercial product moves, retired entries, and research scope. They are not a random sample. The remaining agencies are an optional second phase.</p>
+    </div>
+
+    <div class="tmg-card prose">
+      <p class="tmg-card-label">Matching</p>
+      <p>Tiers run in order. A use case matched at one tier is not passed on.</p>
+      <ol style="padding-left:20px;margin:0 0 14px">
+        <li>Same agency identifier in both years.</li>
+        <li>A 2025 name that states the prior name or prior inventory number.</li>
+        <li>Same name, within the same office.</li>
+        <li>Each is the other's best match, score 0.6 or higher.</li>
+        <li>Review of everything left.</li>
+      </ol>
+      <p>Tiers 3 and 4 were checked against identifiers at VA. All 148 exact name matches were right. 3 of 39 mutual best matches were wrong.</p>
+    </div>
+
+    <div class="tmg-card-wide">
+      <p class="tmg-card-label">Labels</p>
+      <h2 class="tmg-card-title">Every 2024 use case gets exactly one</h2>
+      <div class="scroll">
+        <table class="tmg-table">
+          <thead><tr><th scope="col">Label</th><th scope="col">Rule</th><th scope="col" class="num">Count</th></tr></thead>
+          <tbody>
+            <tr><td>continues</td><td>Matched one to one, same or nearly the same name.</td><td class="num">741</td></tr>
+            <tr><td>retired</td><td>The agency marked it retired, in 2024 or in 2025. Only the agency's own disclosure counts.</td><td class="num">247</td></tr>
+            <tr><td>renamed</td><td>Matched one to one under a clearly different name.</td><td class="num">74</td></tr>
+            <tr><td>merged</td><td>Two or more 2024 entries reported as one 2025 entry.</td><td class="num">59</td></tr>
+            <tr><td>cots</td><td>A commercial product used as sold, with no individual 2025 entry. It moved to the 2025 commercial file, or has no category there to be reported in.</td><td class="num">35</td></tr>
+            <tr><td>gone</td><td>Active in 2024, no 2025 counterpart after a recorded search of the full 2025 list, and no documented reason.</td><td class="num">131</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="muted">Total 1,287. A gone label requires a recorded search of the agency's full 2025 list, across every office, for the product name, distinctive purpose words, and the program name. A gone label with no recorded search returns to review.</p>
+    </div>
+
+    <div class="tmg-card-wide">
+      <p class="tmg-card-label">The six steps</p>
+      <h2 class="tmg-card-title">What each step does to the count</h2>
+      <div class="scroll">
+        <table class="tmg-table">
+          <thead><tr><th scope="col">Step</th><th scope="col">Rule</th><th scope="col" class="num">Growth</th></tr></thead>
+          <tbody>
+            <tr><td>Published</td><td>All entries in each year's OMB file at the eight agencies.</td><td class="num">97.4%</td></tr>
+            <tr><td>Retired entries removed</td><td>Entries the agency marked retired are removed from that year's own count. Uses the agency's stage field only.</td><td class="num">90.7%</td></tr>
+            <tr><td>Commercial products added back</td><td>2024 entries labeled cots are added to 2025, because 2024 rules counted them individually.</td><td class="num">93.6%</td></tr>
+            <tr><td>Merged entries split back out</td><td>Merged 2024 entries, minus the 2025 entries they merged into, are added to 2025.</td><td class="num">96.0%</td></tr>
+            <tr><td>Software list entries removed</td><td>Active, unlinked 2025 entries whose benefits text says AI was automatically integrated without an identified benefit. 31 entries, all at one agency.</td><td class="num">93.4%</td></tr>
+            <tr><td>Research entries removed</td><td>Active, unlinked 2025 entries with topic area Science and a stage other than Deployed. 551 entries.</td><td class="num">48.0%</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="tmg-card-wide prose">
+      <p class="tmg-card-label">Research scope</p>
+      <h2 class="tmg-h2">A field rule for the estimate, judgment for the range</h2>
+      <p>2024 rules excluded research use cases. 2025 rules include research meant to produce an AI application for agency use. Telling the two apart from inventory text is a judgment call.</p>
+      <p>Two raters labeled a sample of 40 entries as research or operational. They agreed on 13, kappa 0.09. That is too weak to carry the estimate.</p>
+      <p>So the estimate uses a fixed field rule instead: topic area Science, and a stage other than Deployed. It applies only to 2025 entries with no 2024 link. Anyone can rerun it from OMB's file.</p>
+      <p>The judgment labels set the range around it. At the two agencies with the most research entries, the share judged research in each rater's sample is applied to that agency's pool. That gives restated growth of 33.8 to 56.4 percent.</p>
+    </div>
+
+    <div class="tmg-card-wide">
+      <p class="tmg-card-label">Verification</p>
+      <h2 class="tmg-card-title">Blind test against VA identifiers</h2>
+      <p class="muted" style="margin:0 0 12px">VA carries identifiers in both years, so it supplies ground truth. The identifiers were masked. The analyst and an AI-assisted rater each labeled the same review rows.</p>
+      <div class="scroll">
+        <table class="tmg-table">
+          <thead><tr><th scope="col">On 25 unseen rows with a real partner</th><th scope="col" class="num">Analyst</th><th scope="col" class="num">AI-assisted rater</th></tr></thead>
+          <tbody>
+            <tr><td>Continuation found</td><td class="num">2 (8%)</td><td class="num">20 (80%)</td></tr>
+            <tr><td>Wrong partner</td><td class="num">1</td><td class="num">4</td></tr>
+            <tr><td>Wrongly labeled gone</td><td class="num">22 (88%)</td><td class="num">1 (4%)</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="muted">The difference is the search method. The analyst worked from the matcher's three candidates. The AI-assisted rater searched the full 2025 list. Review from a short candidate list labels most renamed entries as gone. After this test, the spec required a recorded full-list search before any gone label.</p>
+    </div>
+
+    <div class="tmg-card prose">
+      <p class="tmg-card-label">Residual check</p>
+      <p class="tmg-card-value">40 of 46</p>
+      <p>Entries counted as new are whatever the other steps leave behind, so they absorb every error. A random 50 were drawn, seed 20261111, and checked against each agency's full 2024 list.</p>
+      <p>40 are new. 6 are research the field rule missed. 4 are software list entries, now removed by their own step. None continue a 2024 entry that matching missed.</p>
+      <p>Of the 46 still counted as new, 87 percent verified, with a 95 percent range of about 77 to 96 percent.</p>
+    </div>
+
+    <div class="tmg-card prose">
+      <p class="tmg-card-label">Commercial products</p>
+      <p>The 2025 commercial file records agency certifications by fixed category, not use cases. It is used only as evidence for the cots label.</p>
+      <p>A commercial product used as sold, with no 2025 individual entry, is labeled cots even when no category fits. A tool an agency built on a commercial platform is not covered.</p>
+      <p>The cots count is a floor. Some moves cannot be traced through fixed categories.</p>
+    </div>
+
+    <div class="tmg-card prose">
+      <p class="tmg-card-label">Publication rules</p>
+      <p>Entries with no counterpart are published only as a total across the eight agencies. No agency is named as having removed a use case.</p>
+      <p>Per agency review files stay out of the public repository. The crosswalk publishes every reviewed link. Subtracting an agency's crosswalk rows from its 2024 count gives a ceiling, not a finding.</p>
+    </div>
+
+    <div class="tmg-card-wide prose">
+      <p class="tmg-card-label">Limits</p>
+      <ul>
+        <li><strong>Single analyst.</strong> One analyst ran the study, with proposals from an AI-assisted rater. No second human rater was used.</li>
+        <li><strong>Selected agencies.</strong> Results describe eight agencies, not the whole government.</li>
+        <li><strong>Text matching.</strong> Six of the eight agencies have no identifier that carries across years. Text review can miss a renamed entry. On DOJ's identifier pairs, text matching alone found the true partner 86 percent of the time at best.</li>
+        <li><strong>Research judgment.</strong> Rater agreement on research scope was weak. The field rule is reproducible, but it misses some research. The residual check suggests about 117 research entries remain counted as new.</li>
+        <li><strong>Duplicates.</strong> Two DOJ entries are listed twice in 2025. They are not removed. The effect is under 0.1 point.</li>
+        <li><strong>Counts, not impact.</strong> An inventory entry says a use case exists. It says nothing about size, cost, or results.</li>
+      </ul>
+    </div>
+
+    <div class="tmg-card-wide prose">
+      <p class="tmg-card-label">Files</p>
+      <p>The brief records every agency result and decision. The definition spec holds the rules and the amendment log. The crosswalk note explains link types, columns, and keys.</p>
+      <p style="margin-top:18px">
+        <a class="tmg-btn" href="https://github.com/rmallorybpc/federal-ai-inventory-restatement/blob/main/definition-spec.md" target="_blank" rel="noreferrer">Definition spec</a>
+        <a class="tmg-btn-ghost" href="https://github.com/rmallorybpc/federal-ai-inventory-restatement/blob/main/federal-ai-inventory-restatement-brief.md" target="_blank" rel="noreferrer" style="margin-left:8px">Study brief</a>
+        <a class="tmg-btn-ghost" href="https://github.com/rmallorybpc/federal-ai-inventory-restatement/blob/main/data/crosswalk/README.md" target="_blank" rel="noreferrer" style="margin-left:8px">Crosswalk note</a>
+        <a class="tmg-btn-ghost" href="index.html" style="margin-left:8px">Back to findings</a>
+      </p>
+    </div>
+
+  </div>
+</div>
+<footer class="tmg-footer">The Mallory Group &middot; Federal AI Inventory Restatement &middot; OMB inventories for 2024 and 2025, eight agencies</footer>
+<script>
+(function () {
+  const btn  = document.getElementById('tmgDdBtn');
+  const menu = document.getElementById('tmgDdMenu');
+  if (!btn || !menu) return;
+
+  btn.addEventListener('click', function (e) {
+    e.stopPropagation();
+    const isOpen = menu.classList.toggle('open');
+    btn.classList.toggle('open', isOpen);
+    btn.setAttribute('aria-expanded', String(isOpen));
+  });
+
+  document.addEventListener('click', function () {
+    menu.classList.remove('open');
+    btn.classList.remove('open');
+    btn.setAttribute('aria-expanded', 'false');
+  });
+
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') {
+      menu.classList.remove('open');
+      btn.classList.remove('open');
+      btn.setAttribute('aria-expanded', 'false');
+      btn.focus();
+    }
+  });
+})();
+</script>
+
+</body>
+</html>
