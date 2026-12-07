@@ -1,14 +1,14 @@
 # Definition spec: Federal AI Inventory Restatement
 
-Version 1.8, 2026-12-04. Locked when committed to the repo.
+Version 1.9, 2026-12-04. Locked when committed to the repo.
 
-This spec fixes every definition and rule the build uses. It is committed to the repo before any classification starts. After it is locked, a change requires a dated entry in the amendment log, and any results produced under the earlier version are rerun.
+This spec fixes every definition and rule the build uses. It was committed after the DOJ and HHS pilots and before the eight-agency build. After it is locked, a change requires a dated entry in the amendment log, and any results produced under the earlier version are rerun.
 
 ## 1. Scope
 
 - Transition: the 2024 inventory to the 2025 inventory.
 - Unit of analysis: one individually reported use case.
-- Agencies: every agency with an individual use case in either year's OMB consolidated file.
+- Agencies: DOJ, HHS, VA, DOI, NASA, DOE, USDA, and DHS, from 2026-12-02. They were selected for size and for the reporting patterns under study, not drawn at random. The remaining agencies are an optional second phase.
 - Out of the use case count: the 2025 commercial product grid. It records agency by category certifications, not use cases. It is used only as evidence for the `cots` label.
 
 ## 2. Baselines
@@ -111,22 +111,24 @@ The headline is a range across two rulesets. They differ only on judgment calls.
 
 Strict minimizes genuine new use cases. Loose maximizes them.
 
+The rulesets were not run in the eight-agency build. Every review row was resolved, so no `unsure` rows remained. The headline range comes from the research judgment bounds in section 9 instead.
+
 ## 9. Rulers
 
 - **2024 ruler:** the 2025 count restated at 2024 granularity and scope. Merged, cots, and scope rows are added to the 2025 count.
-- **2025 ruler:** the 2024 count restated at 2025 granularity and scope. The same rows are removed from the 2024 base.
+- **2025 ruler:** the 2024 count restated at 2025 granularity and scope. The same rows are removed from the 2024 base. Dropped 2026-12-02. The headline uses the 2024 ruler only.
 - For the commercial component, the 2025 ruler is exact. The 2024 ruler is a floor, because commercial uses that began in 2025 have no use case records.
-- Research and development scope: 2024 excluded research use cases. 2025 includes research whose purpose is to develop an AI application for agency use. The scope component is measured by a field rule, not by judgment: an entry counts as research when its topic area is Science and its stage is not Deployed. Applied to entries with no 2023 or 2024 record. Restated in one direction only: removed from 2025 under the 2024 ruler.
+- Research and development scope: 2024 excluded research use cases, with limited exceptions. 2025 includes research whose purpose is to develop an AI application for agency use. The scope component is measured by a field rule, not by judgment: an entry counts as research when its topic area is Science and its stage is not Deployed. Applied to active 2025 entries with no reviewed 2024 link. Restated in one direction only: removed from 2025 under the 2024 ruler.
 - Judgment labels (`research-app`, `research-basic`, `operational`) are reported beside the rule as a check, never as the estimate. Two raters agreed on 13 of 40 sample rows, kappa 0.09, so the judgment cannot carry the figure.
 - Entries whose benefits text says the AI was automatically integrated without an identified benefit are software list entries, not use cases. Under the 2024 ruler, active 2025 entries of this kind with no 2024 link are removed from the 2025 count as their own step.
 - The gap between rulers that comes from applying the same adjustments to two different bases is arithmetic. It is not reported as a finding.
 
 ## 10. Headline metrics
 
-- Published growth, against both 2024 baselines.
+- Published growth, against the revised 2024 baseline. VA's 2024 count uses VA's own file, 227 entries, where OMB's file lists 229. The difference is logged in the brief.
 - Growth with duplicates removed.
 - Growth in active use cases: entries the agency marks retired are excluded in both years. Uses the agency's own stage field. No judgment calls.
-- Growth under each ruler, under each ruleset. Four figures, reported as a range.
+- Restated growth under the 2024 ruler, with a range from the research judgment bounds.
 - Continuity rate: 2024 use cases that continue in some form.
 - Disappearance rate: share of 2024 use cases labeled gone. Aggregate only.
 - Verified residual rate, from section 12.
@@ -167,3 +169,4 @@ Strict minimizes genuine new use cases. Loose maximizes them.
 | 2026-11-23 | 1.6 | A 2025 name that cites a prior inventory number is a disclosed link, even when the OMB file lacks the number. Retirement is read from both years' stage fields. Duplicate 2024 entries under one name are labeled merged and counted separately from consolidation. |
 | 2026-11-25 | 1.7 | A 2024 entry for a commercial product used as sold is labeled cots when it has no 2025 individual entry, whether or not the 2025 commercial file has a matching row. The 2025 file has fixed categories, so a use outside them has no place to be reported. An agency-built tool on a commercial platform is not covered and follows the usual gone rule. A matching row is recorded in notes when one exists. |
 | 2026-12-04 | 1.8 | Software list entries are removed from the 2025 count as their own step, not grouped with the commercial product adjustments. Matches the eight-agency restatement in the brief. |
+| 2026-12-04 | 1.9 | Scope set to eight agencies. 2025 ruler dropped. Rulesets not run, range from research judgment bounds. Research scope rule applies to entries with no reviewed 2024 link. VA 2024 count source stated. Provenance line corrected: the spec followed the DOJ and HHS pilots. |

@@ -8,7 +8,7 @@ A study by The Mallory Group.
 
 Federal agencies publish an inventory of their AI use cases each year. The counts are quoted as a measure of how fast government is adopting AI.
 
-Between the 2024 and 2025 inventories, OMB changed the reporting rules. Research projects came into scope. Commercial products moved to a separate file. Some agencies merged entries. Others listed software that has AI built in but no stated use.
+Between the 2024 and 2025 inventories, OMB changed the reporting rules. Research meant to build AI for agency use came into scope. Commercial products moved to a separate file. Some agencies merged entries. Others listed software that has AI built in but no stated use.
 
 This study asks one question. How much of the reported growth survives when both years are counted under the same rules?
 
@@ -18,7 +18,7 @@ At eight large agencies, published use cases grew 97.4 percent from 2024 to 2025
 
 Counted under the 2024 rules, growth is 48.0 percent. Depending on how research entries are judged, the range is 33.8 to 56.4 percent.
 
-Real growth is still large. It is about half of what the published counts suggest.
+Growth is still large. It is about half of what the published counts suggest.
 
 | Step | 2025 | 2024 | Growth | Change |
 |---|---|---|---|---|
@@ -29,9 +29,11 @@ Real growth is still large. It is about half of what the published counts sugges
 | Software list entries removed | 2,348 | 1,214 | 93.4% | -2.6 |
 | Research entries removed | 1,797 | 1,214 | 48.0% | -45.4 |
 
+For VA, the 2024 count uses VA's own file, 227 entries. OMB's file lists 229. On OMB's count, published growth is 97.1 percent and restated growth is 47.8 percent.
+
 ## What drives the gap
 
-- **Research entries.** 2025 rules brought research projects into the inventory. 2024 rules left them out. This one change accounts for most of the gap, and one agency accounts for most of it.
+- **Research entries.** 2025 rules brought in research meant to build AI for agency use. 2024 rules excluded nearly all research. This one change accounts for most of the gap, and one agency accounts for most of it.
 - **Retired entries.** Both years list use cases the agency had already retired. They are removed from each year's count.
 - **Commercial products.** In 2025, many commercial tools moved to a separate file with fixed categories. They are added back so 2025 counts them the way 2024 did.
 - **Merged entries.** Some agencies combined several 2024 entries into one 2025 entry. They are split back out.
@@ -44,7 +46,7 @@ Real growth is still large. It is about half of what the published counts sugges
 
 ## Caveats
 
-- **Eight agencies, not the whole government.** DOJ, HHS, VA, DOI, NASA, DOE, USDA, and DHS hold 60 percent of 2024 use cases and 70 percent of 2025 use cases. They were selected for size and for the reporting patterns under study. They are not a random sample.
+- **Eight selected agencies.** DOJ, HHS, VA, DOI, NASA, DOE, USDA, and DHS hold 60 percent of 2024 use cases and 70 percent of 2025 use cases. They were selected for size and for the reporting patterns under study. They are not a random sample.
 - **One analyst.** Every link was reviewed by one analyst, with proposals from an AI-assisted rater. A blind test on VA identifiers measured the error of the review method.
 - **Judgment calls.** Research scope uses a field rule, with a judgment range from two review samples. The headline is the rule. The range is the judgment.
 - **No agency is named for disappearances.** Those figures appear only as a total.

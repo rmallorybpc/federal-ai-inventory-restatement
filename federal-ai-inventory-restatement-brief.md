@@ -73,7 +73,7 @@ Result, 2026-12-03:
 - The residual at the eight agencies is 926 entries before the software list step and 895 after it.
 - A random 50 were drawn, seed 20261111. Each was checked by keyword search of the agency's full 2024 list.
 - 40 verified as new. 6 are research the field rule missed. 4 are software list entries, now removed by their own step. None continue a 2024 entry that matching missed.
-- Of the 46 sampled entries still in the residual, 40 are new, or 87 percent. The 95 percent range is about 77 to 96 percent.
+- Of the 46 sampled entries still in the residual, 40 are new, or 87 percent. The 95 percent range is about 74 to 94 percent, Wilson interval.
 - The research misses suggest about 117 research entries remain in the residual. Removing them would put restated growth near 38 percent, inside the judgment range.
 - Commercial products listed individually in 2025 count as new use, because 2024 rules counted them individually too.
 
@@ -492,6 +492,7 @@ Completed 2026-12-02. 2024 ruler. Labels come from the full review at each agenc
 | Research entries removed, field rule | 1,797 | 1,214 | 48.0% | -45.4 |
 
 - Restated growth on the 2024 ruler is 48.0 percent, against 97.4 percent as published.
+- VA's 2024 count uses VA's own file, 227 entries. OMB's file lists 229. On OMB's count, published growth is 97.1 percent and restated growth is 47.8 percent.
 - Research scope is the largest component. Under the judgment bounds, restated growth ranges from 33.8 to 56.4 percent.
 - One agency drives most of the research component. It reported 18 use cases in 2024 and 420 active entries in 2025. 364 of its 2025 entries meet the field rule.
 - Retired entries remove 6.7 points. Commercial products and consolidation add 2.9 and 2.4 points. Software list entries remove 2.6 points.
@@ -610,6 +611,7 @@ One analyst runs this study. Every label is one person's judgment. The pilots us
 - Rescoped to eight agencies with a selection caveat. 2025 ruler dropped. Eight-agency restatement added on the 2024 ruler. DOJ and VA labels converted to the full build format. Combined gone figure updated to 131 of 1,287.
 - Software list step added. Restated growth 48.0 percent. Residual check: 40 of 46 remaining sampled entries verified as new.
 - Crosswalk published for eight agencies with a methods note. Unmatched entries reported as a total only.
+- Site audit corrections. VA 2024 count source disclosed. Research rule wording matched to OMB guidance. Residual range changed to a Wilson interval, 74 to 94 percent. Spec amended to version 1.9.
 - USDA results added.
 - NASA: one linked entry is retired in the 2025 file. Label corrected.
 - Scope component recounted from reviewed matches. Range set from the judgment labels.
